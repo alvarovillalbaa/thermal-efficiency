@@ -38,7 +38,7 @@ def export():
              "surrogate": "results/calibration.json",
              **{f"{u}-envelope": f"results/{u}-envelope.json" for u in protocol["use_cases"]}}
     for name, path in paths.items():
-        doc = {"schema_version": "0.1.0", "artifact_id": f"en04-{name}-v1", "project_id": "EN-04",
+        doc = {"schema_version": "0.1.0", "artifact_id": f"en04-{name}-v2", "project_id": "EN-04",
                "artifact_type": "ThermalEnvelope" if name.endswith("envelope") else f"thermal-{name}",
                "producer_version": "0.1.1", "payload_path": path, "payload_sha256": sha(ROOT/path),
                "payload_schema": "urn:en04:thermal-envelope:0.1.0" if name.endswith("envelope") else f"urn:en04:{name}:0.1.0",
@@ -46,12 +46,12 @@ def export():
                "units": {"power": "kW", "energy": "kWh", "temperature": "degC", "flow": "kg/s", "cost": "EUR"},
                "provenance": {"source_refs": ["invented-thermal-fixtures-v1", "EN-04-spec-2026-10-28"],
                               "created_at": execution["completed_at"], "producer_revision": revision,
-                              "parent_artifact_ids": [] if name in ("scenarios", "catalog") else ["en04-scenarios-v1", "en04-catalog-v1"]},
+                              "parent_artifact_ids": [] if name in ("scenarios", "catalog") else ["en04-scenarios-v2", "en04-catalog-v2"]},
                "limitations": LIMITS}
         (out/f"{name}.artifact.json").write_bytes(encode(doc))
         artifacts[name] = doc
-    dataset = {"schema_version": "0.1.0", "dataset_id": "en04-synthetic-data-v1", "project_id": "EN-04",
-               "payload": ref("en04-scenarios-v1", "data/scenarios.json.gz"),
+    dataset = {"schema_version": "0.1.0", "dataset_id": "en04-synthetic-data-v2", "project_id": "EN-04",
+               "payload": ref("en04-scenarios-v2", "data/scenarios.json.gz"),
                "source_url": "urn:en04:invented-thermal-fixtures:v1", "source_version": "0.1.1",
                "accessed_on": "2026-11-04", "evidence_class": "synthetic_fixture",
                "rights": {"status": "permission_confirmed", "basis": "Original invented fixtures for user-authorized private research development",
@@ -79,10 +79,10 @@ def export():
                   "study_stage": "fixture", "protocol_id": protocol["protocol_id"],
                   "protocol_sha256": sha(ROOT/"experiments/main-protocol.json"), "code_revision": revision,
                   "dependency_lock_sha256": sha(ROOT/"configs/environment.json"),
-                  "input_artifacts": [ref("en04-scenarios-v1", "data/scenarios.json.gz"), ref("en04-catalog-v1", "data/manifests/catalog.json")],
-                  "input_manifests": [ref("en04-scenarios-v1", "results/contracts/scenarios.artifact.json", "manifest"),
-                                      ref("en04-synthetic-data-v1", "results/contracts/dataset.json", "manifest"),
-                                      ref("en04-catalog-v1", "results/contracts/catalog.artifact.json", "manifest")],
+                  "input_artifacts": [ref("en04-scenarios-v2", "data/scenarios.json.gz"), ref("en04-catalog-v2", "data/manifests/catalog.json")],
+                  "input_manifests": [ref("en04-scenarios-v2", "results/contracts/scenarios.artifact.json", "manifest"),
+                                      ref("en04-synthetic-data-v2", "results/contracts/dataset.json", "manifest"),
+                                      ref("en04-catalog-v2", "results/contracts/catalog.artifact.json", "manifest")],
                   "arms": arms, "scenario_ids": [r["scenario_id"] for r in records],
                   "seed_policy": "No stochastic plant; joint designed parameter corners. Whole-block resampling uses seed 404.",
                   "repetitions_per_scenario": 1, "independent_unit": "Designed whole-day scenario; zero measured units",
@@ -100,7 +100,7 @@ def export():
             group = [r for r in ledger["rows"] if f"{r['architecture']}-{r['controller']}" == arm["arm_id"] and (subset == "all" or r["fault"] == "nominal")]
             valid = [r for r in group if r["status"] == "feasible"]
             failed = len(group)-len(valid)
-            doc = {"schema_version": "0.1.0", "result_id": f"en04-{arm['arm_id']}-{subset}-v1", "project_id": "EN-04",
+            doc = {"schema_version": "0.1.0", "result_id": f"en04-{arm['arm_id']}-{subset}-v2", "project_id": "EN-04",
                    "experiment_id": experiment["experiment_id"], "arm_id": arm["arm_id"], "metric_id": "electrical-energy", "evidence_class": "simulated",
                    "scheduled_count": len(group), "unattempted_count": 0, "unattempted_reasons": [],
                    "attempted_count": len(group), "valid_count": len(valid), "failed_count": failed,
@@ -109,7 +109,7 @@ def export():
                                 "value": None if failed else sum(r["metrics"]["electrical_kwh"] for r in valid)/len(valid),
                                 "unit": "kWh", "method": f"{subset} designed-case descriptive mean; no estimate if any service failure. Use paired report for architecture/control effects."},
                    "failures": [{"type": "service-or-simulator-failure", "count": failed}] if failed else [],
-                   "analysis_artifact": ref("en04-analysis-v1", "reports/comparison.json"), "limitations": LIMITS}
+                   "analysis_artifact": ref("en04-analysis-v2", "reports/comparison.json"), "limitations": LIMITS}
             path = out/f"{arm['arm_id']}-{subset}.result.json"
             path.write_bytes(encode(doc))
     bundle = {"dataset": dataset, "experiment": experiment,

@@ -1,0 +1,759 @@
+{
+  "asset_id": "cooling-r0-w0-nominal",
+  "constraints": [
+    "equipment map and flow domain",
+    "thermal service at every occupied interval",
+    "storage dynamics and losses",
+    "terminal store equality",
+    "no double scheduling"
+  ],
+  "control_owner": "thermal-efficiency",
+  "initial_state": {
+    "store_kwh": 0.0,
+    "temperature_c": 24.0
+  },
+  "limitations": [
+    "Synthetic feasibility witness only; no certified operating envelope.",
+    "Conditions, sources and service may not be changed without revalidation."
+  ],
+  "model": {
+    "plant": {
+      "backup_kw": 6.0,
+      "charge_efficiency": 0.95,
+      "control_kw": 0.02,
+      "cooling": {
+        "cop": [
+          [
+            5.0,
+            5.0,
+            5.0
+          ],
+          [
+            4.5,
+            4.5,
+            4.5
+          ],
+          [
+            3.3,
+            3.3,
+            3.3
+          ],
+          [
+            1.7,
+            1.7,
+            1.7
+          ]
+        ],
+        "map_id": "invented-cooling-v1",
+        "source_c": [
+          -10.0,
+          10.0,
+          30.0,
+          65.0
+        ],
+        "supply_c": [
+          7.0,
+          35.0,
+          60.0
+        ]
+      },
+      "discharge_efficiency": 0.95,
+      "fan_kw": 0.08,
+      "flow_max_kg_s": 2.0,
+      "heat_recovery": true,
+      "heating": {
+        "cop": [
+          [
+            2.8,
+            2.4,
+            1.8
+          ],
+          [
+            4.0,
+            3.4,
+            2.4
+          ],
+          [
+            4.8,
+            4.2,
+            3.0
+          ],
+          [
+            5.0,
+            4.5,
+            3.3
+          ]
+        ],
+        "map_id": "invented-heating-v1",
+        "source_c": [
+          -10.0,
+          10.0,
+          30.0,
+          65.0
+        ],
+        "supply_c": [
+          7.0,
+          35.0,
+          60.0
+        ]
+      },
+      "loss_per_h": 0.01,
+      "plant_id": "recovery-storage",
+      "pump_kw": 0.12,
+      "rated_kw": 16.0,
+      "schema_version": "0.1.0",
+      "storage_kwh": 6.0,
+      "storage_power_kw": 6.0,
+      "units": {
+        "energy": "kWh",
+        "flow": "kg/s",
+        "power": "kW",
+        "temperature": "degC"
+      }
+    },
+    "scenario": {
+      "actuator_delay": 0,
+      "capacitance_kwh_k": 4.5,
+      "conductance_kw_k": 0.18000000000000002,
+      "initial_c": 24.0,
+      "initial_store_kwh": 0.0,
+      "intervals": [
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.25,
+          "end_utc": "2026-01-01T01:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 25.601923788646683,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 25.601923788646683,
+          "price_eur_kwh": 0.12,
+          "start_utc": "2026-01-01T00:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.25,
+          "end_utc": "2026-01-01T02:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 25.302222521132794,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 25.302222521132794,
+          "price_eur_kwh": 0.12,
+          "start_utc": "2026-01-01T01:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.25,
+          "end_utc": "2026-01-01T03:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 25.2,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 25.2,
+          "price_eur_kwh": 0.12,
+          "start_utc": "2026-01-01T02:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.25,
+          "end_utc": "2026-01-01T04:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 25.302222521132794,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 25.302222521132794,
+          "price_eur_kwh": 0.12,
+          "start_utc": "2026-01-01T03:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.25,
+          "end_utc": "2026-01-01T05:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 25.601923788646683,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 25.601923788646683,
+          "price_eur_kwh": 0.12,
+          "start_utc": "2026-01-01T04:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.25,
+          "end_utc": "2026-01-01T06:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 26.078679656440357,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 26.078679656440357,
+          "price_eur_kwh": 0.12,
+          "start_utc": "2026-01-01T05:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.25,
+          "end_utc": "2026-01-01T07:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 26.7,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 26.7,
+          "price_eur_kwh": 0.12,
+          "start_utc": "2026-01-01T06:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T08:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 27.423542864692436,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 27.423542864692436,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T07:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T09:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 28.2,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 28.2,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T08:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T10:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 28.976457135307562,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 28.976457135307562,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T09:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T11:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 29.7,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 29.7,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T10:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T12:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 30.32132034355964,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 30.32132034355964,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T11:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T13:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 30.798076211353315,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 30.798076211353315,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T12:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T14:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 31.097777478867204,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 31.097777478867204,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T13:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T15:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 31.2,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 31.2,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T14:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T16:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 31.097777478867204,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 31.097777478867204,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T15:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T17:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 30.798076211353315,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 30.798076211353315,
+          "price_eur_kwh": 0.36,
+          "start_utc": "2026-01-01T16:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T18:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 30.32132034355964,
+          "heat_kw": 0.0,
+          "internal_kw": 1.0,
+          "occupied": true,
+          "outdoor_c": 30.32132034355964,
+          "price_eur_kwh": 0.36,
+          "start_utc": "2026-01-01T17:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T19:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 29.7,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 29.7,
+          "price_eur_kwh": 0.36,
+          "start_utc": "2026-01-01T18:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T20:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 28.976457135307562,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 28.976457135307562,
+          "price_eur_kwh": 0.36,
+          "start_utc": "2026-01-01T19:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T21:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 28.2,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 28.2,
+          "price_eur_kwh": 0.36,
+          "start_utc": "2026-01-01T20:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T22:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 27.423542864692436,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 27.423542864692436,
+          "price_eur_kwh": 0.36,
+          "start_utc": "2026-01-01T21:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-01T23:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 26.7,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 26.7,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T22:00:00Z"
+        },
+        {
+          "cool_kw": 0.0,
+          "emissions_kg_kwh": 0.1,
+          "end_utc": "2026-01-02T00:00:00Z",
+          "forecast_issued_utc": "2026-01-01T00:00:00Z",
+          "forecast_outdoor_c": 26.078679656440357,
+          "heat_kw": 0.0,
+          "internal_kw": 0.5,
+          "occupied": true,
+          "outdoor_c": 26.078679656440357,
+          "price_eur_kwh": 0.22,
+          "start_utc": "2026-01-01T23:00:00Z"
+        }
+      ],
+      "lower_c": 23.5,
+      "map_factor": 1.0,
+      "return_c": 12.0,
+      "scenario_id": "cooling-r0-w0-nominal",
+      "schema_version": "0.1.0",
+      "sensor_bias_c": 0.0,
+      "source_ids": [
+        "invented-scenarios-v1"
+      ],
+      "source_timezone": "UTC",
+      "supply_c": 7.0,
+      "target_c": 24.0,
+      "terminal_store_kwh": 0.0,
+      "units": {
+        "energy": "kWh",
+        "power": "kW",
+        "temperature": "degC",
+        "time": "UTC"
+      },
+      "upper_c": 24.5,
+      "use_case": "cooling"
+    }
+  },
+  "model_sha256": "6c13ea0619f3945dea4fcbf62f523cd03c143a65e4d4eecf75918b1086b7b61f",
+  "record_type": "ThermalEnvelope",
+  "schema_version": "0.1.0",
+  "uncertainty": {
+    "kind": "hypothetical-scenario-conditional",
+    "probabilistic_guarantee": false
+  },
+  "valid_from_utc": "2026-01-01T00:00:00Z",
+  "valid_to_utc": "2026-01-02T00:00:00Z",
+  "witness_actions": [
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.7883462819564061,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T01:00:00Z",
+      "flow_kg_s": 0.037719917796957235,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T00:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.7344000538039033,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T02:00:00Z",
+      "flow_kg_s": 0.03513875855521068,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T01:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.7159999999999969,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T03:00:00Z",
+      "flow_kg_s": 0.03425837320574148,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T02:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.7344000538039033,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T04:00:00Z",
+      "flow_kg_s": 0.03513875855521068,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T03:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.7883462819564061,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T05:00:00Z",
+      "flow_kg_s": 0.037719917796957235,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T04:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 5.2631578947368425,
+      "cool_kw": 6.137320232896101,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T06:00:00Z",
+      "flow_kg_s": 0.29365168578450246,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T05:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 1.1052631578947367,
+      "cool_kw": 2.0912631578947276,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T07:00:00Z",
+      "flow_kg_s": 0.10006043817678123,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T06:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684263,
+      "cool_kw": 1.179395610381504,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T08:00:00Z",
+      "flow_kg_s": 0.056430411979976274,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T07:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684164,
+      "cool_kw": 1.819157894736854,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T09:00:00Z",
+      "flow_kg_s": 0.0870410475950648,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T08:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684164,
+      "cool_kw": 1.9589201790921775,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T10:00:00Z",
+      "flow_kg_s": 0.09372823823407549,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T09:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684169,
+      "cool_kw": 2.0891578947368648,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T11:00:00Z",
+      "flow_kg_s": 0.09995970788214664,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T10:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684169,
+      "cool_kw": 2.20099555657758,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T12:00:00Z",
+      "flow_kg_s": 0.10531079218074546,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T11:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684169,
+      "cool_kw": 2.2868116127804328,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T13:00:00Z",
+      "flow_kg_s": 0.10941682357801115,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T12:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684169,
+      "cool_kw": 2.3407578409329357,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T14:00:00Z",
+      "flow_kg_s": 0.1119979828197577,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T13:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684169,
+      "cool_kw": 2.359157894736842,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T15:00:00Z",
+      "flow_kg_s": 0.1128783681692269,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T14:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.06315789473684169,
+      "cool_kw": 2.3407578409329357,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T16:00:00Z",
+      "flow_kg_s": 0.1119979828197577,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T15:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.3806537180435907,
+      "discharge_kw": 1.8430000000000002,
+      "end_utc": "2026-01-01T17:00:00Z",
+      "flow_kg_s": 0.018213096557109607,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T16:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.2758376618407372,
+      "discharge_kw": 1.8620000000000008,
+      "end_utc": "2026-01-01T18:00:00Z",
+      "flow_kg_s": 0.013197974250752977,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T17:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.5950000000000112,
+      "discharge_kw": 0.9309999999999999,
+      "end_utc": "2026-01-01T19:00:00Z",
+      "flow_kg_s": 0.028468899521531636,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T18:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.455262284355357,
+      "discharge_kw": 0.9405,
+      "end_utc": "2026-01-01T20:00:00Z",
+      "flow_kg_s": 0.021782884418916605,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T19:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 1.2559999999999847,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T21:00:00Z",
+      "flow_kg_s": 0.06009569377990358,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T20:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 1.1162377156446448,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T22:00:00Z",
+      "flow_kg_s": 0.0534085031408921,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T21:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.9859999999999908,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-01T23:00:00Z",
+      "flow_kg_s": 0.047177033492822526,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T22:00:00Z",
+      "supply_c": 7.0
+    },
+    {
+      "backup_kw": 0.0,
+      "charge_kw": 0.0,
+      "cool_kw": 0.8741623381592756,
+      "discharge_kw": 0.0,
+      "end_utc": "2026-01-02T00:00:00Z",
+      "flow_kg_s": 0.041825949194223715,
+      "heat_kw": 0.0,
+      "observation_id": "2026-01-01T23:00:00Z",
+      "supply_c": 7.0
+    }
+  ],
+  "witness_electrical_kw": [
+    0.441204212953315,
+    0.42503277364160896,
+    0.4195540691192856,
+    0.42503277364160896,
+    0.441204212953315,
+    1.9560213578351857,
+    0.8178453853329696,
+    0.5613998443871672,
+    0.7537904620706731,
+    0.8027669579981593,
+    0.8496437295771142,
+    0.88995042772974,
+    0.9207200979471621,
+    0.9402739855284504,
+    0.946981214261221,
+    0.9402739855284504,
+    0.33663912720258976,
+    0.30396089623257705,
+    0.3993248945147713,
+    0.3554377883166316,
+    0.5885446009389627,
+    0.5431175180454487,
+    0.5018753573470528,
+    0.4672682590563687
+  ],
+  "witness_status": "feasible"
+}

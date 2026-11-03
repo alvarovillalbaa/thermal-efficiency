@@ -1,0 +1,101 @@
+{
+  "controller": {
+    "charge_kw": 1,
+    "kind": "rule",
+    "threshold_eur_kwh": 0.36
+  },
+  "plant": {
+    "backup_kw": 6.0,
+    "charge_efficiency": 0.95,
+    "control_kw": 0.02,
+    "cooling": {
+      "cop": [
+        [
+          5.0,
+          5.0,
+          5.0
+        ],
+        [
+          4.5,
+          4.5,
+          4.5
+        ],
+        [
+          3.3,
+          3.3,
+          3.3
+        ],
+        [
+          1.7,
+          1.7,
+          1.7
+        ]
+      ],
+      "map_id": "invented-cooling-v1",
+      "source_c": [
+        -10.0,
+        10.0,
+        30.0,
+        65.0
+      ],
+      "supply_c": [
+        7.0,
+        35.0,
+        60.0
+      ]
+    },
+    "discharge_efficiency": 0.95,
+    "fan_kw": 0.08,
+    "flow_max_kg_s": 2.0,
+    "heat_recovery": false,
+    "heating": {
+      "cop": [
+        [
+          2.8,
+          2.4,
+          1.8
+        ],
+        [
+          4.0,
+          3.4,
+          2.4
+        ],
+        [
+          4.8,
+          4.2,
+          3.0
+        ],
+        [
+          5.0,
+          4.5,
+          3.3
+        ]
+      ],
+      "map_id": "invented-heating-v1",
+      "source_c": [
+        -10.0,
+        10.0,
+        30.0,
+        65.0
+      ],
+      "supply_c": [
+        7.0,
+        35.0,
+        60.0
+      ]
+    },
+    "loss_per_h": 0.01,
+    "plant_id": "reference",
+    "pump_kw": 0.12,
+    "rated_kw": 16.0,
+    "schema_version": "0.1.0",
+    "storage_kwh": 0.0,
+    "storage_power_kw": 6.0,
+    "units": {
+      "energy": "kWh",
+      "flow": "kg/s",
+      "power": "kW",
+      "temperature": "degC"
+    }
+  }
+}

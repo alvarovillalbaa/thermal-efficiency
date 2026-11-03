@@ -1,0 +1,35 @@
+{
+  "empirical_validation": false,
+  "exact_replay": true,
+  "feasibility_envelopes": 3,
+  "fresh_installation": false,
+  "higher_order_step_size_max_error_c": 0.00030661927232245034,
+  "hosted_ci": false,
+  "maximum_normalized_decimal_residual": 9.85e-16,
+  "provider_calls": 0,
+  "purchased_spend_eur": 0,
+  "status_counts": {
+    "feasible": 862,
+    "infeasible": 434
+  },
+  "timing_diagnostic_s": {
+    "predictive": {
+      "count": 648,
+      "maximum": 0.006157625000923872,
+      "median": 0.0015522289322689176,
+      "minimum": 0.00030737509950995445,
+      "sum": 1.7192996751982719
+    },
+    "rule": {
+      "count": 648,
+      "maximum": 0.0011424580588936806,
+      "median": 0.0003941875183954835,
+      "minimum": 0.0003076669527217746,
+      "sum": 0.2633674193639308
+    }
+  },
+  "verification_cpu_s": 5.7410060000000005,
+  "verification_wall_s": 5.7508819160284474,
+  "verified_intervals": 31104,
+  "verified_rows": 1296
+}
