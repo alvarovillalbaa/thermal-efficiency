@@ -6,4 +6,4 @@ from .envelope import export_flexibility, validate_trajectory
 
 __all__ = ["ThermalPlant", "ThermalScenario", "simulate", "fit_surrogate",
            "export_flexibility", "validate_trajectory"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

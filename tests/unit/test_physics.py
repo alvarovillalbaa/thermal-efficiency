@@ -92,6 +92,13 @@ class PhysicsTests(unittest.TestCase):
             replace(scenario(), schema_version="latest")
         with self.assertRaises(ValueError):
             ThermalPlant(rated_kw=float("inf"))
+        with self.assertRaises(ValueError):
+            replace(scenario(), units={"power": "W"})
+
+    def test_predictive_failure_is_retained(self):
+        r = simulate(plant("storage"), scenario("process", fault="demand_spike"), "predictive")
+        self.assertTrue(r["metrics"]["planning_fallback"])
+        self.assertEqual(r["status"], "infeasible")
 
     def test_delay_bias_spike_retained(self):
         for fault in ("sensor_bias", "demand_spike"):

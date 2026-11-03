@@ -42,9 +42,10 @@ inputs are interval averages; kW×h = kWh. Exact RC environmental integration
 and both storage endpoints are retained for independent conservation checks.
 
 Controllers share the same forecast vintage and service targets. The rule uses
-a fixed 0.18 EUR/kWh charge threshold, 2 kW charging and a final six-hour recovery
-window. These are declared transparent tuning choices for the fixture, not a
-claim of optimum commercial tuning. Predictive control minimizes total cost via
+a default 0.18 EUR/kWh charge threshold, 2 kW charging and a final six-hour
+recovery window. The main comparison uses the pilot-tuned 0.36 EUR/kWh threshold
+and 1 kW charging; all 54 candidate evaluations are retained. These choices do
+not imply optimum commercial tuning. Predictive control minimizes total cost via
 finite-state dynamic programming over 1 kWh storage nodes. It has the same map,
 capacity, electricity prices and forecast inputs; the finite grid is a declared
 restriction. If no path exists it falls back to the rule. No forecast is inferred

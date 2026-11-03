@@ -1,0 +1,31 @@
+{
+  "artifact_id": "en04-scenarios-v1",
+  "artifact_type": "thermal-scenarios",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Invented thermal maps and scenarios; no empirical equipment or climate validation.",
+    "Simulation verification and exact replay do not establish physical qualification."
+  ],
+  "payload_path": "data/scenarios.json.gz",
+  "payload_schema": "urn:en04:scenarios:0.1.0",
+  "payload_sha256": "55b3abe148f71e3ce80c9b93dcc9d45277503679f4b965d7772bfaab6b2b666a",
+  "producer_version": "0.1.1",
+  "project_id": "EN-04",
+  "provenance": {
+    "created_at": "2026-11-03T23:22:43.212485+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "f78cb72026ce1a2e4b482ca9820fcea7ea553077",
+    "source_refs": [
+      "invented-thermal-fixtures-v1",
+      "EN-04-spec-2026-10-28"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "cost": "EUR",
+    "energy": "kWh",
+    "flow": "kg/s",
+    "power": "kW",
+    "temperature": "degC"
+  }
+}

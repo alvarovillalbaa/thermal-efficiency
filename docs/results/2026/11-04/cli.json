@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "command": [
+        "demo"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "simulate",
+        "examples/process.json",
+        "--controller",
+        "predictive"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "envelope",
+        "examples/process.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "--help"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "fit-surrogate",
+        "<owned-temporary-input>"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "simulate",
+        "<malformed-input>"
+      ],
+      "exit_code": 2,
+      "expected_rejection": true
+    }
+  ],
+  "temporary_inputs_removed": true
+}

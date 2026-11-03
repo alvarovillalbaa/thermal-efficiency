@@ -1,0 +1,18 @@
+{
+  "spec": "EN-04",
+  "development_state": "verified_pending_publication",
+  "release_type": "Offline thermal-system SDK, synthetic factorial sensitivity study and thesis",
+  "repository": "alvarovillalbaa/thermal-efficiency",
+  "visibility": "private",
+  "publication": "pending",
+  "human_research_review": "deferred_by_user",
+  "empirical_validation": false,
+  "fresh_installation": false,
+  "hosted_ci": false,
+  "provider_calls": 0,
+  "purchased_spend_eur": 0,
+  "completion_audit": "docs/results/2026/11-04/completion-audit.json",
+  "verification": "docs/results/2026/11-04/verification.json",
+  "source_export": "docs/results/2026/11-04/source-export.json",
+  "required_remaining_development_actions": ["Publish and verify PR integration"]
+}

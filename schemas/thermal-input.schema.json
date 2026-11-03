@@ -1,0 +1,322 @@
+{
+  "$id": "urn:en04:thermal-input:0.1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Structural interchange; runtime validators additionally enforce domain, units, chronology, physical and service constraints.",
+  "properties": {
+    "plant": {
+      "additionalProperties": false,
+      "properties": {
+        "backup_kw": {
+          "type": "number"
+        },
+        "charge_efficiency": {
+          "type": "number"
+        },
+        "control_kw": {
+          "type": "number"
+        },
+        "cooling": {
+          "additionalProperties": false,
+          "properties": {
+            "cop": {
+              "items": {
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 1,
+                "type": "array"
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            "map_id": {
+              "type": "string"
+            },
+            "source_c": {
+              "items": {
+                "type": "number"
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            "supply_c": {
+              "items": {
+                "type": "number"
+              },
+              "minItems": 1,
+              "type": "array"
+            }
+          },
+          "required": [
+            "source_c",
+            "supply_c",
+            "cop",
+            "map_id"
+          ],
+          "type": "object"
+        },
+        "discharge_efficiency": {
+          "type": "number"
+        },
+        "fan_kw": {
+          "type": "number"
+        },
+        "flow_max_kg_s": {
+          "type": "number"
+        },
+        "heat_recovery": {
+          "type": "boolean"
+        },
+        "heating": {
+          "additionalProperties": false,
+          "properties": {
+            "cop": {
+              "items": {
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 1,
+                "type": "array"
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            "map_id": {
+              "type": "string"
+            },
+            "source_c": {
+              "items": {
+                "type": "number"
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            "supply_c": {
+              "items": {
+                "type": "number"
+              },
+              "minItems": 1,
+              "type": "array"
+            }
+          },
+          "required": [
+            "source_c",
+            "supply_c",
+            "cop",
+            "map_id"
+          ],
+          "type": "object"
+        },
+        "loss_per_h": {
+          "type": "number"
+        },
+        "plant_id": {
+          "type": "string"
+        },
+        "pump_kw": {
+          "type": "number"
+        },
+        "rated_kw": {
+          "type": "number"
+        },
+        "schema_version": {
+          "const": "0.1.0"
+        },
+        "storage_kwh": {
+          "type": "number"
+        },
+        "storage_power_kw": {
+          "type": "number"
+        },
+        "units": {
+          "const": {
+            "energy": "kWh",
+            "flow": "kg/s",
+            "power": "kW",
+            "temperature": "degC"
+          }
+        }
+      },
+      "required": [
+        "plant_id",
+        "rated_kw",
+        "backup_kw",
+        "pump_kw",
+        "fan_kw",
+        "control_kw",
+        "flow_max_kg_s",
+        "storage_kwh",
+        "storage_power_kw",
+        "loss_per_h",
+        "charge_efficiency",
+        "discharge_efficiency",
+        "heat_recovery",
+        "heating",
+        "cooling",
+        "schema_version",
+        "units"
+      ],
+      "type": "object"
+    },
+    "scenario": {
+      "additionalProperties": false,
+      "properties": {
+        "actuator_delay": {
+          "type": "number"
+        },
+        "capacitance_kwh_k": {
+          "type": "number"
+        },
+        "conductance_kw_k": {
+          "type": "number"
+        },
+        "initial_c": {
+          "type": "number"
+        },
+        "initial_store_kwh": {
+          "type": "number"
+        },
+        "intervals": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "cool_kw": {
+                "type": "number"
+              },
+              "emissions_kg_kwh": {
+                "type": "number"
+              },
+              "end_utc": {
+                "type": "string"
+              },
+              "forecast_issued_utc": {
+                "type": "string"
+              },
+              "forecast_outdoor_c": {
+                "type": "number"
+              },
+              "heat_kw": {
+                "type": "number"
+              },
+              "internal_kw": {
+                "type": "number"
+              },
+              "occupied": {
+                "type": "boolean"
+              },
+              "outdoor_c": {
+                "type": "number"
+              },
+              "price_eur_kwh": {
+                "type": "number"
+              },
+              "start_utc": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "start_utc",
+              "end_utc",
+              "forecast_issued_utc",
+              "outdoor_c",
+              "forecast_outdoor_c",
+              "internal_kw",
+              "heat_kw",
+              "cool_kw",
+              "price_eur_kwh",
+              "emissions_kg_kwh",
+              "occupied"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "lower_c": {
+          "type": "number"
+        },
+        "map_factor": {
+          "type": "number"
+        },
+        "return_c": {
+          "type": "number"
+        },
+        "scenario_id": {
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "0.1.0"
+        },
+        "sensor_bias_c": {
+          "type": "number"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "source_timezone": {
+          "type": "string"
+        },
+        "supply_c": {
+          "type": "number"
+        },
+        "target_c": {
+          "type": "number"
+        },
+        "terminal_store_kwh": {
+          "type": "number"
+        },
+        "units": {
+          "const": {
+            "energy": "kWh",
+            "power": "kW",
+            "temperature": "degC",
+            "time": "UTC"
+          }
+        },
+        "upper_c": {
+          "type": "number"
+        },
+        "use_case": {
+          "enum": [
+            "heating",
+            "cooling",
+            "process"
+          ]
+        }
+      },
+      "required": [
+        "scenario_id",
+        "use_case",
+        "intervals",
+        "supply_c",
+        "return_c",
+        "initial_c",
+        "target_c",
+        "lower_c",
+        "upper_c",
+        "capacitance_kwh_k",
+        "conductance_kw_k",
+        "initial_store_kwh",
+        "terminal_store_kwh",
+        "sensor_bias_c",
+        "map_factor",
+        "actuator_delay",
+        "source_ids",
+        "schema_version",
+        "source_timezone",
+        "units"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "plant",
+    "scenario"
+  ],
+  "type": "object"
+}

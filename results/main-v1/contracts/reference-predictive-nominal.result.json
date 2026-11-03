@@ -1,0 +1,33 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "en04-analysis-v1",
+    "hash_scope": "payload",
+    "locator": "reports/comparison.json",
+    "sha256": "67ee75852d8f8c698f89ca4df5854a33d1f00a31304e106615ee062b1c4ba3e5"
+  },
+  "arm_id": "reference-predictive",
+  "attempted_count": 27,
+  "estimate": {
+    "method": "nominal designed-case descriptive mean; no estimate if any service failure. Use paired report for architecture/control effects.",
+    "status": "reported",
+    "unit": "kWh",
+    "value": 51.65014769801932
+  },
+  "evidence_class": "simulated",
+  "experiment_id": "en04-factorial-v1",
+  "failed_count": 0,
+  "failures": [],
+  "independent_unit_count": 27,
+  "limitations": [
+    "Invented thermal maps and scenarios; no empirical equipment or climate validation.",
+    "Simulation verification and exact replay do not establish physical qualification."
+  ],
+  "metric_id": "electrical-energy",
+  "project_id": "EN-04",
+  "result_id": "en04-reference-predictive-nominal-v1",
+  "scheduled_count": 27,
+  "schema_version": "0.1.0",
+  "unattempted_count": 0,
+  "unattempted_reasons": [],
+  "valid_count": 27
+}
