@@ -1,0 +1,8 @@
+{
+  "runtime": "CPython 3.11+",
+  "verified_runtime": "CPython 3.12.14",
+  "external_runtime_dependencies": [],
+  "install_required": false,
+  "provider_calls": 0,
+  "purchased_spend_eur": 0
+}

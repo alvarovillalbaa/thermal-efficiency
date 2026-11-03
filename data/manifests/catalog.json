@@ -1,0 +1,13 @@
+{
+  "schema_version": "0.1.0",
+  "catalog_id": "invented-thermal-fixtures-v1",
+  "evidence_class": "synthetic_fixture",
+  "source_ids": ["invented-heating-v1", "invented-cooling-v1", "invented-scenarios-v1", "invented-two-node-teacher-v1"],
+  "origin": "Numbers authored for the EN-04 implementation; no customer, vendor or measured observations.",
+  "rights": {"basis": "User-authorized private research development with original invented fixtures", "allowed_uses": ["private research", "offline verification"], "redistribution": "No public data or code license assigned"},
+  "map_conditions": {"source_c": [-10, 10, 30, 65], "supply_c": [7, 35, 60], "flow_max_kg_s": 2, "instrumentation": "none; no measurements", "measurement_uncertainty": null, "interpolation": "bilinear within closed axes only", "capacity": "16 kW per independent circuit, assumed constant inside domain"},
+  "service": {"building_heating_target_c": 20, "building_cooling_target_c": 24, "occupied_band_k": 0.5, "process_supply_c": 60, "process_return_c": 45, "process_cooling_supply_c": 7, "process_cooling_return_c": 12},
+  "sampling": {"timezone": "UTC", "dst": "none", "interval": "one hour", "power": "interval-average kW", "weather": "piecewise constant Celsius", "missing_values": "reject"},
+  "split": {"pilot": "world=0, regime=0, 2026-01-01", "main": "regimes 0..2, worlds 0..2; distinct named synthetic parameter corners", "surrogate": "separate whole teacher episodes; January calibration precedes March held-out regimes"},
+  "limitations": ["Scenarios are designed factorial cases, not independent measured samples", "No frost, humidity, ventilation or process product quality validation", "No weather, equipment or physical data are licensed by the bibliography links"]
+}

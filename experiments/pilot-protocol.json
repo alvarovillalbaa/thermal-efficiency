@@ -1,0 +1,16 @@
+{
+  "protocol_id": "en04-pilot-v1",
+  "study_stage": "pilot",
+  "purpose": "Verify crossed hardware/control accounting and estimate synthetic sensitivity before main freeze",
+  "use_cases": ["heating", "cooling", "process"],
+  "architectures": ["reference", "recovery", "storage", "recovery-storage"],
+  "controllers": ["rule", "predictive"],
+  "regimes": [0],
+  "worlds": [0],
+  "faults": ["nominal"],
+  "scheduled_count": 24,
+  "max_provider_calls": 0,
+  "max_purchased_spend_eur": 0,
+  "max_wall_time_s": 60,
+  "failure_policy": "Retain all rows; numerical residual above .001 stops promotion. Infeasible service suppresses efficiency claims."
+}
