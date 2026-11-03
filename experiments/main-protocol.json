@@ -1,5 +1,5 @@
 {
-  "protocol_id": "en04-main-v1",
+  "protocol_id": "en04-main-v2",
   "study_stage": "fixture",
   "design": "Synthetic architecture/control factorial and fault sensitivity; no empirical confirmation",
   "use_cases": ["heating", "cooling", "process"],
@@ -7,7 +7,7 @@
   "controllers": ["rule", "predictive"],
   "controller_parameters": {"rule": {"kind": "rule", "threshold_eur_kwh": 0.36, "charge_kw": 1}, "predictive": {"kind": "predictive"}},
   "regimes": [0, 1, 2],
-  "worlds": [0, 1, 2],
+  "worlds": [1, 2, 3],
   "faults": ["nominal", "demand_spike", "sensor_bias", "map_error", "actuator_delay", "forecast_error"],
   "scheduled_count": 1296,
   "max_provider_calls": 0,

@@ -1,0 +1,34 @@
+{
+  "artifact_id": "en04-cooling-envelope-v1",
+  "artifact_type": "ThermalEnvelope",
+  "evidence_class": "simulated",
+  "limitations": [
+    "Invented thermal maps and scenarios; no empirical equipment or climate validation.",
+    "Simulation verification and exact replay do not establish physical qualification."
+  ],
+  "payload_path": "results/cooling-envelope.json",
+  "payload_schema": "urn:en04:thermal-envelope:0.1.0",
+  "payload_sha256": "6fb3d83f668fc949dc9086e797dce6835d00a6055caaecff146a2ca61772cbf4",
+  "producer_version": "0.1.1",
+  "project_id": "EN-04",
+  "provenance": {
+    "created_at": "2026-11-03T23:22:43.212485+00:00",
+    "parent_artifact_ids": [
+      "en04-scenarios-v1",
+      "en04-catalog-v1"
+    ],
+    "producer_revision": "f78cb72026ce1a2e4b482ca9820fcea7ea553077",
+    "source_refs": [
+      "invented-thermal-fixtures-v1",
+      "EN-04-spec-2026-10-28"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "cost": "EUR",
+    "energy": "kWh",
+    "flow": "kg/s",
+    "power": "kW",
+    "temperature": "degC"
+  }
+}

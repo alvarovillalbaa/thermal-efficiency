@@ -1,0 +1,674 @@
+{
+  "attempted_count": 1296,
+  "comparisons": [
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        1.0828937430039456,
+        1.4476105683880198
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 1.6470014073342476,
+      "mean_change_pct": 1.2605892010504007,
+      "mean_electrical_change_pct": 1.2605892010504007,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.8663297147069926,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        1.5537847935723819,
+        1.9933897396758313
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 2.4779370024788028,
+      "mean_change_pct": 1.7767302655348354,
+      "mean_electrical_change_pct": 1.7767302655348354,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 1.260766556900128,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        1.0828937430039456,
+        1.4476105683880198
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 1.6470014073342476,
+      "mean_change_pct": 1.2605892010504007,
+      "mean_electrical_change_pct": 1.2605892010504007,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.8663297147069926,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        1.5537847935723819,
+        1.9933897396758313
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 2.4779370024788028,
+      "mean_change_pct": 1.7767302655348354,
+      "mean_electrical_change_pct": 1.7767302655348354,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 1.260766556900128,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "reference",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "recovery",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        0.8417402915655576,
+        2.2113253396884684
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 3.3450749345285136,
+      "mean_change_pct": 1.5349880425966536,
+      "mean_electrical_change_pct": 0.5108918181232392,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.4350192390039309,
+      "reference_architecture": "storage",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        0.8417402915655576,
+        2.2113253396884684
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 3.3450749345285136,
+      "mean_change_pct": 1.5349880425966536,
+      "mean_electrical_change_pct": 0.5108918181232392,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.4350192390039309,
+      "reference_architecture": "recovery-storage",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "heating"
+    },
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        -0.8357399869879021,
+        0.30088895950726663
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.7676584206952386,
+      "mean_change_pct": -0.24293498124499102,
+      "mean_electrical_change_pct": -0.24293498124499102,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": -2.5523145779311585,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        1.185498848690409,
+        1.5085626899992106
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 1.8064146507218437,
+      "mean_change_pct": 1.3522970712884972,
+      "mean_electrical_change_pct": 1.3522970712884972,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.9611569516412288,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        -0.8357399869879021,
+        0.30088895950726663
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.7676584206952386,
+      "mean_change_pct": -0.24293498124499102,
+      "mean_electrical_change_pct": -0.24293498124499102,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": -2.5523145779311585,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        1.185498848690409,
+        1.5085626899992106
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 1.8064146507218437,
+      "mean_change_pct": 1.3522970712884972,
+      "mean_electrical_change_pct": 1.3522970712884972,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.9611569516412288,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "reference",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "recovery",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        1.6048285158855677,
+        4.178141129117824
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 7.715504224258529,
+      "mean_change_pct": 2.870100802697088,
+      "mean_electrical_change_pct": 1.6111183574910988,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.5625771441656546,
+      "reference_architecture": "storage",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        1.6048285158855677,
+        4.178141129117824
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 7.715504224258529,
+      "mean_change_pct": 2.870100802697088,
+      "mean_electrical_change_pct": 1.6111183574910988,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.5625771441656546,
+      "reference_architecture": "recovery-storage",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "cooling"
+    },
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        -11.589986716316151,
+        -10.73908095275238
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": -10.165550185833583,
+      "mean_change_pct": -11.167675412529418,
+      "mean_electrical_change_pct": -11.167675412529418,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": -12.344951441842012,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        -11.589986716316151,
+        -10.73908095275238
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": -10.165550185833583,
+      "mean_change_pct": -11.167675412529418,
+      "mean_electrical_change_pct": -11.167675412529418,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": -12.344951441842012,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        0.8025835703618502,
+        0.8807639992885141
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.9408956734993978,
+      "mean_change_pct": 0.8431854478140495,
+      "mean_electrical_change_pct": 0.8431854478140495,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.7436361698993643,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        0.6063671215727102,
+        0.6682255227031808
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.7316218787512652,
+      "mean_change_pct": 0.6374414556284513,
+      "mean_electrical_change_pct": 0.6374414556284513,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": 0.5720129338927071,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        -10.7414624587243,
+        -9.921051868405497
+      ],
+      "contrast": "architecture",
+      "controller": "rule",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": -9.389205806362778,
+      "mean_change_pct": -10.324489964715367,
+      "mean_electrical_change_pct": -10.324489964715367,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": -11.601315271942658,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        -10.911873038697715,
+        -10.12519759767643
+      ],
+      "contrast": "architecture",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": -9.589916769557894,
+      "mean_change_pct": -10.5217916004644,
+      "mean_electrical_change_pct": -10.5217916004644,
+      "metric": "electrical_kwh",
+      "minimum_change_pct": -11.601980516083621,
+      "reference_architecture": "reference",
+      "reference_controller": "predictive",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "reference",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "reference",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "recovery",
+      "block_reweighting_95_band_pct": [
+        0.0,
+        0.0
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.0,
+      "mean_change_pct": 0.0,
+      "mean_electrical_change_pct": 0.0,
+      "metric": "cost_eur",
+      "minimum_change_pct": 0.0,
+      "reference_architecture": "recovery",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "storage",
+      "block_reweighting_95_band_pct": [
+        -0.18597820248884198,
+        -0.05532671568322748
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.19187553649564482,
+      "mean_change_pct": -0.13952583682835684,
+      "mean_electrical_change_pct": -0.20399408316589632,
+      "metric": "cost_eur",
+      "minimum_change_pct": -0.19738043621765344,
+      "reference_architecture": "storage",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    },
+    {
+      "architecture": "recovery-storage",
+      "block_reweighting_95_band_pct": [
+        -0.19573145847783863,
+        -0.04505966957078562
+      ],
+      "contrast": "controller",
+      "controller": "predictive",
+      "eligible_pairs": 9,
+      "ineligible_pairs": 0,
+      "maximum_change_pct": 0.24458384151559986,
+      "mean_change_pct": -0.14307701921364066,
+      "mean_electrical_change_pct": -0.21969148826774193,
+      "metric": "cost_eur",
+      "minimum_change_pct": -0.2045672156769207,
+      "reference_architecture": "recovery-storage",
+      "reference_controller": "rule",
+      "scheduled_pairs": 9,
+      "use_case": "process"
+    }
+  ],
+  "designed_nominal_day_blocks": 27,
+  "fault_accounting": {
+    "actuator_delay": {
+      "attempted": 216,
+      "domain_fallback_intervals": 0,
+      "errors": 0,
+      "feasible": 48,
+      "infeasible": 168,
+      "planning_fallback_runs": 0,
+      "scheduled": 216,
+      "unattempted": 0
+    },
+    "demand_spike": {
+      "attempted": 216,
+      "domain_fallback_intervals": 128,
+      "errors": 0,
+      "feasible": 120,
+      "infeasible": 96,
+      "planning_fallback_runs": 34,
+      "scheduled": 216,
+      "unattempted": 0
+    },
+    "forecast_error": {
+      "attempted": 216,
+      "domain_fallback_intervals": 0,
+      "errors": 0,
+      "feasible": 216,
+      "infeasible": 0,
+      "planning_fallback_runs": 0,
+      "scheduled": 216,
+      "unattempted": 0
+    },
+    "map_error": {
+      "attempted": 216,
+      "domain_fallback_intervals": 0,
+      "errors": 0,
+      "feasible": 216,
+      "infeasible": 0,
+      "planning_fallback_runs": 0,
+      "scheduled": 216,
+      "unattempted": 0
+    },
+    "nominal": {
+      "attempted": 216,
+      "domain_fallback_intervals": 0,
+      "errors": 0,
+      "feasible": 216,
+      "infeasible": 0,
+      "planning_fallback_runs": 0,
+      "scheduled": 216,
+      "unattempted": 0
+    },
+    "sensor_bias": {
+      "attempted": 216,
+      "domain_fallback_intervals": 0,
+      "errors": 0,
+      "feasible": 72,
+      "infeasible": 144,
+      "planning_fallback_runs": 0,
+      "scheduled": 216,
+      "unattempted": 0
+    }
+  },
+  "interval_interpretation": "Whole designed-day reweighting, not population confidence or operational reliability",
+  "ledger_sha256": "902f1021f7c26f89fe22afc1deede06d5eb3317582eeee69f9d0d84c1a7abe8d",
+  "measured_independent_units": 0,
+  "protocol_id": "en04-main-v1",
+  "scheduled_count": 1296,
+  "unattempted_count": 0
+}

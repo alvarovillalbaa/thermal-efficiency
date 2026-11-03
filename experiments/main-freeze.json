@@ -2,9 +2,9 @@
   "analysis_sha256": "a3e3795e1195621aff1545999c9c2f56e0d42d8e04f7dd7aeb61ff1700638ab6",
   "calibration_sha256": "6d4f6e6f86f30f86bb99ae983cda6351f97d9f53f8c00ebb0ae02e71a2e3e509",
   "environment_sha256": "d88a2c7b9a5978381204872b77b27cc08f5c5b5df25b4989b5fc19363150cebd",
-  "fixture_manifest_sha256": "1dd4bf9b512a62cbea7d26c27f90865bb5ad601172e725a20c865ef4a06d0516",
-  "frozen_at": "2026-11-03T23:22:38.519826+00:00",
-  "protocol_sha256": "b3007e3c980fb8f5f7a00f069a4eac516620a736410fe07eab03a37dc865a05b",
+  "fixture_manifest_sha256": "5b4fbbd744fff0ecc931c86376fbcf08657cc8148c82d5c9af12b643be3017a4",
+  "frozen_at": "2026-11-03T23:26:21.939698+00:00",
+  "protocol_sha256": "448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51",
   "source_sha256": {
     "scripts/study.py": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2",
     "src/thermal_efficiency/__init__.py": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805",
