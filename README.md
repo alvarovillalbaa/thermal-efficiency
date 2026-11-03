@@ -5,6 +5,9 @@ Last updated: 2026-11-04
 EN-04: offline thermal-system comparison SDK for heating, cooling and a 60°C
 process loop. Python 3.11+; execution needs only the standard library.
 
+Current delivery and proof limits are recorded in
+[release status](docs/release-status.json).
+
 ```sh
 PYTHONPATH=src python3.12 -m thermal_efficiency demo
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit

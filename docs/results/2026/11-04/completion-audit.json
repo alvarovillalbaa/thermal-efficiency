@@ -1,0 +1,39 @@
+{
+  "spec": "EN-04",
+  "audit_scope": "Single-spec development delivery: simulator, interfaces, synthetic experiment, thesis and publication",
+  "requirements_source": "docs/sources/EN-04-thermal-efficiency.md",
+  "acceptance_map": "docs/references/acceptance.md",
+  "tasks": {
+    "T01_service_boundary": "PASS: docs/references/model.md, protocol and nominal matched-service comparisons",
+    "T02_catalog_rights_domains": "PASS: original invented map catalog, reference register, source hashes and rejection tests",
+    "T03_baseline_controller_physics": "PASS: analytical RC/process/storage model, complete auxiliary/backup boundary and 22 unit tests",
+    "T04_surrogate_calibration_holdout": "PASS: grouped chronological protocol and fitted model; adverse dynamic result retained and model rejected",
+    "T05_factorial_uncertainty_failures": "PASS: main-v2 1296 attempts, 862 feasible, 434 infeasible, zero errors; all 30 contrasts and whole-block sensitivity",
+    "T06_envelopes_thesis": "PASS: three validated trajectory envelopes, SDK/CLI, thesis, model cards, table and figure"
+  },
+  "checks": {
+    "unit_tests": 22,
+    "CLI_checks": 6,
+    "independently_accounted_intervals": 31104,
+    "maximum_normalized_decimal_residual": 9.85e-16,
+    "FND01_envelopes": 26,
+    "linked_bundle": "PASS",
+    "tamper_rejections": 3,
+    "domain_schemas": 2,
+    "source_export_checks": 9,
+    "original_pilot_replay": "PASS",
+    "superseded_main_v1_replay": "PASS",
+    "current_main_v2_replay": "PASS",
+    "temporary_export_removed": true,
+    "diff_check": "PASS",
+    "AFS_placement": "PASS with expected missing full-shell recommendations; no full AFS installation claimed"
+  },
+  "human_research_review": "deferred_by_user",
+  "empirical_validation": false,
+  "fresh_installation": false,
+  "hosted_ci": false,
+  "physical_or_product_qualification": false,
+  "publication": "pending PR integration; see docs/release-status.json for authoritative current publication",
+  "required_remaining_development_actions": ["Publish and verify PR integration"],
+  "next_scientific_action": "Acquire permitted measured equipment maps and independent site/process data; preregister decision-sensitive thresholds and whole-regime temporal holdout before fitting."
+}
