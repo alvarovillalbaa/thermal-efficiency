@@ -1,0 +1,14 @@
+{
+  "protocol_id": "en04-surrogate-v1",
+  "calibration_groups": ["train-cold", "train-mild", "train-hot", "train-very-hot"],
+  "holdout_groups": ["holdout-cold-spike", "holdout-hot-spike"],
+  "calibration_end_utc": "2026-02-01T00:00:00Z",
+  "source_ids": ["invented-two-node-teacher-v1"],
+  "domain": {"outdoor_min_c": -20, "outdoor_max_c": 45, "heat_min_kw": -16, "heat_max_kw": 16, "max_dt_h": 0.25},
+  "thresholds": {"one_step_rmse_c": 0.1, "rollout_max_error_c": 0.25, "heat_equivalent_mae_kw": 0.8},
+  "threshold_rationale": "Reserve half of the 0.5 K comfort margin for model error; one-step tolerance 0.1 K; heat-equivalent error limited to 5% of the 16 kW rating. These engineering sensitivity choices precede fitting.",
+  "teacher": "independently coded 2R2C, air C=2, mass C=8 kWh/K; exterior H=.15 and coupling H=.25 kW/K; forward integration with 60 substeps per .25 h",
+  "acceptance": "All three held-out tolerances must pass. Otherwise do not use this surrogate for control. No model selection on holdout.",
+  "separation": "Whole 48 h teacher episodes. January training precedes March held-out weather/load spikes. No adjacent timestep split.",
+  "budget": {"max_teacher_episodes": 6, "max_provider_calls": 0, "max_purchased_spend_eur": 0}
+}

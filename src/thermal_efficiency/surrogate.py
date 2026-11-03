@@ -53,7 +53,7 @@ def fit_surrogate(calibration_data, protocol):
             "a_per_h": a, "b_k_kwh": b, "training_groups": sorted(groups),
             "training_end_utc": protocol["calibration_end_utc"],
             "domain": protocol["domain"], "source_ids": protocol["source_ids"],
-            "thresholds": protocol["thresholds"], "evidence_class": "simulation",
+            "thresholds": protocol["thresholds"], "evidence_class": "simulated",
             "limitations": ["Fit to an invented two-node teacher, not measured building data."]}
 
 

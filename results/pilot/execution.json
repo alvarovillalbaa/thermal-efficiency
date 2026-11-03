@@ -1,0 +1,16 @@
+{
+  "code_revision": "ead6dbeac22faf7d54e46839ae6e405d737ad1f2",
+  "completed_at": "2026-11-03T23:19:00.297492+00:00",
+  "compute": "local CPU; no GPU/provider calls; electrical energy not instrumented",
+  "ledger_sha256": "b5948d0a6c280536a709d32a9359f52e23c67b5ea951c3ec427edbdfa87b9f62",
+  "source_sha256": {
+    "scripts/study.py": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2",
+    "src/thermal_efficiency/__init__.py": "f4806a3bcf4f4d7b08d31c5f17f3539f3bbf4fb8c0c541f5a07ab7a823586db7",
+    "src/thermal_efficiency/__main__.py": "241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946",
+    "src/thermal_efficiency/envelope.py": "476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a",
+    "src/thermal_efficiency/fixtures.py": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20",
+    "src/thermal_efficiency/model.py": "9e94ae5761a1047fe9d6acd9a4b2b0438020b4a7a4bd1c15a8b0796436ff28c7",
+    "src/thermal_efficiency/surrogate.py": "46f98c3ef878ac4b013ee176b00858da9f58203f7a832152499aecb1cadce61d"
+  },
+  "wall_s": 0.08939008298330009
+}

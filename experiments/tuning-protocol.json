@@ -1,0 +1,12 @@
+{
+  "protocol_id": "en04-rule-tuning-v1",
+  "thresholds_eur_kwh": [0.12, 0.22, 0.36],
+  "charge_kw": [1, 2, 4],
+  "use_cases": ["heating", "cooling", "process"],
+  "architectures": ["storage", "recovery-storage"],
+  "scenario": "pilot regime=0/world=0/nominal only",
+  "scheduled_count": 54,
+  "selection": "Minimize sum of cost/reference cost over the six pilot architecture/use-case blocks. Ties choose lower charge power then threshold.",
+  "holdout_use": "No main cases or surrogate holdout may tune the rule.",
+  "budget": {"max_wall_time_s": 60, "max_provider_calls": 0, "max_purchased_spend_eur": 0}
+}

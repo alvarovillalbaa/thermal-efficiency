@@ -6,6 +6,10 @@ import math
 import time
 
 
+class PlanningInfeasible(ValueError):
+    """No predictive path satisfies the declared forecast and terminal state."""
+
+
 def finite(value, name, minimum=None):
     if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
         raise ValueError(f"{name} must be finite")
@@ -79,8 +83,12 @@ class ThermalPlant:
     heat_recovery: bool = False
     heating: EquipmentMap = field(default_factory=EquipmentMap)
     cooling: EquipmentMap = field(default_factory=cooling_map)
+    schema_version: str = "0.1.0"
+    units: dict = field(default_factory=lambda: {"power": "kW", "energy": "kWh", "temperature": "degC", "flow": "kg/s"})
 
     def __post_init__(self):
+        if self.schema_version != "0.1.0" or self.units != {"power": "kW", "energy": "kWh", "temperature": "degC", "flow": "kg/s"}:
+            raise ValueError("plant version/units")
         for name in ("rated_kw", "backup_kw", "pump_kw", "fan_kw", "control_kw",
                      "storage_kwh", "storage_power_kw", "loss_per_h"):
             finite(getattr(self, name), name, 0)
@@ -121,8 +129,11 @@ class ThermalScenario:
     source_ids: tuple = ("invented-scenarios-v1",)
     schema_version: str = "0.1.0"
     source_timezone: str = "UTC"
+    units: dict = field(default_factory=lambda: {"power": "kW", "energy": "kWh", "temperature": "degC", "time": "UTC"})
 
     def __post_init__(self):
+        if self.units != {"power": "kW", "energy": "kWh", "temperature": "degC", "time": "UTC"}:
+            raise ValueError("scenario units")
         if self.schema_version != "0.1.0" or self.use_case not in ("heating", "cooling", "process"):
             raise ValueError("unknown version or use case")
         if not self.intervals or self.source_timezone != "UTC" or not self.source_ids:
@@ -286,8 +297,9 @@ def storage_plan(plant, scenario, controller):
                 if new not in nxt or value < nxt[new][0]:
                     nxt[new] = (value, path+[new])
         costs = nxt
-    # Explicit deterministic fallback for forecasts with no feasible DP path.
-    return costs[scenario.terminal_store_kwh][1] if scenario.terminal_store_kwh in costs else storage_plan(plant, scenario, {"kind": "rule", "threshold_eur_kwh": threshold, "charge_kw": charge_limit})
+    if scenario.terminal_store_kwh not in costs:
+        raise PlanningInfeasible("no predictive path; using deterministic rule fallback")
+    return costs[scenario.terminal_store_kwh][1]
 
 
 def simulate(plant, scenario, controller="rule"):
@@ -297,7 +309,12 @@ def simulate(plant, scenario, controller="rule"):
     if isinstance(scenario, dict):
         scenario = ThermalScenario.from_record(scenario)
     started = time.perf_counter()
-    plan = storage_plan(plant, scenario, controller)
+    planning_fallback = None
+    try:
+        plan = storage_plan(plant, scenario, controller)
+    except PlanningInfeasible as error:
+        planning_fallback = str(error)
+        plan = storage_plan(plant, scenario, "rule")
     t, store = scenario.initial_c, scenario.initial_store_kwh
     trace, previous_command = [], (0., 0.)
     for i, row in enumerate(scenario.intervals):
@@ -400,8 +417,10 @@ def simulate(plant, scenario, controller="rule"):
                "seasonal_cooling_cop": energy("useful_cooling_kw")/e if e else None,
                "compressor_starts": sum(a and not b for a, b in zip(on, [False]+on[:-1])),
                "recovery_h": recovery, "fallback_intervals": sum(r["fallback"] for r in trace),
+               "planning_fallback": planning_fallback is not None,
                "maximum_normalized_balance_residual": max(abs(r["balance_residual_kwh"])/max(1., r["electrical_kw"]*r["dt_h"], r["useful_heating_kw"]*r["dt_h"], r["useful_cooling_kw"]*r["dt_h"]) for r in trace)}
     return {"schema_version": "0.1.0", "record_type": "ThermalTrace", "plant_id": plant.plant_id,
             "scenario_id": scenario.scenario_id, "controller": controller,
-            "evidence_class": "simulation", "status": "feasible" if comfort < 1e-6 and shortfall < 1e-6 and terminal_error < 1e-6 else "infeasible",
+            "evidence_class": "simulated", "planning_fallback": planning_fallback,
+            "status": "feasible" if comfort < 1e-6 and shortfall < 1e-6 and terminal_error < 1e-6 else "infeasible",
             "metrics": metrics, "trace": trace, "computation_s": time.perf_counter()-started}
