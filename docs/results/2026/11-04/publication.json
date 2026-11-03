@@ -1,0 +1,21 @@
+{
+  "repository": "alvarovillalbaa/thermal-efficiency",
+  "visibility": "private",
+  "pr_url": "https://github.com/alvarovillalbaa/thermal-efficiency/pull/1",
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-11-03T23:33:15Z",
+  "checked_head": "f4d140211b40c2edc1052e9ec4eb3410ba470641",
+  "merge_sha": "27ef836641e9a858c4fe2047103b48020cc395bc",
+  "checked_head_and_fetched_main_tree": "beaebf31212595e07cd92e2022a741c0ae787524",
+  "integration": "Standard GitHub merge API guarded by the checked head SHA; no force/admin gate bypass",
+  "remote_review_submissions": 0,
+  "remote_review_threads": 0,
+  "remote_commit_statuses": 0,
+  "remote_workflow_runs": 0,
+  "hosted_ci_proof": false,
+  "rulesets_query": "Unavailable on this private repository's GitHub plan; API returned 403, no settings changed",
+  "local_main": "Fast-forward synchronized after clean status check",
+  "cleanup": "Owned source-export and CLI temporary directories removed; no environments, databases or worktrees created",
+  "closure_commit": "Only README and durable release/publication evidence follow the checked merge; runtime and frozen artifacts remain byte-identical"
+}

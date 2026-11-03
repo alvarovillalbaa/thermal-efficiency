@@ -61,6 +61,12 @@ the span from first to last violation plus its next recovery interval; null
 means violation persists at horizon end. Defrost/backup dynamics are not modeled;
 backup energy itself is represented and tested.
 
+`comfort_kh` uses the end-of-interval temperature deviation times interval hours,
+an hourly rectangular estimate. It is not the exact continuous discomfort
+integral or a BOPTEST-comparable KPI. Nominal trajectories hold the fixed target
+through each constant-forcing interval; fault-period discomfort needs finer
+sampling before quantitative application outside these fixtures.
+
 The synthetic surrogate fits a one-node RC equation against a separately coded
 two-node teacher. Chronological groups are disjoint. Thresholds are fixed before
 fitting based on the 0.5 K comfort margin and 16 kW capacity; rejected surrogates

@@ -1,10 +1,18 @@
 {
   "spec": "EN-04",
-  "development_state": "verified_pending_publication",
+  "development_state": "complete",
   "release_type": "Offline thermal-system SDK, synthetic factorial sensitivity study and thesis",
   "repository": "alvarovillalbaa/thermal-efficiency",
   "visibility": "private",
-  "publication": "pending",
+  "publication": "merged",
+  "pr_url": "https://github.com/alvarovillalbaa/thermal-efficiency/pull/1",
+  "pr_state": "closed",
+  "merged": true,
+  "merged_at": "2026-11-03T23:33:15Z",
+  "merge_sha": "27ef836641e9a858c4fe2047103b48020cc395bc",
+  "merged_head": "f4d140211b40c2edc1052e9ec4eb3410ba470641",
+  "published_source_tree": "beaebf31212595e07cd92e2022a741c0ae787524",
+  "local_main_ref_synced": true,
   "human_research_review": "deferred_by_user",
   "empirical_validation": false,
   "fresh_installation": false,
@@ -14,5 +22,5 @@
   "completion_audit": "docs/results/2026/11-04/completion-audit.json",
   "verification": "docs/results/2026/11-04/verification.json",
   "source_export": "docs/results/2026/11-04/source-export.json",
-  "required_remaining_development_actions": ["Publish and verify PR integration"]
+  "required_remaining_development_actions": []
 }

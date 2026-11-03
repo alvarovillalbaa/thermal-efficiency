@@ -7,6 +7,8 @@ process loop. Python 3.11+; execution needs only the standard library.
 
 Current delivery and proof limits are recorded in
 [release status](docs/release-status.json).
+Development delivery is integrated in
+[PR #1](https://github.com/alvarovillalbaa/thermal-efficiency/pull/1).
 
 ```sh
 PYTHONPATH=src python3.12 -m thermal_efficiency demo

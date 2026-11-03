@@ -33,7 +33,7 @@
   "fresh_installation": false,
   "hosted_ci": false,
   "physical_or_product_qualification": false,
-  "publication": "pending PR integration; see docs/release-status.json for authoritative current publication",
-  "required_remaining_development_actions": ["Publish and verify PR integration"],
+  "publication": "PASS: PR #1 verified closed/merged at 27ef836641e9a858c4fe2047103b48020cc395bc; fetched main tree equals checked f4d1402 tree; local main fast-forward synchronized",
+  "required_remaining_development_actions": [],
   "next_scientific_action": "Acquire permitted measured equipment maps and independent site/process data; preregister decision-sensitive thresholds and whole-regime temporal holdout before fitting."
 }
