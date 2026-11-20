@@ -1,5 +1,9 @@
 # thermal-efficiency
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
+<!-- project-family:end -->
+
 Last updated: 2026-11-04
 
 EN-04: offline thermal-system comparison SDK for heating, cooling and a 60°C
