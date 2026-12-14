@@ -1,0 +1,80 @@
+{
+  "study": "en04/nist-room-radiant-tail-spacing/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "040322d6dc67b6a0c86bdff48815cb4c3605cae19b53f5bcf40bcd8c6ea29dc3",
+  "parent_spacing_receipt_sha256": "ef1537cab6e57d82485aa00b99cb5c6c7d35a2cb2e761fa074eca2e79eea39e9",
+  "source": "https://pages.nist.gov/netzero/data.html",
+  "primary": {
+    "calendar": "year2/0",
+    "gaps_h": {
+      "18": {
+        "extras": 146,
+        "penalty_K": {
+          "living_room": {
+            "MAE_K": "32200709/3232000000",
+            "p95_K": "3943/200000"
+          },
+          "master_bedroom": {
+            "MAE_K": "31832959/3232000000",
+            "p95_K": "711/50000"
+          }
+        },
+        "status": "feasible"
+      },
+      "19": {
+        "status": "unresolved"
+      }
+    },
+    "feasible_and_excluded_endpoints_h": [
+      18,
+      20
+    ],
+    "exact_integer_maximum": false
+  },
+  "checks": {
+    "candidate_issues": 1615,
+    "independently_reproduced_conditional_maxima": 141,
+    "focused_tests_per_runtime": 5,
+    "capture_python": "3.12.14",
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 202,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 24739318,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented conditional maximum",
+        "false exactness"
+      ]
+    },
+    "native_unit_tests": 22,
+    "native_replay_verified_rows": 1296,
+    "native_decimal_intervals": 31104,
+    "native_feasibility_envelopes": 3,
+    "fresh_installation": false
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-tail-spacing-v1/freeze.json": "040322d6dc67b6a0c86bdff48815cb4c3605cae19b53f5bcf40bcd8c6ea29dc3",
+    "successors/nist-room-radiant-tail-spacing-v1/results/first-attempt.json": "43f57454023ae4917f8be3321fb6a357965ed68920b2ff9f856c03e89a363705",
+    "successors/nist-room-radiant-tail-spacing-v1/results/study.json": "beb36489ffb3293f95b36e3891531d7c6529dc68c594a4002a6ec4dd47a2f8ed",
+    "successors/nist-room-radiant-tail-spacing-v1/results/audit.json": "899a91bbe499acd3b9a9636f098a87b2359488cd0c8c568cf237e45684dd7360",
+    "successors/nist-room-radiant-tail-spacing-v1/results/export-manifest.json": "4c58173216e93e3c38b31199e54500798896e1e78504a33bf2a503d7610add18",
+    "docs/results/2026/11-27/nist-room-radiant-tail-spacing-findings.md": "89c8fde8437fcfba7385904857f930f185a720c362371dc4abd2f81f5f62571e"
+  },
+  "evidence_boundary": "Hindsight reanalysis of the same archived house. 19 h unresolved by these registered weighted objectives."
+}

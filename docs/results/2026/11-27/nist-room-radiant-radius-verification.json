@@ -1,0 +1,108 @@
+{
+  "study": "nist-room-radiant-radius-v1",
+  "status": "PASS",
+  "freeze_sha256": "902adc89ad57a46cc9e0ffc78eefd879dfcd667da03a45a9b0d0797370863039",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "calendar": "year2/0",
+    "parent_receipt_sha256": "7587f46697f989c04a22d9d748b56c0427a2967bab0670d2cba996dc96c86a54"
+  },
+  "primary": {
+    "spacing_h": 19,
+    "integer_maximum_radius_uK": 5,
+    "minimum_added_reads_at_maximum": 138,
+    "higher_radius_excluded_uK": 6,
+    "lower_count_excluded": 137
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 3,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "literal_audit": {
+      "best_witness": {
+        "extra_reads": 138,
+        "slack": [
+          750,
+          0,
+          276,
+          15
+        ]
+      },
+      "candidate_issues": 1615,
+      "count_certificates": [
+        {
+          "cap": 138,
+          "extra_reads": 138,
+          "slack": [
+            750,
+            0,
+            276,
+            15
+          ]
+        },
+        {
+          "cap": 137,
+          "excluded_leaves": 1997
+        }
+      ],
+      "inherited_radius_excluded_leaves": 15834,
+      "probe": {
+        "extra_reads": 139,
+        "slack": [
+          1024,
+          0,
+          4680,
+          15
+        ]
+      },
+      "scored_issues": 3232,
+      "status": "PASS",
+      "study_sha256": "5c78c08b92144a2eec465a0af78701385f06f96a0c6a89434a78c8b4b1a07f49"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 243,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 24992614,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented minimum",
+        "altered optimal witness",
+        "incomplete count exclusion"
+      ]
+    },
+    "native_unit_tests": 22,
+    "native_verified_rows": 1296,
+    "native_decimal_intervals": 31104,
+    "native_envelopes": 3,
+    "native_verifier_read_only": true,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-radius-v1/freeze.json": "902adc89ad57a46cc9e0ffc78eefd879dfcd667da03a45a9b0d0797370863039",
+    "successors/nist-room-radiant-radius-v1/results/first-attempt.json": "e4550b7a389381a087ba854e4742daa6318feb3334f408bfdb9061699c784259",
+    "successors/nist-room-radiant-radius-v1/results/study.json": "5c78c08b92144a2eec465a0af78701385f06f96a0c6a89434a78c8b4b1a07f49",
+    "successors/nist-room-radiant-radius-v1/results/audit.json": "c59b5a770b233a412853758663421e435495c20c5e67cf3c00603b799c68a3d9",
+    "successors/nist-room-radiant-radius-v1/results/export-manifest.json": "b91031c2cc87685610a188f029faab2831a622164d1030fdc4adc0286761d4da",
+    "docs/results/2026/11-27/nist-room-radiant-radius-findings.md": "cb554a45d6935eb2826cd00858085afb3460bda120ff111a6b632c370eed9c8c"
+  },
+  "evidence_boundary": "Hindsight on one archived calendar and the frozen independent integer post-admission input-offset model. Sensor calibration and prospective acquisition remain open. Isolated replay used same-volume hard links. Fresh installation remains unverified."
+}

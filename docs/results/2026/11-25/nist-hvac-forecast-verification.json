@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "joined_hours": 8761,
+    "pair_outcomes": {
+      "living_room": {
+        "partition_edge/partition_edge": 2,
+        "test/high_to_high": 2541,
+        "test/high_to_low": 130,
+        "test/low_to_high": 131,
+        "test/low_to_low": 1500,
+        "test/missing": 27,
+        "test/room_or_weather_screen": 13,
+        "train/high_to_high": 2556,
+        "train/high_to_low": 148,
+        "train/low_to_high": 150,
+        "train/low_to_low": 1431,
+        "train/missing": 117,
+        "train/room_or_weather_screen": 14
+      },
+      "master_bedroom": {
+        "partition_edge/partition_edge": 2,
+        "test/high_to_high": 2541,
+        "test/high_to_low": 130,
+        "test/low_to_high": 131,
+        "test/low_to_low": 1500,
+        "test/missing": 27,
+        "test/room_or_weather_screen": 13,
+        "train/high_to_high": 2556,
+        "train/high_to_low": 148,
+        "train/low_to_high": 150,
+        "train/low_to_low": 1431,
+        "train/missing": 117,
+        "train/room_or_weather_screen": 14
+      }
+    },
+    "scored_residuals": 43020,
+    "source_rows": {
+      "hvac": 8761,
+      "indoor": 8761,
+      "outdoor": 8761
+    },
+    "test_pairs": 8604,
+    "train_pairs": 8570,
+    "union_hours": 8761
+  },
+  "files_sha256": {
+    "thermal-efficiency/docs/results/2026/11-25/nist-hvac-forecast-development.json": "ab442cc9d31fdcd7000865ff0eb152e2b0b705d5b3068d799c03fd1f86b5a53e",
+    "thermal-efficiency/docs/results/2026/11-25/nist-hvac-forecast-findings.md": "b196eddd5c2fa294fa16646782f9ac53094ac52200bf69aca4a9f6b9a92a1f29",
+    "thermal-efficiency/docs/results/2026/11-25/nist-hvac-forecast-first.json": "8d6c9b72de2e13c8bcd3ca8ef52343ccf0b2cc8d7c89d2e35d0d5738c38fd734",
+    "thermal-efficiency/docs/results/2026/11-25/nist-hvac-forecast-native.json": "99efd6fd17adc093ef567631dd7bedadcd36308a0c968da24a4b78c478fa5a77",
+    "thermal-efficiency/docs/results/2026/11-25/nist-hvac-forecast-python311.json": "33490f8b3710a3f4ce68372e55602125a6949f2aa4593e7baafb85dffae53db1",
+    "thermal-efficiency/docs/results/2026/11-25/nist-hvac-forecast-python312.json": "1771af7e04bc7e93d113f0753886b31105fbfb05163d08628647a37093ffb4ed",
+    "thermal-efficiency/docs/results/2026/11-25/nist-hvac-forecast-workspace.json": "fa5863f0d18fc0a6d66c877533d169e940e134393de7b388c49904f462851a75",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/README.md": "99cb7137e5bb321b822e034be1843303a0962926addd805731b7dba06f54e6e4",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/freeze.json": "9d6e066be2bdd1e86a86238575e1b099f000a015b0faafe7299f3c0c12fcdbb0",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/independent.py": "9da6b7e2349fed33bfa1b0c1b00c45f952a6115533a7d769f675dbb3e5a7e3c3",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/protocol.json": "f92c5613b42b1ecc5d07c7643c380bc8f32f8342b1b3fc55d5a228d8e095c30a",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/regression.py": "0b369f6e423967a0eddb53c83c3a99c9a3527e8e4a010ad305cb735512c950c8",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/results/audit.json": "7444fa8b1dab641f2d492807eec7954a6539dad479930c189047b34fb0238265",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/results/first-attempt.json": "1e48cda5f7a312ff22bdd06d9de73a9fa0f2ff499599492a19277631e359942a",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/results/study.json": "c9d4a669d7f706a13d26e2022a17e7b1bb5af702cb0868b0b01d9aba04f68b2b",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/run.py": "928fcc762f33d04f99bcf52ff3dca1984e3728025ae4b710c5e326cf3dbf04be",
+    "thermal-efficiency/successors/nist-hvac-forecast-v1/tests/test_forecast.py": "6cf6fbae40b9885ce88d0ae290fd036c0ad0e207ca7a064f59dbc9dc43634224"
+  },
+  "freeze_sha256": "9d6e066be2bdd1e86a86238575e1b099f000a015b0faafe7299f3c0c12fcdbb0",
+  "fresh_installation": false,
+  "measured_forecast_inputs": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 952,
+  "scientific_sha256": {
+    "audit": "7444fa8b1dab641f2d492807eec7954a6539dad479930c189047b34fb0238265",
+    "study": "c9d4a669d7f706a13d26e2022a17e7b1bb5af702cb0868b0b01d9aba04f68b2b"
+  },
+  "status": "PASS",
+  "thermal_delivery_or_efficiency_validated": false
+}

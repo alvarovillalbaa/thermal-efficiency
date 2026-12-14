@@ -1,0 +1,12 @@
+{
+  "status": "HISTORICAL_REPLAY_REFUSED",
+  "first_command": "docs/results/2026/11-18/continuous-comfort-native-checks.json",
+  "pilot_frozen_source_files_differing_from_current": [
+    "src/thermal_efficiency/__init__.py",
+    "src/thermal_efficiency/model.py",
+    "src/thermal_efficiency/surrogate.py"
+  ],
+  "current_native_main_verification_passed": true,
+  "source_or_pilot_freeze_edited": false,
+  "archived_source_export_or_fresh_install": "NOT_EXECUTED_storage_guard_failed"
+}

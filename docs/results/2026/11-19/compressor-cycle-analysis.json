@@ -1,0 +1,211 @@
+{
+  "CSV": {
+    "compressor-cycle-dwell.csv": {
+      "bytes": 6339,
+      "rows": 27,
+      "sha256": "23f6a01d5c48ff7be117e5d2af4a7773376e62b3eabbd1166e038c5a3efbd17c"
+    },
+    "compressor-cycle-profiles.csv": {
+      "bytes": 647,
+      "rows": 3,
+      "sha256": "2f2fa14ad881f390248c1538417eccff8f0d796028179e365378fba29a4125a1"
+    },
+    "compressor-cycle-startup.csv": {
+      "bytes": 12662,
+      "rows": 108,
+      "sha256": "c9ff61fe2fb23715068955d56b82a3ca6ccff4f40e8108912fea304e98d06bcb"
+    }
+  },
+  "all_three_period_brackets_rounded_outward": true,
+  "annual_efficiency": false,
+  "audit_counts": {
+    "Decimal100_period_roots_inside_brackets": 3,
+    "additional_dwell_witness_queries": 41,
+    "all_period_queries": 87,
+    "available_energy_ledgers": 56,
+    "continuous_period_certificates": 3,
+    "dwell_cases_checked": 27,
+    "mean_pass_peak_fail_witnesses": 48,
+    "rational_and_Decimal100_temperature_pairs": 128,
+    "retained_unavailable_slots": 52,
+    "startup_slots_checked": 108
+  },
+  "available_cycles_exceed_instantaneous_modulator_cap": 56,
+  "counts": {
+    "dwell_cases": 27,
+    "dwell_statuses": {
+      "FEASIBLE": 14,
+      "INFEASIBLE": 13
+    },
+    "profiles": 3,
+    "startup_rows": 108,
+    "startup_statuses": {
+      "AVAILABLE": 56,
+      "UNAVAILABLE_INFEASIBLE": 52
+    }
+  },
+  "equipment_calibration": false,
+  "maximum_witness_optimality_gap_kw": {
+    "$q": "65536/262264504707"
+  },
+  "mean_pass_peak_fail_witnesses": 48,
+  "new_downstream_offer_admission": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "phase_matching_is_analytic_not_a_finite_command_replay": true,
+  "physical_validation": false,
+  "pins": {
+    "audit": "e1aaaeabe1d7eaf61d1b87e2d6c7442bb3ee30057b968bcf94465489f14f8aa0",
+    "freeze": "caa56a28f3515ba33a5a01b6f411b5cfe7ee04aef50e01b59f419d91f991bfb7",
+    "study": "028673262187ee7bffd1c998d79051f0cb2a1e1db5ba7defc06cac5d4302d26a"
+  },
+  "profile_display": [
+    {
+      "COP_exact": "12/5",
+      "air_c": "-10",
+      "break_even_lower_kwh_exact": "30418227/167772160",
+      "break_even_lower_kwh_out6": "0.181306",
+      "break_even_upper_kwh_exact": "3802281/20971520",
+      "break_even_upper_kwh_out6": "0.181307",
+      "duty_exact": "11/32",
+      "feasible_dwell_cases": 4,
+      "infeasible_dwell_cases": 5,
+      "period_lower_h_exact": "1448487/1048576",
+      "period_lower_h_out6": "1.381384",
+      "period_upper_h_exact": "181061/131072",
+      "period_upper_h_out6": "1.381386",
+      "profile_id": "air_-10"
+    },
+    {
+      "COP_exact": "29/10",
+      "air_c": "0",
+      "break_even_lower_kwh_exact": "1190355/4194304",
+      "break_even_lower_kwh_out6": "0.283802",
+      "break_even_upper_kwh_exact": "9522845/33554432",
+      "break_even_upper_kwh_out6": "0.283803",
+      "duty_exact": "7/32",
+      "feasible_dwell_cases": 4,
+      "infeasible_dwell_cases": 5,
+      "period_lower_h_exact": "238071/131072",
+      "period_lower_h_out6": "1.816337",
+      "period_upper_h_exact": "1904569/1048576",
+      "period_upper_h_out6": "1.816339",
+      "profile_id": "air_0"
+    },
+    {
+      "COP_exact": "17/5",
+      "air_c": "10",
+      "break_even_lower_kwh_exact": "21944155/33554432",
+      "break_even_lower_kwh_out6": "0.653986",
+      "break_even_upper_kwh_exact": "27430201/41943040",
+      "break_even_upper_kwh_out6": "0.653987",
+      "duty_exact": "3/32",
+      "feasible_dwell_cases": 6,
+      "infeasible_dwell_cases": 3,
+      "period_lower_h_exact": "3783475/1048576",
+      "period_lower_h_out6": "3.608202",
+      "period_upper_h_exact": "945869/262144",
+      "period_upper_h_out6": "3.608204",
+      "profile_id": "air_10"
+    }
+  ],
+  "relative_input_counts": {
+    "HIGHER": 8,
+    "LOWER": 48
+  },
+  "status": "PASS",
+  "unavailable_slots_retained": true,
+  "version": "en04/compressor-cycle/1.0.0",
+  "zero_startup_mild_example_selected_after_capture": {
+    "case_id": "air_10-on1/20-off1/20",
+    "optimum": {
+      "break_even_startup_kwh": [
+        {
+          "$q": "21944155/33554432"
+        },
+        {
+          "$q": "27430201/41943040"
+        }
+      ],
+      "cycle_peak_kw": {
+        "$q": "4187/850"
+      },
+      "mean_input_kw": [
+        {
+          "$q": "6527/13600"
+        },
+        {
+          "$q": "6527/13600"
+        }
+      ],
+      "minus_modulator_kw": [
+        {
+          "$q": "-29/160"
+        },
+        {
+          "$q": "-29/160"
+        }
+      ],
+      "modulator_input_and_cap_kw": {
+        "$q": "281/425"
+      },
+      "period_choice": "all_admitted_periods",
+      "relative_input": "LOWER"
+    },
+    "startup_energy_kwh": {
+      "$q": "0"
+    },
+    "status": "AVAILABLE",
+    "witness": {
+      "electrical_components": {
+        "active_aux_kwh": {
+          "$q": "2270085/33554432"
+        },
+        "compressor_kwh": {
+          "$q": "56752125/35651584"
+        },
+        "control_kwh": {
+          "$q": "151339/2097152"
+        },
+        "startup_kwh": {
+          "$q": "0"
+        }
+      },
+      "electrical_total_kwh": {
+        "$q": "987789653/570425344"
+      },
+      "environment_exchange_kwh": {
+        "$q": "-3783475/524288"
+      },
+      "instantaneous_cap_pass": false,
+      "internal_heat_kwh": {
+        "$q": "3783475/2097152"
+      },
+      "mean_cap_pass": true,
+      "mean_input_kw": {
+        "$q": "6527/13600"
+      },
+      "off_h": {
+        "$q": "109720775/33554432"
+      },
+      "on_h": {
+        "$q": "11350425/33554432"
+      },
+      "optimality_gap_mean_kw_upper": {
+        "$q": "0"
+      },
+      "period_h": {
+        "$q": "3783475/1048576"
+      },
+      "useful_heat_kwh": {
+        "$q": "11350425/2097152"
+      },
+      "zone_balance_residual_kwh": {
+        "$q": "0"
+      },
+      "zone_inventory_change_kwh": {
+        "$q": "0"
+      }
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "FND_source_changed": false,
+  "artifacts": [
+    {
+      "path": "nist-hvac-freeze.artifact.json",
+      "sha256": "6c11a793aba83f9d493f26ef56e4163887cedafd3703dfcb82789b237e1d2758"
+    },
+    {
+      "path": "nist-hvac-source-binding.artifact.json",
+      "sha256": "566bc5aa451392b81baa9f73a1909fdc55a84126de580dd9131a809c8b5b9607"
+    },
+    {
+      "path": "nist-hvac-study.artifact.json",
+      "sha256": "905f7aced5e58e7f50ff9ea3b76714746a41f96ee9255149cb95f3aaccc44b38"
+    },
+    {
+      "path": "nist-hvac-audit.artifact.json",
+      "sha256": "8af5618f13d1bd373d0ba0865fe1ece9b40f8c009c285dc5a2ef0ac8b1e8c54b"
+    },
+    {
+      "path": "nist-hvac-analysis.artifact.json",
+      "sha256": "7d26ce2a7c7eb74bf0fd3b2078288b861cec159009074c051937df34bf30eddf"
+    },
+    {
+      "path": "nist-hvac-table.artifact.json",
+      "sha256": "3d440f73a8a82913c8a7e5044df286e7dd65510c92c88f4367b28fc1b2b31735"
+    }
+  ],
+  "checks": [
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "heatpump_units_mismatch",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "heatpump_units_mismatch",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "heatpump_units_mismatch",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "heatpump_units_mismatch",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "heatpump_units_mismatch",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "table",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "table",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "table",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "heatpump_units_mismatch",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "dataset",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "dataset",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split.count",
+          "message": "Split membership must account for every declared row",
+          "path": "/splits"
+        },
+        {
+          "code": "reported_month_membership",
+          "path": "splits"
+        }
+      ],
+      "tamper": "row_count"
+    },
+    {
+      "artifact": "dataset",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split.count",
+          "message": "Split membership must account for every declared row",
+          "path": "/splits"
+        },
+        {
+          "code": "reported_month_membership",
+          "path": "splits"
+        }
+      ],
+      "tamper": "split"
+    },
+    {
+      "artifact": "dataset",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "unsupported_source_authority",
+          "path": "rights"
+        }
+      ],
+      "tamper": "rights"
+    }
+  ],
+  "created_at": "2026-11-19T15:47:28.279747+00:00",
+  "dataset": {
+    "path": "nist-hvac-dataset.json",
+    "sha256": "3dbb6274d71b22972621dd83c3876bfe11f137f6a78a0b57e4deb815fba31cf2"
+  },
+  "hourly_data_acquired": false,
+  "literature_facility_month_records": 24,
+  "new_measurements": 0,
+  "physical_validation": false,
+  "selected_source_cells": 168,
+  "source_assessors": 1,
+  "status": "PASS",
+  "structured_tamper_refusals": 22
+}

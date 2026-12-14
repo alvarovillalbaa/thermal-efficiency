@@ -1,0 +1,86 @@
+{
+  "study": "nist-room-radiant-robustness-v1",
+  "status": "PASS",
+  "freeze_sha256": "e573425506137eeb337292f7d6c7ad7752775e292df494920a8838f0cac188fe",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "calendar": "year2/0",
+    "parent_receipt_sha256": "b52a76779dd423de1b9177170fbdd385ddd5ff43f4b25c53c4449a0e20102a60"
+  },
+  "primary": {
+    "integer_uK_grid": true,
+    "archived_18h_maximum_uK": 77,
+    "archived_19h_maximum_uK": 0,
+    "every_19h_schedule_excluded_at_uK": 6,
+    "optimal_19h_radius_inclusive_uK": [
+      0,
+      5
+    ],
+    "unresolved_probe_uK": 3,
+    "node_budget_at_unresolved_probe": 65536
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "literal_audit": {
+      "audit_version": "1.0.1",
+      "best_new_witness": null,
+      "candidate_issues": 1615,
+      "excluded_leaves": 15848,
+      "literal_endpoint_radii": 20,
+      "scored_issues": 3232,
+      "search_unresolved": true,
+      "searched_radii": 16,
+      "status": "PASS",
+      "study_sha256": "bb8df4264b530c1e232227fd322d87cbc371e42e28070e2a6d8bdbfae9e055e3"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 231,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 24921565,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented worst-case slack",
+        "false search bound",
+        "incomplete exclusion"
+      ]
+    },
+    "native_unit_tests": 22,
+    "native_verified_rows": 1296,
+    "native_decimal_intervals": 31104,
+    "native_envelopes": 3,
+    "native_verifier_read_only": true,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-robustness-v1/freeze.json": "e573425506137eeb337292f7d6c7ad7752775e292df494920a8838f0cac188fe",
+    "successors/nist-room-radiant-robustness-v1/results/first-attempt.json": "f670f6c6e6588dc207394cf9b83aa1d8585146902e84b41ddd12cf50916e019f",
+    "successors/nist-room-radiant-robustness-v1/results/study.json": "bb8df4264b530c1e232227fd322d87cbc371e42e28070e2a6d8bdbfae9e055e3",
+    "successors/nist-room-radiant-robustness-v1/results/audit.json": "aeb417c81e94d00c6e8f03f9fc037167db7cd5e807914f13df7ea722a0a722b7",
+    "successors/nist-room-radiant-robustness-v1/results/export-manifest.json": "b8c988bb7a7f2afc47ba77cf5d93c87117bf6b94218f15b07fa15c88ab8e9f6a",
+    "successors/nist-room-radiant-robustness-v1/audits/v1.0.1/first-failure.json": "8e4c10b10d7d4bc3f15a72eb8e155bf6658fe407a3781503cec9fe47b037ea03",
+    "successors/nist-room-radiant-robustness-v1/audits/v1.0.1/check.py": "bc7e4cf372528d6e6811c3391bf4b515228cb1b5aff06ba823b4a5ba34912475",
+    "docs/results/2026/11-27/nist-room-radiant-robustness-findings.md": "8b4e934b9c5b3d0a5812b281c2893312fd46d7e9b302cce459ceafb309a40190"
+  },
+  "evidence_boundary": "Exact nominal-comparator sensitivity after input quantization and screening on one archived building calendar. Sensor calibration, correlated errors and prospective scheduling remain open. Isolated replay used same-volume hard links. Fresh installation remains unverified."
+}

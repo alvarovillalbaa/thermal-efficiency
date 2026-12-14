@@ -1,0 +1,55 @@
+{
+  "denial_probes_per_process": 6,
+  "exact_replay": true,
+  "files_sha256": {
+    "docs/results/2026/12-02/nrel-field-cop-boundary-verification.json": "087a044e31b3c45089c0f993933823d9cd89e8a17f0d8ad3e400860ad6dce9f5",
+    "successors/nrel-auxiliary-weather-v1/README.md": "621161cc72c29cd59a50ea4bec0efee283bd267a87b20acf683c374ae6a06a56",
+    "successors/nrel-auxiliary-weather-v1/audit_weather.py": "d6871f4c9a9b373f54d587a3f21e1fc8656b8e8a833c304ba34309afd0eab25c",
+    "successors/nrel-auxiliary-weather-v1/freeze.json": "4fb414fe8a8cf607c22d713e1bd761910ba45335ecae66c456c2955d88bc5f4d",
+    "successors/nrel-auxiliary-weather-v1/protocol.json": "73ba530249b138db78ae00ab2787a6edcc171d5e7922dbfaf117d7396660c865",
+    "successors/nrel-auxiliary-weather-v1/results/first-attempt.json": "15782e33c2ec225724db187f5a603c4bc7477e0af99668d3c0e614aa5fdddf59",
+    "successors/nrel-auxiliary-weather-v1/results/study.json": "3b5746848ea16302671d5ad4af975a992b752fa246110656782970b4f07a4373",
+    "successors/nrel-auxiliary-weather-v1/run_weather.py": "2de84cddddaed50238c882243b892d31987be176ee5b30517ee18e5b2ed563ba",
+    "successors/nrel-auxiliary-weather-v1/table12-doe.tsv": "b1c74a58eac46e28b59d07e1f90de5e6b14cef52b0732019be7f57eeddf58b23",
+    "successors/nrel-auxiliary-weather-v1/table12-nrel.csv": "4df119c6573cb03be52c2c7fc93ecc16c5fd69fedddc3d3146ec3dea7ec89a5b",
+    "successors/nrel-field-cop-boundary-v1/README.md": "6a1c6f6a460715db18f62e5e067defa3230f34bb0fbc24ae06ca8ed282a88fa3",
+    "successors/nrel-field-cop-boundary-v1/audit.py": "8f32a510e00ade3004283c8b5c2bcb750203f1bb8c7bf456f6cc203f0fbbeb1c",
+    "successors/nrel-field-cop-boundary-v1/freeze.json": "5a42df26331a0f1aadcbad9e61b18a818d307c2954ead8d776db23493ce1b3b9",
+    "successors/nrel-field-cop-boundary-v1/ledger.py": "433d80fb1bdcb1076fee2b47ad533d78f19a08027d6a5416e88d4f4427923423",
+    "successors/nrel-field-cop-boundary-v1/metric-rows.csv": "07487424b6af5ac318cfa79631035031a8245474299407fb6e8cc8eba54e832d",
+    "successors/nrel-field-cop-boundary-v1/protocol.json": "79e46e845da0b4e0c5d8208ca53b7952f420c2c016dbbdad0c2377c23e61be8f",
+    "successors/nrel-field-cop-boundary-v1/results/first-attempt.json": "900afd36e7337b86df86e1d9e0893b418f5c84547e1b13ee89f4e1ee40019e74",
+    "successors/nrel-field-cop-boundary-v1/results/study.json": "fa62d7d5a3f17d1fc06f43c767f90a2b89436b64f4012e7348c876114e12e6b8",
+    "successors/nrel-field-cop-boundary-v1/run.py": "ed15d4156dcb0fb5db17a014a19197db79b7afb8b6e0db3f7d3dffe610950c4b",
+    "successors/nrel-field-cop-boundary-v1/site-rows.csv": "29a8e1d8967466cb4ccca8c5448dbe85d860f21ab6d0779c0160fc33a5775ae9",
+    "tools/verify_nrel_auxiliary_weather_export.py": "2f37be23109caa14f4b5bee0c58555e5aaf3dc984d87c6ac3e46355b3f3ebaf2"
+  },
+  "freeze_sha256": "4fb414fe8a8cf607c22d713e1bd761910ba45335ecae66c456c2955d88bc5f4d",
+  "gitless": true,
+  "independent_audit": {
+    "freeze_sha256": "4fb414fe8a8cf607c22d713e1bd761910ba45335ecae66c456c2955d88bc5f4d",
+    "site_pair_roles_checked": 110,
+    "site_ratio_bounds_checked": 48,
+    "source_bin_pairs_checked": 108,
+    "source_sites_checked": 12,
+    "status": "PASS",
+    "study": "en04/nrel-auxiliary-weather/1.0.0",
+    "study_sha256": "3b5746848ea16302671d5ad4af975a992b752fa246110656782970b4f07a4373",
+    "supporting_vertices_checked": 1152,
+    "toy_ratio_controls": 4
+  },
+  "logical_bytes": 119717,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 21,
+  "status": "PASS",
+  "study_sha256": "3b5746848ea16302671d5ad4af975a992b752fa246110656782970b4f07a4373",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "wrong study pin rejected",
+    "replay": "wrong freeze pin rejected"
+  }
+}

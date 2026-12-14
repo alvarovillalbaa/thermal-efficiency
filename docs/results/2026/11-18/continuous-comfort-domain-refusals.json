@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "in_memory_only": true,
+  "checks": [
+    {
+      "case": "omitted_row",
+      "rejected": true,
+      "reason": "incomplete source matrix"
+    },
+    {
+      "case": "duplicate_identity",
+      "rejected": true,
+      "reason": "duplicate source identity"
+    },
+    {
+      "case": "fabricated_process_metric",
+      "rejected": true,
+      "reason": "process metric fabricated"
+    },
+    {
+      "case": "reversed_comfort_box",
+      "rejected": true,
+      "reason": "unordered bound"
+    },
+    {
+      "case": "false_legacy_relation",
+      "rejected": true,
+      "reason": "legacy comparison changed"
+    },
+    {
+      "case": "false_comfort_screen",
+      "rejected": true,
+      "reason": "continuous comfort diagnostic changed"
+    },
+    {
+      "case": "invented_duration",
+      "rejected": true,
+      "reason": "violation exceeds occupied horizon"
+    },
+    {
+      "case": "reversed_gap_metadata",
+      "rejected": true,
+      "reason": "native endpoint mismatch"
+    }
+  ]
+}

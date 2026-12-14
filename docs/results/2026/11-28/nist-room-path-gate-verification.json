@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "study": "en04/nist-room-path-gate/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "102200d2c6fb01c21a57c883143d78aa6dcbea13",
+  "source": "https://pages.nist.gov/netzero/data.html",
+  "evidence_scope": "Screened hourly indoor averages during two operating periods of the same NIST test house. Twelve-hour deviations from the stale reading under the inherited clock model.",
+  "admission": {
+    "calibration": {
+      "calendar_days": 150,
+      "complete_days": 143,
+      "excluded_endpoints": 368,
+      "partial_days": 7
+    },
+    "full_transfer": {
+      "calendar_days": 365,
+      "complete_days": 337,
+      "days_without_endpoints": 11,
+      "excluded_endpoints": 982,
+      "partial_days": 17
+    },
+    "matched_transfer": {
+      "calendar_days": 150,
+      "complete_days": 132,
+      "days_without_endpoints": 9,
+      "excluded_endpoints": 624,
+      "partial_days": 9
+    }
+  },
+  "calibration_thresholds": {
+    "endpoint": {
+      "calibration_days_below_cutoff": 13,
+      "n": 143,
+      "rank": 14,
+      "strict_cutoff_K": "14622623906746602707290336806619847667128054975274261093435499512966246448235984168499900942139/54543575618005313368705598958029884874182137507765434931490532117711699842620780389000000000000000"
+    },
+    "path": {
+      "calibration_days_below_cutoff": 13,
+      "n": 143,
+      "rank": 14,
+      "strict_cutoff_K": "5633488597663916972042600238764097496810998333061026391073946394885693092715066910219765806713/27271787809002656684352799479014942437091068753882717465745266058855849921310390194500000000000000"
+    }
+  },
+  "periods": {
+    "calibration": {
+      "days": 143,
+      "totals": {
+        "endpoint_declarations": 34,
+        "endpoint_excursions": 1542,
+        "endpoint_false_endpoints": 15,
+        "endpoint_false_paths": 24,
+        "intermediate_only_excursions": 1951,
+        "path_declarations": 26,
+        "path_excursions": 3493,
+        "path_false_endpoints": 11,
+        "path_false_paths": 17,
+        "roles": 6864
+      },
+      "days_with": {
+        "endpoint_declarations": 27,
+        "endpoint_excursions": 141,
+        "endpoint_false_endpoints": 13,
+        "endpoint_false_paths": 19,
+        "intermediate_only_excursions": 142,
+        "path_declarations": 21,
+        "path_excursions": 142,
+        "path_false_endpoints": 9,
+        "path_false_paths": 13
+      }
+    },
+    "full_transfer": {
+      "days": 337,
+      "totals": {
+        "endpoint_declarations": 74,
+        "endpoint_excursions": 3826,
+        "endpoint_false_endpoints": 22,
+        "endpoint_false_paths": 41,
+        "intermediate_only_excursions": 2720,
+        "path_declarations": 62,
+        "path_excursions": 6546,
+        "path_false_endpoints": 18,
+        "path_false_paths": 34,
+        "roles": 16176
+      },
+      "days_with": {
+        "endpoint_declarations": 55,
+        "endpoint_excursions": 307,
+        "endpoint_false_endpoints": 18,
+        "endpoint_false_paths": 33,
+        "intermediate_only_excursions": 323,
+        "path_declarations": 48,
+        "path_excursions": 334,
+        "path_false_endpoints": 14,
+        "path_false_paths": 28
+      }
+    },
+    "matched_transfer": {
+      "days": 132,
+      "totals": {
+        "endpoint_declarations": 37,
+        "endpoint_excursions": 1480,
+        "endpoint_false_endpoints": 12,
+        "endpoint_false_paths": 20,
+        "intermediate_only_excursions": 989,
+        "path_declarations": 30,
+        "path_excursions": 2469,
+        "path_false_endpoints": 11,
+        "path_false_paths": 18,
+        "roles": 6336
+      },
+      "days_with": {
+        "endpoint_declarations": 24,
+        "endpoint_excursions": 114,
+        "endpoint_false_endpoints": 9,
+        "endpoint_false_paths": 16,
+        "intermediate_only_excursions": 124,
+        "path_declarations": 20,
+        "path_excursions": 130,
+        "path_false_endpoints": 8,
+        "path_false_paths": 14
+      }
+    }
+  },
+  "checks": {
+    "focused_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "owner_unit_tests": 22,
+    "workspace_unit_tests": 23,
+    "native_verifier": {
+      "attempt_rows": 1296,
+      "accounted_intervals": 31104,
+      "exact_replay": true,
+      "feasibility_envelopes": 3
+    },
+    "independent_audit": {
+      "calibration_ranks_checked": 2,
+      "indoor_source_bodies_checked": 2,
+      "inherited_12h_forecast_metric_groups": 16,
+      "literal_future_hour_values_checked": 276480,
+      "literal_origin_values_checked": 23040,
+      "period_policy_scores_checked": 6,
+      "status": "PASS",
+      "study_sha256": "7ba1f971dea780843cf4c3d29209bde2b723a8fb303c9d99fb4efab9b8cc4931",
+      "unique_room_roles_checked": 23040
+    },
+    "gitless_stage_files": 97,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "docs/results/2026/11-25/nist-room-day-bands-verification.json": "19b51901e6d3027d8fc1983dde907b26bd279839fef29dee66eb46048d90e474",
+    "docs/results/2026/11-28/nist-room-excursion-gate-verification.json": "73d0a2e35b936b825bdc16a6db4fc9e8ca7045523fcf45fca60c8d094f2284fc",
+    "successors/nist-room-path-gate-v1/README.md": "84cd1eb4914ec7154feb044a500b2e1a949dc91c90a97bc76f23e43f4e1d531c",
+    "successors/nist-room-path-gate-v1/protocol.json": "cd195c0dde2987fec204c67f438460c983f2d7b6bb892e51fed106dddb46fc67",
+    "successors/nist-room-path-gate-v1/freeze.json": "aebc6d59bcd848a3eff6b81f17b224bb44d6f0b8ae90b84883ccc6e208dd5d6e",
+    "successors/nist-room-path-gate-v1/results/first-attempt.json": "308be3ce4d4e62d8a6c97e8186f03109a4eeade93fa5ffee9be9de3a61371eae",
+    "successors/nist-room-path-gate-v1/results/study.json": "7ba1f971dea780843cf4c3d29209bde2b723a8fb303c9d99fb4efab9b8cc4931",
+    "successors/nist-room-path-gate-v1/results/audit.json": "1ee2d3480de5a5e81f79b185f30ac092cc450e0bec1a25911cbc4eb65b909aef",
+    "successors/nist-room-path-gate-v1/results/export-manifest.json": "a54052f4b34fb66ab702e98d1c819d29e6d35b338a625e4d9f415ab0cbc7f054",
+    "docs/results/2026/11-28/nist-room-path-gate-findings.md": "8799fcbdd6c6d44e2568e666dc444f3f9d1c1b3558b049d895f86f6aed2a8ab3"
+  }
+}

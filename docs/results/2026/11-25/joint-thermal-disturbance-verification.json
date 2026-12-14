@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "box_roles": 5832,
+    "box_widths_within_target": 301,
+    "by_budget_and_status": {
+      "1/1000|CERTIFIED": 300,
+      "1/1000|REFUTED_BY_ZERO_DISTURBANCE": 5531,
+      "1/1000|UNRESOLVED": 1,
+      "1/100|CERTIFIED": 298,
+      "1/100|REFUTED": 3,
+      "1/100|REFUTED_BY_ZERO_DISTURBANCE": 5531,
+      "1/10|REFUTED": 301,
+      "1/10|REFUTED_BY_ZERO_DISTURBANCE": 5531,
+      "1/25|CERTIFIED": 249,
+      "1/25|REFUTED": 52,
+      "1/25|REFUTED_BY_ZERO_DISTURBANCE": 5531
+    },
+    "directional_cover_leaves": 37507,
+    "directional_jobs": 514,
+    "directional_widths_within_target": 514,
+    "eligible_boxes": 301,
+    "limiting_upper_supports": {
+      "FINITE_POINT": 57,
+      "PERIODIC_LIMIT": 244
+    },
+    "nominal_radius_overlaps": 66,
+    "old_refutations": 5531,
+    "reduced_period_jobs": 468,
+    "source_cases": 324,
+    "source_holds_examined": 36092
+  },
+  "files_sha256": {
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-analysis.json": "a907f0adaf3d5912a2b5ed5343bca296e7add52199205b2deae381eae502e655",
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-boundary.json": "604edcd23c86a39cc47b3cd0c3f562929f1e20ba30193d0be407055038ea0f33",
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-development.json": "b07fb8fe053736bdfaead8971f927534fc4696965d08caceceaaf8016b735610",
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-findings.md": "dc2407bdaa941b026ff3943399b226c3eec5cbbef12603c790bbcd42bd11659b",
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-first.json": "74b517d7db33c7606e67044efec9510281b7a43fd342fc504477fdc6cc915db1",
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-native.json": "d1e37a44896a651518cd6eea56078ccf16bb3a9b1763ea0b633460bd0c83f994",
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-python311.json": "461edcac4744fcdd965c27b1f05536eb8425d1a0db4549402333c22da10697f2",
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-python312.json": "f6020e3f2903d3405822c1f2c7c7c2d413244f9985ec2f93b4b0a11a05fda1bf",
+    "thermal-efficiency/docs/results/2026/11-25/joint-thermal-disturbance-workspace.json": "40f153272362d3b8cb58ac3a10b436f10f63f224d8253296c803d37e2facc415",
+    "thermal-efficiency/successors/joint-thermal-boundary-v1/freeze.json": "2de823b6ef49e1901c53b11ead4183957c9845a5b19ae20fab72bc6adac15285",
+    "thermal-efficiency/successors/joint-thermal-boundary-v1/protocol.json": "6a4dec1a007ec298056937ef44353d1f80ea9b2b92afcc5aadc148c4d2641e11",
+    "thermal-efficiency/successors/joint-thermal-boundary-v1/results/first-attempt.json": "ba27a6d0178717110c4e24493fee484d2a21edd7b85bf350a1d80ef68b02cef7",
+    "thermal-efficiency/successors/joint-thermal-boundary-v1/results/refinement.json": "9e21b86ae2eef6372c2bc47f934e2556340b7e7431561875abd148f18614387f",
+    "thermal-efficiency/successors/joint-thermal-boundary-v1/run.py": "8179586378c69d833d9570e2a72687d6bef235a50df541dd91da209d97df6b40",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/README.md": "090f5bbff5c92e7a41dec0b268b76d8f20f49da68a7f2921fd8c03e1edc1f7b0",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/check_radius.py": "53138bfb446a1c0e8b795fddb994222b85c7ffdce0ef76e27cfd1c164f810557",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/freeze.json": "e3bd45e8ea48b668c009ea739b0d5db824f5110d8216f309a157822ca6f8a2ca",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/protocol.json": "021e37862938e79b8b1ecbe96d058717a3488798911edf0d9b305ca04db9adce",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/radius.py": "8db50a013feb15b09e633f3d284cb64f2b9a57a7603043f7aaedd5428dabb98f",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/results/audit.json": "4d543bdcd4f3cbedd560447c5f438455dd5c8044f6ffdde0377b7132cb0be300",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/results/first-attempt.json": "f1711512a6eb49964f74e0f96489f7d292dbca2c80b4520de145838f3c4829a0",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/results/study.json": "f9213e2da6ba0a64a73a8fc268c34b05e2325e36cb7af104aa32bf6dda1caac4",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/run.py": "51b257ed158a024caf6e5f334ebe9883f9714a6a5b35cd5b2e1f6241c82f1b19",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/sources.py": "a786f7c9833503c8a7ce12b1f35e18b802e530ca10a146cacfbaaf14773f9da3",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/study.py": "c46977bdbb4f9c9586fbf90de4535aa656201d0be155d3c31d34c1828f407067",
+    "thermal-efficiency/successors/joint-thermal-disturbance-v1/tests/test_joint.py": "efe317b637ea2e67586b3c0651031e3c906eba3657d5ffb9bb92dd9ca999b3de"
+  },
+  "final_common_interval_kw": [
+    "567186846458114771126957698202951076687826668903342884623479308202228287/542299603978827161017211271502772915166509926783380803011371388108800000000",
+    "116104642836677673574350090565083669314159/110146309141356455203533719368931415900000000"
+  ],
+  "freeze_sha256": "e3bd45e8ea48b668c009ea739b0d5db824f5110d8216f309a157822ca6f8a2ca",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_thermal_parameters_calibrated": false,
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 860,
+  "refined_budget_status": "CERTIFIED",
+  "refinement_sha256": "9e21b86ae2eef6372c2bc47f934e2556340b7e7431561875abd148f18614387f",
+  "scientific_sha256": {
+    "audit": "4d543bdcd4f3cbedd560447c5f438455dd5c8044f6ffdde0377b7132cb0be300",
+    "study": "f9213e2da6ba0a64a73a8fc268c34b05e2325e36cb7af104aa32bf6dda1caac4"
+  },
+  "status": "PASS"
+}

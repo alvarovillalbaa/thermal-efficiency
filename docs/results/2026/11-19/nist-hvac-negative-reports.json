@@ -1,0 +1,128 @@
+{
+  "checker_sha256": "5c6ab56319a8c06e53836dc0c4fa8883fd51ad57749e06c8d7b0816151c2fc11",
+  "checks": [
+    {
+      "case": "altered-source-cell",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: source_cells"
+        }
+      ]
+    },
+    {
+      "case": "missing-month",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: monthly"
+        }
+      ]
+    },
+    {
+      "case": "cross-year-join",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: monthly"
+        }
+      ]
+    },
+    {
+      "case": "zero-input-finite-COP",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: monthly"
+        }
+      ]
+    },
+    {
+      "case": "mean-promoted-as-pooled",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: groups"
+        }
+      ]
+    },
+    {
+      "case": "resistance-ignored",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: groups"
+        }
+      ]
+    },
+    {
+      "case": "gap-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: monthly"
+        }
+      ]
+    },
+    {
+      "case": "physical-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: limits"
+        }
+      ]
+    },
+    {
+      "case": "hourly-data-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: limits"
+        }
+      ]
+    },
+    {
+      "case": "independent-review-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: limits"
+        }
+      ]
+    },
+    {
+      "case": "zero-output-input-omitted",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: monthly"
+        }
+      ]
+    },
+    {
+      "case": "symmetric-boundary-promoted",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "reported_accounting_refused",
+          "message": "complete reported-table reconstruction mismatch: groups"
+        }
+      ]
+    }
+  ],
+  "complete_report_corruptions_refused": 12,
+  "status": "PASS",
+  "study_sha256": "635c921ac3de4ff394237aaa2b7c5beca5d5476ec09bd9f02694935d888d9e69"
+}

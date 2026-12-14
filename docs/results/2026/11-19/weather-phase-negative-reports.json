@@ -1,0 +1,70 @@
+{
+  "checker_sha256": "ee81c1285033f0d43882e733da8191dda0c542246e08a9902fa26eccf25251b0",
+  "checks": [
+    {
+      "case": "missing-case",
+      "reason": "case counts",
+      "rejected": true
+    },
+    {
+      "case": "case-verdict",
+      "reason": "case status mirror",
+      "rejected": true
+    },
+    {
+      "case": "source-identity",
+      "reason": "case matrix/order",
+      "rejected": true
+    },
+    {
+      "case": "phase-envelope",
+      "reason": "sharp phase envelope",
+      "rejected": true
+    },
+    {
+      "case": "count",
+      "reason": "count identities",
+      "rejected": true
+    },
+    {
+      "case": "physical-promotion",
+      "reason": "qualification flags",
+      "rejected": true
+    },
+    {
+      "case": "period-bracket",
+      "reason": "boundary replay",
+      "rejected": true
+    },
+    {
+      "case": "missing-query",
+      "reason": "boundary replay",
+      "rejected": true
+    },
+    {
+      "case": "amplitude-reserve",
+      "reason": "amplitude ceiling",
+      "rejected": true
+    },
+    {
+      "case": "retuned-old-witness",
+      "reason": "reserve period",
+      "rejected": true
+    },
+    {
+      "case": "wrong-gain",
+      "reason": "independent gain containment",
+      "rejected": true
+    },
+    {
+      "case": "wrong-freeze",
+      "reason": "study binding/status",
+      "rejected": true
+    }
+  ],
+  "complete_report_corruptions_refused": 12,
+  "freeze_sha256": "df0e94591c610be0e4979ee5872ca90af31880ecbb9a334feeaecbd9bce0ce58",
+  "primary_scientific_modules_imported": false,
+  "status": "PASS",
+  "study_sha256": "6e74d8af38dd3b23be73e4916cfb96de821d19c7e5582056e658506201532b2c"
+}

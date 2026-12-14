@@ -1,0 +1,229 @@
+{
+  "correction": "The original receipt was assembled through JavaScript JSON.parse; numeric mtime_ns values above2^53 lost integer precision. These exact decimal STRING timestamps are recovered from retained raw stdout snapshots, not inferred from current filesystem stat. Hashes, byte sizes and native check outcomes remain valid. Use this record for subsequent exact-nanosecond preservation checks.",
+  "current_stat_used_to_reconstruct_old_timestamps": false,
+  "exact_ns_pairs_checked": 18,
+  "exact_ns_pairs_unchanged": 18,
+  "limits": "Recovery establishes equality of the exact captured snapshots. It does not authenticate filesystem timestamps or add scientific validation; numeric ns values in the original receipt are not exact-nanosecond evidence.",
+  "new_native_execution": false,
+  "numeric_timestamp_fields_affected": 18,
+  "original_receipt_path": "thermal-efficiency/docs/results/2026/11-17/causal-zone-native-baseline.json",
+  "original_receipt_preserved": true,
+  "original_receipt_sha256": "c035652cdaf9838b16d561182f0cc333d33ed187f4338b01c5b55b61fcd17de2",
+  "raw_stdout_provenance": {
+    "initial_capture": {
+      "exec_session_id": "75285",
+      "sha256": "baefead165ee3d7dbe6de3b85427e17a4796f5819e2752d88ac578bdb9e6ae7f",
+      "stdout": "{\"inventory\": {\"path\": \"docs/results/2026/11-17/zone-inertia-start.json\", \"sha256\": \"83a19ae2e0610bf211a442cc3dae611f61537ff853ba84adbeec4d7c2de98082\", \"bytes\": 58740, \"exit_code\": 0, \"stderr\": \"\", \"consistent\": true, \"repositories\": 24, \"head_tree_branch_changes\": [], \"EN04_git\": {\"branch\": \"main\", \"dirty\": true, \"head\": \"102200d2c6fb01c21a57c883143d78aa6dcbea13\", \"remotes\": [{\"name\": \"origin\", \"urls\": [\"https://github.com/alvarovillalbaa/thermal-efficiency.git\"]}], \"status\": [\" M README.md\", \"?? docs/results/2026/11-16/thermal-response-exchange-v1-verification.json\", \"?? docs/results/2026/11-17/thermal-transition-graph-v1-verification.json\", \"?? successors/chronological-surrogate-v2/README.md\", \"?? successors/chronological-surrogate-v2/assess.py\", \"?? successors/chronological-surrogate-v2/history/initial-assessment.json\", \"?? successors/chronological-surrogate-v2/history/unbound-v2-source.tar.gz\", \"?? successors/chronological-surrogate-v2/protocol.json\", \"?? successors/chronological-surrogate-v2/results/assessment.json\", \"?? successors/chronological-surrogate-v2/results/baseline-verification.json\", \"?? successors/chronological-surrogate-v2/surrogate_v2.py\", \"?? successors/chronological-surrogate-v2/tests/test_surrogate_v2.py\", \"?? successors/thermal-response-exchange-v1/README.md\", \"?? successors/thermal-response-exchange-v1/freeze.json\", \"?? successors/thermal-response-exchange-v1/producer.py\", \"?? successors/thermal-response-exchange-v1/protocol.json\", \"?? successors/thermal-response-exchange-v1/results/producer.json\", \"?? successors/thermal-response-exchange-v1/results/producer.json.artifact.json\", \"?? successors/thermal-response-exchange-v1/tests/test_producer.py\", \"?? successors/thermal-transition-graph-v1/README.md\", \"?? successors/thermal-transition-graph-v1/development-checks.json\", \"?? successors/thermal-transition-graph-v1/examples/one-hour-development.json\", \"?? successors/thermal-transition-graph-v1/freeze.json\", \"?? successors/thermal-transition-graph-v1/protocol.json\", \"?? successors/thermal-transition-graph-v1/results/first-capture.json\", \"?? successors/thermal-transition-graph-v1/results/graph.json\", \"?? successors/thermal-transition-graph-v1/results/graph.json.artifact.json\", \"?? successors/thermal-transition-graph-v1/results/replay-format-verification.json\", \"?? successors/thermal-transition-graph-v1/tests/test_graph.py\", \"?? successors/thermal-transition-graph-v1/thermal_graph.py\"], \"tree\": \"76a7b58d2ee0414207964ba40a03356fb207f2f5\"}}, \"original_frozen_bindings\": 12, \"original_frozen_drift\": [], \"protected_before\": {\"configs/environment.json\": {\"sha256\": \"d88a2c7b9a5978381204872b77b27cc08f5c5b5df25b4989b5fc19363150cebd\", \"bytes\": 193, \"mtime_ns\": 1793747868400240578}, \"data/manifests/catalog.json\": {\"sha256\": \"5b4fbbd744fff0ecc931c86376fbcf08657cc8148c82d5c9af12b643be3017a4\", \"bytes\": 1770, \"mtime_ns\": 1793748824768646769}, \"docs/results/2026/11-04/verification.json\": {\"sha256\": \"fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683\", \"bytes\": 944, \"mtime_ns\": 1793748824772251003}, \"experiments/main-freeze.json\": {\"sha256\": \"9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2\", \"bytes\": 1288, \"mtime_ns\": 1793748824772704641}, \"experiments/main-protocol.json\": {\"sha256\": \"448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51\", \"bytes\": 3404, \"mtime_ns\": 1793748824772960816}, \"results/calibration.json\": {\"sha256\": \"6d4f6e6f86f30f86bb99ae983cda6351f97d9f53f8c00ebb0ae02e71a2e3e509\", \"bytes\": 520809, \"mtime_ns\": 1793748824778070386}, \"results/main/ledger.json.gz\": {\"sha256\": \"21df7bf58996e19da8a0655be88ee8be1a17b6de5887ffb0cadb285146198e33\", \"bytes\": 3128322, \"mtime_ns\": 1793748824840776975}, \"scripts/report.py\": {\"sha256\": \"a3e3795e1195621aff1545999c9c2f56e0d42d8e04f7dd7aeb61ff1700638ab6\", \"bytes\": 6236, \"mtime_ns\": 1793748824851975853}, \"scripts/study.py\": {\"sha256\": \"ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2\", \"bytes\": 4707, \"mtime_ns\": 1793747939241696570}, \"scripts/verify.py\": {\"sha256\": \"be9c05d78823617e689db912ca358437ff898f83fbcbaacda6fd5270bb66f2f3\", \"bytes\": 5186, \"mtime_ns\": 1793748824852211526}, \"src/thermal_efficiency/__init__.py\": {\"sha256\": \"08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805\", \"bytes\": 389, \"mtime_ns\": 1793748824852431866}, \"src/thermal_efficiency/__main__.py\": {\"sha256\": \"241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946\", \"bytes\": 1530, \"mtime_ns\": 1793747698720947708}, \"src/thermal_efficiency/envelope.py\": {\"sha256\": \"476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a\", \"bytes\": 4256, \"mtime_ns\": 1793747796380529570}, \"src/thermal_efficiency/fixtures.py\": {\"sha256\": \"805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20\", \"bytes\": 3113, \"mtime_ns\": 1793747698592923573}, \"src/thermal_efficiency/model.py\": {\"sha256\": \"14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43\", \"bytes\": 23523, \"mtime_ns\": 1793748824852675374}, \"src/thermal_efficiency/surrogate.py\": {\"sha256\": \"18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20\", \"bytes\": 4744, \"mtime_ns\": 1793748824852940923}, \"tests/unit/test_physics.py\": {\"sha256\": \"e85532d72a913313930cb9c5d4afa957cae4c17f46afdf7f7962d9ee459ff49d\", \"bytes\": 7304, \"mtime_ns\": 1793748824853231599}, \"tests/unit/test_surrogate.py\": {\"sha256\": \"78998235aeeddbcf448a9766f5a916fbe0069c98e39c6001fd6705e9475f211d\", \"bytes\": 2685, \"mtime_ns\": 1793747939260412808}}}\n",
+      "tool_output_chunk_id": "93a1b2"
+    },
+    "post_native_capture": {
+      "sha256": "c0f047e3ef6dc383a0b2dfd4e943f78fd2569028d7c9a6c12a432a0931138bb5",
+      "stdout": "{\"prior_root_reference_path\": \"docs/results/2026/11-17/solar-radiative-event-verification.json\", \"prior_root_reference_sha256\": \"28ced844777c7a7edd064b4fea0738eae051e6404563d2230926dd66ad9bb7d8\", \"prior_root_bindings_after_checks\": 33, \"prior_root_drift_after_checks\": [], \"protected_after\": {\"configs/environment.json\": {\"sha256\": \"d88a2c7b9a5978381204872b77b27cc08f5c5b5df25b4989b5fc19363150cebd\", \"bytes\": 193, \"mtime_ns\": 1793747868400240578}, \"data/manifests/catalog.json\": {\"sha256\": \"5b4fbbd744fff0ecc931c86376fbcf08657cc8148c82d5c9af12b643be3017a4\", \"bytes\": 1770, \"mtime_ns\": 1793748824768646769}, \"docs/results/2026/11-04/verification.json\": {\"sha256\": \"fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683\", \"bytes\": 944, \"mtime_ns\": 1793748824772251003}, \"experiments/main-freeze.json\": {\"sha256\": \"9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2\", \"bytes\": 1288, \"mtime_ns\": 1793748824772704641}, \"experiments/main-protocol.json\": {\"sha256\": \"448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51\", \"bytes\": 3404, \"mtime_ns\": 1793748824772960816}, \"results/calibration.json\": {\"sha256\": \"6d4f6e6f86f30f86bb99ae983cda6351f97d9f53f8c00ebb0ae02e71a2e3e509\", \"bytes\": 520809, \"mtime_ns\": 1793748824778070386}, \"results/main/ledger.json.gz\": {\"sha256\": \"21df7bf58996e19da8a0655be88ee8be1a17b6de5887ffb0cadb285146198e33\", \"bytes\": 3128322, \"mtime_ns\": 1793748824840776975}, \"scripts/report.py\": {\"sha256\": \"a3e3795e1195621aff1545999c9c2f56e0d42d8e04f7dd7aeb61ff1700638ab6\", \"bytes\": 6236, \"mtime_ns\": 1793748824851975853}, \"scripts/study.py\": {\"sha256\": \"ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2\", \"bytes\": 4707, \"mtime_ns\": 1793747939241696570}, \"scripts/verify.py\": {\"sha256\": \"be9c05d78823617e689db912ca358437ff898f83fbcbaacda6fd5270bb66f2f3\", \"bytes\": 5186, \"mtime_ns\": 1793748824852211526}, \"src/thermal_efficiency/__init__.py\": {\"sha256\": \"08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805\", \"bytes\": 389, \"mtime_ns\": 1793748824852431866}, \"src/thermal_efficiency/__main__.py\": {\"sha256\": \"241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946\", \"bytes\": 1530, \"mtime_ns\": 1793747698720947708}, \"src/thermal_efficiency/envelope.py\": {\"sha256\": \"476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a\", \"bytes\": 4256, \"mtime_ns\": 1793747796380529570}, \"src/thermal_efficiency/fixtures.py\": {\"sha256\": \"805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20\", \"bytes\": 3113, \"mtime_ns\": 1793747698592923573}, \"src/thermal_efficiency/model.py\": {\"sha256\": \"14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43\", \"bytes\": 23523, \"mtime_ns\": 1793748824852675374}, \"src/thermal_efficiency/surrogate.py\": {\"sha256\": \"18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20\", \"bytes\": 4744, \"mtime_ns\": 1793748824852940923}, \"tests/unit/test_physics.py\": {\"sha256\": \"e85532d72a913313930cb9c5d4afa957cae4c17f46afdf7f7962d9ee459ff49d\", \"bytes\": 7304, \"mtime_ns\": 1793748824853231599}, \"tests/unit/test_surrogate.py\": {\"sha256\": \"78998235aeeddbcf448a9766f5a916fbe0069c98e39c6001fd6705e9475f211d\", \"bytes\": 2685, \"mtime_ns\": 1793747939260412808}}}\n",
+      "tool_output_chunk_id": "e9a8dc"
+    }
+  },
+  "recorded_at": "2026-11-17T04:12:59.769542+00:00",
+  "rows": [
+    {
+      "after_mtime_ns": "1793747868400240578",
+      "before_mtime_ns": "1793747868400240578",
+      "bytes": 193,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793747868400240600",
+      "path": "configs/environment.json",
+      "sha256": "d88a2c7b9a5978381204872b77b27cc08f5c5b5df25b4989b5fc19363150cebd"
+    },
+    {
+      "after_mtime_ns": "1793748824768646769",
+      "before_mtime_ns": "1793748824768646769",
+      "bytes": 1770,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824768646700",
+      "path": "data/manifests/catalog.json",
+      "sha256": "5b4fbbd744fff0ecc931c86376fbcf08657cc8148c82d5c9af12b643be3017a4"
+    },
+    {
+      "after_mtime_ns": "1793748824772251003",
+      "before_mtime_ns": "1793748824772251003",
+      "bytes": 944,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824772251000",
+      "path": "docs/results/2026/11-04/verification.json",
+      "sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"
+    },
+    {
+      "after_mtime_ns": "1793748824772704641",
+      "before_mtime_ns": "1793748824772704641",
+      "bytes": 1288,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824772704800",
+      "path": "experiments/main-freeze.json",
+      "sha256": "9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2"
+    },
+    {
+      "after_mtime_ns": "1793748824772960816",
+      "before_mtime_ns": "1793748824772960816",
+      "bytes": 3404,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824772960800",
+      "path": "experiments/main-protocol.json",
+      "sha256": "448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51"
+    },
+    {
+      "after_mtime_ns": "1793748824778070386",
+      "before_mtime_ns": "1793748824778070386",
+      "bytes": 520809,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824778070300",
+      "path": "results/calibration.json",
+      "sha256": "6d4f6e6f86f30f86bb99ae983cda6351f97d9f53f8c00ebb0ae02e71a2e3e509"
+    },
+    {
+      "after_mtime_ns": "1793748824840776975",
+      "before_mtime_ns": "1793748824840776975",
+      "bytes": 3128322,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824840777000",
+      "path": "results/main/ledger.json.gz",
+      "sha256": "21df7bf58996e19da8a0655be88ee8be1a17b6de5887ffb0cadb285146198e33"
+    },
+    {
+      "after_mtime_ns": "1793748824851975853",
+      "before_mtime_ns": "1793748824851975853",
+      "bytes": 6236,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824851976000",
+      "path": "scripts/report.py",
+      "sha256": "a3e3795e1195621aff1545999c9c2f56e0d42d8e04f7dd7aeb61ff1700638ab6"
+    },
+    {
+      "after_mtime_ns": "1793747939241696570",
+      "before_mtime_ns": "1793747939241696570",
+      "bytes": 4707,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793747939241696500",
+      "path": "scripts/study.py",
+      "sha256": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2"
+    },
+    {
+      "after_mtime_ns": "1793748824852211526",
+      "before_mtime_ns": "1793748824852211526",
+      "bytes": 5186,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824852211500",
+      "path": "scripts/verify.py",
+      "sha256": "be9c05d78823617e689db912ca358437ff898f83fbcbaacda6fd5270bb66f2f3"
+    },
+    {
+      "after_mtime_ns": "1793748824852431866",
+      "before_mtime_ns": "1793748824852431866",
+      "bytes": 389,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824852432000",
+      "path": "src/thermal_efficiency/__init__.py",
+      "sha256": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805"
+    },
+    {
+      "after_mtime_ns": "1793747698720947708",
+      "before_mtime_ns": "1793747698720947708",
+      "bytes": 1530,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793747698720947700",
+      "path": "src/thermal_efficiency/__main__.py",
+      "sha256": "241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946"
+    },
+    {
+      "after_mtime_ns": "1793747796380529570",
+      "before_mtime_ns": "1793747796380529570",
+      "bytes": 4256,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793747796380529700",
+      "path": "src/thermal_efficiency/envelope.py",
+      "sha256": "476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a"
+    },
+    {
+      "after_mtime_ns": "1793747698592923573",
+      "before_mtime_ns": "1793747698592923573",
+      "bytes": 3113,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793747698592923600",
+      "path": "src/thermal_efficiency/fixtures.py",
+      "sha256": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20"
+    },
+    {
+      "after_mtime_ns": "1793748824852675374",
+      "before_mtime_ns": "1793748824852675374",
+      "bytes": 23523,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824852675300",
+      "path": "src/thermal_efficiency/model.py",
+      "sha256": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43"
+    },
+    {
+      "after_mtime_ns": "1793748824852940923",
+      "before_mtime_ns": "1793748824852940923",
+      "bytes": 4744,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824852940800",
+      "path": "src/thermal_efficiency/surrogate.py",
+      "sha256": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20"
+    },
+    {
+      "after_mtime_ns": "1793748824853231599",
+      "before_mtime_ns": "1793748824853231599",
+      "bytes": 7304,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793748824853231600",
+      "path": "tests/unit/test_physics.py",
+      "sha256": "e85532d72a913313930cb9c5d4afa957cae4c17f46afdf7f7962d9ee459ff49d"
+    },
+    {
+      "after_mtime_ns": "1793747939260412808",
+      "before_mtime_ns": "1793747939260412808",
+      "bytes": 2685,
+      "exact_ns_unchanged": true,
+      "hash_and_size_unchanged": true,
+      "original_numeric_ns_exact": false,
+      "original_receipt_numeric_ns_token": "1793747939260413000",
+      "path": "tests/unit/test_surrogate.py",
+      "sha256": "78998235aeeddbcf448a9766f5a916fbe0069c98e39c6001fd6705e9475f211d"
+    }
+  ],
+  "schema": "en04-causal-zone-native-baseline-ns-correction/1.0.0",
+  "scientific_source_or_outcomes_changed": false,
+  "status": "EXACT_CAPTURED_NS_RECOVERED"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "en04/nist-room-timing-attribution-verification/v1",
+  "study": "en04/nist-room-timing-attribution/1.0.0",
+  "status": "PASS",
+  "source": {
+    "archive": "NIST NZERTF hourly measurements, Years 1 and 2",
+    "transfer_parent_receipt_sha256": "1a364012cf474026667c13af962b3820c199d9325dfd768f25f940e1f86f543a",
+    "received_vs_advertised_year2_identities": "Inherited discrepancy for four objects retained and checked"
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "3555d0d2d11b17072722d29223f916e950d9f82a4cfa36cc306b11a45f83e627",
+    "frozen_files": 6
+  },
+  "counts": {
+    "anchor_score_groups_checked": 32,
+    "factorial_issues": 50338,
+    "mixed_and_anchor_forecasts": 402704,
+    "year2_channel_rows": {
+      "indoor": 8760,
+      "outdoor": 8760,
+      "hvac": 8760
+    }
+  },
+  "independent_factorial_feature_reconstruction": {
+    "status": "PASS",
+    "direct_factorial_forecasts": 402704,
+    "exact_group_means": 128
+  },
+  "independent_order_averaging_audit": {
+    "factorial_summaries": 16,
+    "mix_decompositions": 8,
+    "orders": 96,
+    "status": "PASS",
+    "strata_with_both_change_orders_checked": 96
+  },
+  "isolated_replay": {
+    "python": "3.11.16",
+    "gitless_files": 107,
+    "gitless_bytes": 24952184,
+    "refused_socket_and_dns_probes": 2,
+    "byte_identical_result": true,
+    "focused_tests_per_interpreter": 3,
+    "rejections": [
+      "wrong freeze pin",
+      "repeat capture",
+      "altered Year 2 indoor source bytes"
+    ]
+  },
+  "native": {
+    "unit_tests": 22,
+    "verified_rows": 1296,
+    "verified_intervals": 31104,
+    "exact_trace_replay": true,
+    "feasibility_envelopes": 3
+  },
+  "workspace_tests": 18,
+  "git_diff_check": "PASS",
+  "artifacts_sha256": {
+    "successors/nist-room-timing-attribution-v1/freeze.json": "3555d0d2d11b17072722d29223f916e950d9f82a4cfa36cc306b11a45f83e627",
+    "successors/nist-room-timing-attribution-v1/results/first-attempt.json": "fee0a012a85b196a2ec8e6f7669ae2d1aa29ea7772c97003c87b7f1fbc44f08a",
+    "successors/nist-room-timing-attribution-v1/results/study.json": "d950619eec4a448bd753aa2ae589a7ecfb6f8053afb6ac9fd4b2fc04a9fdb963",
+    "docs/results/2026/11-25/nist-room-timing-attribution-findings.md": "8af1ad14898baae2815bf8d4d5f1e3c587061e3284739dd5a1d345638266d44c"
+  },
+  "scope": "Descriptive same-dwelling forecast reanalysis and exact algebraic contrasts. Actual communications latency, equipment intervention, field service and independent houses remain open."
+}

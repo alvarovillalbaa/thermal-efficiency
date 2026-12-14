@@ -1,0 +1,31 @@
+{
+  "artifact_id": "EN-04:weather-phase:1.0.0:source-binding",
+  "artifact_type": "UniversalWeatherPhaseEvidence",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored RC/24h sinusoid sensitivity. Universal phase bounds concern bounded steady response; no measured equipment or weather.",
+    "Unknown finite initial state, varying COP, electricity, annual saving, sensor/feedback qualification and downstream admission remain open.",
+    "FND validates structure and retained bytes; no empirical accuracy, formal proof assistant, fresh installation or operating authority follows."
+  ],
+  "payload_path": "successors/weather-phase-v1/source-binding.json",
+  "payload_schema": "en04/weather-phase-source-binding/1.0.0",
+  "payload_sha256": "08297675b4e3a3c5b461d97b4b64dcdf25dd710a26cdc6807556d7fd46419b97",
+  "producer_version": "sha256:df0e94591c610be0e4979ee5872ca90af31880ecbb9a334feeaecbd9bce0ce58",
+  "project_id": "EN-04",
+  "provenance": {
+    "created_at": "2026-11-19T06:15:39.718221+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:df0e94591c610be0e4979ee5872ca90af31880ecbb9a334feeaecbd9bce0ce58",
+    "source_refs": [
+      "urn:sha256:df0e94591c610be0e4979ee5872ca90af31880ecbb9a334feeaecbd9bce0ce58",
+      "urn:sha256:6e74d8af38dd3b23be73e4916cfb96de821d19c7e5582056e658506201532b2c"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "temperature": "degC",
+    "time": "h"
+  }
+}

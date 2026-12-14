@@ -1,0 +1,82 @@
+{
+  "CSV_endpoint_or_nonapplicable_blank_readbacks": 20736,
+  "admitted_building_rows": 864,
+  "all_original_functional_bounds_unchanged": true,
+  "building_intervals": 20736,
+  "by_fault": {
+    "actuator_delay": {
+      "admitted": 144,
+      "legacy_relations": {
+        "below_legacy": 52,
+        "overlaps_guard": 92
+      }
+    },
+    "demand_spike": {
+      "admitted": 144,
+      "legacy_relations": {
+        "below_legacy": 8,
+        "overlaps_guard": 136
+      }
+    },
+    "forecast_error": {
+      "admitted": 144,
+      "legacy_relations": {
+        "overlaps_guard": 144
+      }
+    },
+    "map_error": {
+      "admitted": 144,
+      "legacy_relations": {
+        "overlaps_guard": 144
+      }
+    },
+    "nominal": {
+      "admitted": 144,
+      "legacy_relations": {
+        "overlaps_guard": 144
+      }
+    },
+    "sensor_bias": {
+      "admitted": 144,
+      "legacy_relations": {
+        "below_legacy": 144
+      }
+    }
+  },
+  "comfort_only_screen_changes": 0,
+  "counts": {
+    "continuous_comfort_screen": {
+      "FAIL": 204,
+      "PASS": 660
+    },
+    "legacy_comfort_screen": {
+      "FAIL": 204,
+      "PASS": 660
+    },
+    "legacy_relation": {
+      "below_legacy": 204,
+      "overlaps_guard": 660
+    },
+    "source_status": {
+      "feasible": 574,
+      "infeasible": 290
+    }
+  },
+  "display_continuous_minus_legacy_range_Kh": [
+    -0.5696619304066625,
+    0.0
+  ],
+  "display_largest_fractional_reduction": {
+    "lower_reduction_fraction": 0.9704296516153283,
+    "run_id": "cooling-r1-w3-actuator_delay-storage-rule",
+    "upper_reduction_fraction": 0.9704296516153283
+  },
+  "display_max_source_endpoint_gap_K": 1.085881222117066e-14,
+  "exact_rational_grouped_readback_predicates": 17715,
+  "new_holdout": false,
+  "not_applicable_process_rows": 432,
+  "physical_validation": false,
+  "source_overall_statuses_edited": false,
+  "source_rows": 1296,
+  "status": "PASS"
+}

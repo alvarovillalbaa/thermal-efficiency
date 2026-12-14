@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "joined_hours": 8761,
+    "pair_outcomes": {
+      "living_room": {
+        "partition_edge/partition_edge": 2,
+        "test/above_low_power_limit": 2802,
+        "test/eligible": 1500,
+        "test/missing": 27,
+        "test/temperature_screen": 13,
+        "train/above_low_power_limit": 2854,
+        "train/eligible": 1431,
+        "train/missing": 117,
+        "train/temperature_screen": 14
+      },
+      "master_bedroom": {
+        "partition_edge/partition_edge": 2,
+        "test/above_low_power_limit": 2802,
+        "test/eligible": 1500,
+        "test/missing": 27,
+        "test/temperature_screen": 13,
+        "train/above_low_power_limit": 2854,
+        "train/eligible": 1431,
+        "train/missing": 117,
+        "train/temperature_screen": 14
+      }
+    },
+    "source_rows": {
+      "hvac": 8761,
+      "indoor": 8761,
+      "outdoor": 8761
+    },
+    "union_hours": 8761
+  },
+  "files_sha256": {
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-development-corrected.json": "7f6ba3cc3a58da8e82ff5a4f935fd1cad22b8607c1877fc01bfc294d0a56edae",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-development.json": "48189566de0dfd123297505e7388cea7af5aff39f8024d3c5018f7804c01b6f0",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-findings.md": "72118794ef83d61649bc2c7832c6d16efffcf4a0f73371a4bd8d407d26acf442",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-first-corrected.json": "7a3146f35d3d7e59ae63107cdc3793dfe0c552da70d14e0bccf5ac7ad4228af6",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-first.json": "84f7275f558c23e996b2347bdfe12fdce814d36767125b6489e576de752898c7",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-native.json": "1ad33543e81c172840b4bde55bbe6b4369fc7e1963b4768ed514fe97da04dfad",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-python311.json": "8b901eae1f3dcf1a8eda2bbd999f0d414b652fc50997b4ceb8e098602eff473c",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-python312.json": "349ecf9b09ec32bc931a6ff21fa66f077e9fb1c466aa35d43b9e0faf279a6a9c",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-drift-workspace.json": "0ef34a4695f6b07d1453def960f8a35c6719028cd61c620479ca66b73e02a5fb",
+    "thermal-efficiency/successors/nist-room-drift-v1.0.1/README.md": "8241e44bf1b2cacfd31dcee68053af34766af203bb0c3f437d502e9af11fa04b",
+    "thermal-efficiency/successors/nist-room-drift-v1.0.1/deviation.md": "9a9db0574d1634a25d9e9f3791275d77160bc41561141d081e569d81e1480ff9",
+    "thermal-efficiency/successors/nist-room-drift-v1.0.1/freeze.json": "1960d7a28ee88dcf9d762dd4578cdb9d8c083d3284b1fba7c3f8ff7a0e395bc7",
+    "thermal-efficiency/successors/nist-room-drift-v1.0.1/protocol.json": "3d15818f92749f82a832f37de1e0e3060eaa4f31d073e73e8c515b33dd81cc5b",
+    "thermal-efficiency/successors/nist-room-drift-v1.0.1/results/audit.json": "0dcb8cd0d0f0f1481965377531d2c9fd5beedf50349e129ad35366dae5c01a27",
+    "thermal-efficiency/successors/nist-room-drift-v1.0.1/results/first-attempt.json": "18a9482a6407aa3f70a2f3521499e5dd790a0f1b849e49bddb7b48c9463de779",
+    "thermal-efficiency/successors/nist-room-drift-v1.0.1/results/study.json": "8e5d49dee48f09ac1b2a6ebea822935941b61df7fbde8a10b3cad786d91be99d",
+    "thermal-efficiency/successors/nist-room-drift-v1.0.1/run.py": "dd10f704938ac91c2a39a3a004f7698fefddfa4fb444b649423ec1f0ef11f5df",
+    "thermal-efficiency/successors/nist-room-drift-v1/README.md": "de8adf6d15f70e6bd906997a7433beb8759bd42782c9e49822a048ae1436fdc5",
+    "thermal-efficiency/successors/nist-room-drift-v1/acquisition.json": "1ab06e4a16cca2497941c49c46d0512d29c3756a483c7d1ce69162c703b60718",
+    "thermal-efficiency/successors/nist-room-drift-v1/freeze.json": "9b6b37074f290be11041df35c5f020f722d1e278dfe0850b13d0f5d068b77ad8",
+    "thermal-efficiency/successors/nist-room-drift-v1/independent.py": "a03ae05b1a86e27ccd009077f6d5eecb0dcd45410b2129350f5fb407567e6603",
+    "thermal-efficiency/successors/nist-room-drift-v1/protocol.json": "08e2e4aca6fbfd0856dc5c3f7ecdb84042fcd2b669a5d77f1ad1c68d861d1829",
+    "thermal-efficiency/successors/nist-room-drift-v1/raw/IndEnv-hour.csv": "c098f189b9926bec3ef50d2695504482959008d6a54639f29f0a792980e68c0e",
+    "thermal-efficiency/successors/nist-room-drift-v1/raw/OutEnv-hour.csv": "8fd4cc9f1140fa3830a07cf5d5cc88db2fd1c4126c3f1cff3d403e4096c9c901",
+    "thermal-efficiency/successors/nist-room-drift-v1/run.py": "b11a015da8f0e352f6318b14b28adf214b204db5a40a85b0d6a3704504b202fe",
+    "thermal-efficiency/successors/nist-room-drift-v1/tests/test_room.py": "b77472065df0bb80e9f7667b96f2b9ea13d81f5b12dbbfd61b599696915c3932"
+  },
+  "freeze_sha256": "1960d7a28ee88dcf9d762dd4578cdb9d8c083d3284b1fba7c3f8ff7a0e395bc7",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 925,
+  "publisher_matched_new_bodies": 2,
+  "scientific_sha256": {
+    "audit": "0dcb8cd0d0f0f1481965377531d2c9fd5beedf50349e129ad35366dae5c01a27",
+    "study": "8e5d49dee48f09ac1b2a6ebea822935941b61df7fbde8a10b3cad786d91be99d"
+  },
+  "status": "PASS"
+}

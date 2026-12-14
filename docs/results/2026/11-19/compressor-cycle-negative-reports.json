@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "mutation": "profile_removed",
+      "reason": "profile completeness",
+      "rejected": true
+    },
+    {
+      "mutation": "dwell_case_removed",
+      "reason": "all dwell cases retained",
+      "rejected": true
+    },
+    {
+      "mutation": "startup_slot_removed",
+      "reason": "all energy slots retained",
+      "rejected": true
+    },
+    {
+      "mutation": "global_period_bracket_forged",
+      "reason": "final period bracket",
+      "rejected": true
+    },
+    {
+      "mutation": "midpoint_query_omitted",
+      "reason": "final period bracket",
+      "rejected": true
+    },
+    {
+      "mutation": "temperature_enclosure_shifted",
+      "reason": "independent exponential enclosure not contained",
+      "rejected": true
+    },
+    {
+      "mutation": "infeasible_cycle_promoted",
+      "reason": "minimum dwell verdict",
+      "rejected": true
+    },
+    {
+      "mutation": "unavailable_energy_invented",
+      "reason": "startup energies,optima,peaks or ledgers changed",
+      "rejected": true
+    },
+    {
+      "mutation": "startup_energy_omitted_from_ledger",
+      "reason": "startup energies,optima,peaks or ledgers changed",
+      "rejected": true
+    },
+    {
+      "mutation": "peak_replaced_by_average",
+      "reason": "startup energies,optima,peaks or ledgers changed",
+      "rejected": true
+    },
+    {
+      "mutation": "physical_validation_promoted",
+      "reason": "report metadata: physical_validation",
+      "rejected": true
+    },
+    {
+      "mutation": "analytic_phase_promoted_to_emitted_commands",
+      "reason": "report metadata: finite_hardware_commands_emitted",
+      "rejected": true
+    }
+  ],
+  "complete_report_tamper_rejections": 12,
+  "primary_physics_modules_imported": false,
+  "scope": "Twelve specific complete-report mutations;not an exhaustive checker or formal proof.",
+  "source_sha256": "f347e90732775120039f70e2e6d306b3c9156c0607e8524755b51c03086329f2",
+  "status": "PASS"
+}

@@ -1,0 +1,35 @@
+{
+  "artifact_id": "EN-04:continuous-comfort:analysis:0534c623479f8487712c102ef2c711ba91cc7cf0edeca7f53710ca5fa455e3f8",
+  "artifact_type": "ExactRationalReadback",
+  "evidence_class": "derived",
+  "limitations": [
+    "Reused synthetic main-v2 held commands;no new measurement,holdout or physical comfort/equipment validation.",
+    "Carried continuous state differs from rounded native endpoints by at most the registered1e-9K numerical guard;does not rerun feedback.",
+    "432process rows are not applicable;no overall feasibility/ranking changes,source export,fresh install or operating authority."
+  ],
+  "payload_path": "docs/results/2026/11-18/continuous-comfort-analysis.json",
+  "payload_schema": "en04/continuous-comfort/1.0.1",
+  "payload_sha256": "0534c623479f8487712c102ef2c711ba91cc7cf0edeca7f53710ca5fa455e3f8",
+  "producer_version": "en04/continuous-comfort/1.0.1",
+  "project_id": "EN-04",
+  "provenance": {
+    "created_at": "2026-11-18T15:26:37.813820Z",
+    "parent_artifact_ids": [
+      "en04-ledger-v2"
+    ],
+    "producer_revision": "102200d2c6fb01c21a57c883143d78aa6dcbea13",
+    "source_refs": [
+      "successors/continuous-comfort-v1.0.1/freeze.json SHA256 27f91c19a52078cd0c4dfd6219bbc042425b7aa1098841fcc4a2f9dfa81c80b1",
+      "successors/continuous-comfort-v1.0.1/source-contract.json SHA256 448c9ca33fca1aa854b0770096bf1dadddbc7194a1c919f1e7aad3607c82791c"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "discomfort": "K*h",
+    "energy": "kWh",
+    "power": "kW",
+    "temperature": "degC",
+    "temperature_difference": "K",
+    "time": "h"
+  }
+}

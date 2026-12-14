@@ -1,0 +1,93 @@
+{
+  "capture_attempts": 1,
+  "commands": [
+    {
+      "command": [
+        "PYTHONDONTWRITEBYTECODE=1",
+        "EXISTING_PYTHON",
+        "-B",
+        "docs/results/2026/11-17/causal-zone-contract-check.py",
+        "--capture",
+        "--contracts-repo",
+        "../research-contracts",
+        "--freeze-sha256",
+        "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+        "--study-sha256",
+        "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+        "--independent-sha256",
+        "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+        "--card-sha256",
+        "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+        "--matrix-sha256",
+        "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+        "--protocol-sha256",
+        "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656"
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-17T04:25:31.744405+00:00",
+      "mode": "--capture",
+      "started_at": "2026-11-17T04:25:31.518927+00:00",
+      "stderr": "",
+      "stdout": "{\"artifact_sha256\": \"58e5a826b9462f5327bf67239903a1e9e56562178242142bcf3ba7ddb4426a71\", \"mode\": \"capture\", \"report_sha256\": \"5a2b75e0feb954152421174effe5845552ffeb7b70522ebd8ad2c1a39d60c454\", \"status\": \"PASS_ENVELOPE_INTEGRITY\", \"tamper_refusals\": 3}\n",
+      "truncated": false
+    },
+    {
+      "command": [
+        "PYTHONDONTWRITEBYTECODE=1",
+        "EXISTING_PYTHON",
+        "-B",
+        "docs/results/2026/11-17/causal-zone-contract-check.py",
+        "--check",
+        "--contracts-repo",
+        "../research-contracts",
+        "--freeze-sha256",
+        "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+        "--study-sha256",
+        "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+        "--independent-sha256",
+        "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+        "--card-sha256",
+        "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+        "--matrix-sha256",
+        "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+        "--protocol-sha256",
+        "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656"
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-17T04:25:31.871969+00:00",
+      "mode": "--check",
+      "started_at": "2026-11-17T04:25:31.744423+00:00",
+      "stderr": "",
+      "stdout": "{\"artifact_sha256\": \"58e5a826b9462f5327bf67239903a1e9e56562178242142bcf3ba7ddb4426a71\", \"mode\": \"check\", \"report_sha256\": \"5a2b75e0feb954152421174effe5845552ffeb7b70522ebd8ad2c1a39d60c454\", \"status\": \"PASS_ENVELOPE_INTEGRITY\", \"tamper_refusals\": 3}\n",
+      "truncated": false
+    }
+  ],
+  "helper_path": "docs/results/2026/11-17/causal-zone-contract-check.py",
+  "helper_sha256": "47f61f3c8c3147ce5f9b2c379194f167eb2c49152b5bac8793b226e3471ff4c1",
+  "new_scientific_study_or_independent_execution": false,
+  "numerical_acceptance_established_by_this_helper": false,
+  "outputs": {
+    "successors/causal-zone-envelope-v1/results/contract-validation.json": {
+      "bytes": 1568,
+      "sha256": "5a2b75e0feb954152421174effe5845552ffeb7b70522ebd8ad2c1a39d60c454"
+    },
+    "successors/causal-zone-envelope-v1/results/study.artifact.json": {
+      "bytes": 2118,
+      "sha256": "58e5a826b9462f5327bf67239903a1e9e56562178242142bcf3ba7ddb4426a71"
+    }
+  },
+  "physical_validation": false,
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "recorded_at": "2026-11-17T04:25:31.872207+00:00",
+  "schema": "en04-causal-zone-contract-command-receipt/1.0.0",
+  "scope": "Six raw-file pins, one ordinary FND-01 envelope, three tamper refusals and replay of the first artifact/report bytes only. Existing environment read-only; no installation/export/commit/publication.",
+  "status": "PASS_ENVELOPE_CAPTURE_AND_REPLAY",
+  "supplied_raw_pins": {
+    "card": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+    "freeze": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "independent": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+    "matrix": "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+    "protocol": "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656",
+    "study": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b"
+  }
+}

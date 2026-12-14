@@ -1,0 +1,36 @@
+{
+  "artifact_id": "EN-04:compressor-cycle:1.0.0:audit",
+  "artifact_type": "PeriodicCompressorAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored constant-forcing one-on/one-off periodic family,source RC/COP/auxiliaries and invented dwell/startup stress cards;no measured device or fitted cycling loss.",
+    "Continuous period exclusion and optimal mean input are conditional on the written equations. Exact enclosures are arithmetic bounds,not empirical confidence intervals or a formal proof assistant.",
+    "Phase rotation analytically matches initial/terminal20C and useful heat;no finite hardware command or source48htrajectory replay was emitted.",
+    "Unavailable/infeasible cases remain. Lower mean input cannot establish an instantaneous cap,annual efficiency,hardware qualification or downstream offer admission.",
+    "No installation,source export,fresh-install proof,publication,real plant experiment or operating authority. FND validates structure/raw integrity,not physical truth."
+  ],
+  "payload_path": "successors/compressor-cycle-v1/results/audit.json",
+  "payload_schema": "en04/compressor-cycle-audit/1.0.0",
+  "payload_sha256": "e1aaaeabe1d7eaf61d1b87e2d6c7442bb3ee30057b968bcf94465489f14f8aa0",
+  "producer_version": "sha256:caa56a28f3515ba33a5a01b6f411b5cfe7ee04aef50e01b59f419d91f991bfb7",
+  "project_id": "EN-04",
+  "provenance": {
+    "created_at": "2026-11-19T00:55:48.336775+00:00",
+    "parent_artifact_ids": [
+      "EN-04:compressor-cycle:1.0.0:freeze"
+    ],
+    "producer_revision": "sha256:caa56a28f3515ba33a5a01b6f411b5cfe7ee04aef50e01b59f419d91f991bfb7",
+    "source_refs": [
+      "urn:sha256:caa56a28f3515ba33a5a01b6f411b5cfe7ee04aef50e01b59f419d91f991bfb7",
+      "urn:sha256:028673262187ee7bffd1c998d79051f0cb2a1e1db5ba7defc06cac5d4302d26a",
+      "urn:sha256:e1aaaeabe1d7eaf61d1b87e2d6c7442bb3ee30057b968bcf94465489f14f8aa0"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "temperature": "degC",
+    "time": "h"
+  }
+}

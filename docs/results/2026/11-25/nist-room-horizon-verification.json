@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "horizons": 4,
+    "joined_hours": 8761,
+    "rooms": 2,
+    "scored_endpoints": 238952,
+    "test_windows": 34136,
+    "training_windows": 34048
+  },
+  "files_sha256": {
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-horizon-development.json": "4b9ca413da40f752556e36305d2ab294b323d7e2ecd0fedb15a8a93321025564",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-horizon-findings.md": "7f9332d26b9d3479c454a0f9c7971382b810b02152a2ce0a8748ad7e465fa51b",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-horizon-first.json": "5edc317741ea01c4f5ae080f85c3ead98dce04a8020e77f6c5dcbb16e8769e98",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-horizon-native.json": "6f217e7cade7211da9f39f4f4a925d0e4840da49cbc2ba7e4ae6494c53d675a0",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-horizon-python311.json": "dc449036bc05e9d6a9c77e2d7b52d362c93e6c58380dd7c6b1c714dadc0bf69c",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-horizon-python312.json": "ec7bf44172c1bb92a7a6802891c746397a059171ba1e56e233baaa410ee5a2a2",
+    "thermal-efficiency/docs/results/2026/11-25/nist-room-horizon-workspace.json": "415a5d6d0b1f825b9e7bc27ad57a1785e4a762b6119f5c7b7987571f2746b98f",
+    "thermal-efficiency/successors/nist-room-horizon-v1/README.md": "eec1270234893aa91ba78559fc26c2488beaba6ffb7b4fe1357e8832e4f1d5c0",
+    "thermal-efficiency/successors/nist-room-horizon-v1/freeze.json": "551b033cfa298da46bdca0a529cbf004b0d8132aef91764a3c95397812dcccd7",
+    "thermal-efficiency/successors/nist-room-horizon-v1/independent.py": "3d9c20709f319fca0f4032bc4f631c17bb4365add5bda87a2d572721b9dec22d",
+    "thermal-efficiency/successors/nist-room-horizon-v1/protocol.json": "ddd5347ff4e4ed32ce8a45320afaf1707b6e49e00d626d554e4395ba84eb18e4",
+    "thermal-efficiency/successors/nist-room-horizon-v1/results/audit.json": "9c44c8be10035e57c5d58c28367628bee1ee2d539a7a7809afa5468dfec47df5",
+    "thermal-efficiency/successors/nist-room-horizon-v1/results/first-attempt.json": "fa9e2f054710a6ed661170a109539fd8cac1857e4a36cb880cedace17342825a",
+    "thermal-efficiency/successors/nist-room-horizon-v1/results/study.json": "43212f32e6491d73bb662c3c1ed21390c5a3dc525713dfdfa5b8e3518abc1007",
+    "thermal-efficiency/successors/nist-room-horizon-v1/rollout.py": "2f933f75afd94f0c7670c2bf54ae5535f22dc8ca456919b779234205c16b2476",
+    "thermal-efficiency/successors/nist-room-horizon-v1/run.py": "131802c071d729c48d34a7279779b996ef58dfe6edf8a51d01226241d37ce086",
+    "thermal-efficiency/successors/nist-room-horizon-v1/tests/test_horizon.py": "349e53c38dda760014c02d4a1585ea95da4981435ca3c174cc194b8d27ff2992"
+  },
+  "freeze_sha256": "551b033cfa298da46bdca0a529cbf004b0d8132aef91764a3c95397812dcccd7",
+  "fresh_installation": false,
+  "measured_forecast_inputs": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 970,
+  "scientific_sha256": {
+    "audit": "9c44c8be10035e57c5d58c28367628bee1ee2d539a7a7809afa5468dfec47df5",
+    "study": "43212f32e6491d73bb662c3c1ed21390c5a3dc525713dfdfa5b8e3518abc1007"
+  },
+  "status": "PASS",
+  "thermal_delivery_or_efficiency_validated": false
+}
