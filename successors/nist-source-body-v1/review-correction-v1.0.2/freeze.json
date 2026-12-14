@@ -1,0 +1,10 @@
+{
+  "after_complete_intake_outcomes": true,
+  "files_sha256": {
+    "README.md": "a604d0f109a239d7e125a9996749ac854cada524c23ab6b3a3ee73614f29ce64",
+    "deviation.json": "03b694579bb1329d608b67d5ac11e36e7a1afc4d3b4ead2e4ed5beb6cbfbb49a",
+    "review.json": "1d2989795a673b65a7ed371bf314f08af51e6c97f9d74360b5aaeb7f637ff6c7",
+    "review.py": "10af12969e5d56846daec120b11e8eaf2d26c0832e026dff57e5f61de8c16905"
+  },
+  "version": "en04/nist-source-body/review/1.0.2"
+}

@@ -1,0 +1,29 @@
+{
+  "version": "en04/reported-heatpump/1.0.0",
+  "question": "How do pooled reported heat-pump mode energy ratios differ from unweighted monthly summaries and inconsistent resistance-energy subtraction?",
+  "registration": "Before first complete automated matrix, after source exposure and informal arithmetic; no external preregistration or untouched holdout.",
+  "source": "Fanney et al., DOI10.1115/1.4037815, Table6;168 selected decimal cells,24 reported facility-month records,one facility,two test periods.",
+  "months": ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+  "years": ["Y1", "Y2"],
+  "modes": ["heat", "cool"],
+  "metrics": ["Q_heat_kWh", "Q_cool_kWh", "E_heat_kWh", "E_cool_kWh", "R_heat_kWh", "COP_heat", "COP_cool"],
+  "gap_tags": {"Y1:Aug": "August2-6,2013", "Y2:Oct": "October20-22,2015", "Y2:Jan": "January26,2016"},
+  "arithmetic": "Exact rational decimal parsing. Pool sumQ/sumE across all12 reported months; positive-input electricity-weighted mean identity; unweighted means separately retain positive-input and positive-output selections. No proration or filling.",
+  "rounding": "Independent nonnegative closed half-last-digit boxes,0.05kWh and0.005COP. Positive nominal input only for monthly ratio comparisons; zero-input0/0 remains undefined. Aggregate boxes include all12 printed cells. These are conditional representation boxes,not instrument error,coverage or confidence bounds.",
+  "resistance": "R is a subterm of heating E;Q includes resistance heat. Q/(E-R) is an asymmetric-boundary diagnostic. (Q-R)/(E-R) additionally assumes unity electrical-to-heat bookkeeping. Neither is compressor-only COP or a physical intervention.",
+  "audit": "Separate month-row PDF-text transcription and scaled-integer reconstruction; compare all168 lexemes,48 mode cards,4 groups and complete report. Shared source assessor,rational arithmetic and written accounting;no formal proof checker.",
+  "limits": {
+    "normalized_transcriptions_only": true,
+    "original_publisher_body_bytes_preserved": false,
+    "hourly_data_acquired": false,
+    "source_assessors": 1,
+    "independent_human_source_review": "PENDING",
+    "physical_validation": false,
+    "native_model_calibration": false,
+    "whole_building_or_complete_year_SPF": false,
+    "causal_cross_year_savings": false,
+    "measurement_uncertainty_or_covariance": false,
+    "rights_redistribution_review": "PENDING",
+    "operating_authority": "none"
+  }
+}

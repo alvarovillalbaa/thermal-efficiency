@@ -1,0 +1,31 @@
+{
+ "version":"en04/nist-boundary-parity/1.0.0",
+ "question":"How do the selected NIST Table3/Table6 cells reconcile under reported-day proration and conditional printing boxes,and how do explicit selected electrical end-use boundaries alter descriptive period contrasts?",
+ "registration":"Local freeze before the complete automated matrix,after primary PDF text/cells and possible discrepancies were exposed. No external preregistration,independent source assessor,new facility or untouched holdout.",
+ "months":["Jul","Aug","Sep","Oct","Nov","Dec","Jan","Feb","Mar","Apr","May","Jun"],
+ "years":["Y1","Y2"],
+ "table3_metrics":["Q_heat_kWh","Q_cool_kWh","E_heat_kWh","E_cool_kWh","E_WHD_kWh","E_HRV_kWh"],
+ "matched_metrics":["Q_heat_kWh","Q_cool_kWh","E_heat_kWh","E_cool_kWh"],
+ "boundaries":[{"id":"HP_MODES","metrics":["E_heat_kWh","E_cool_kWh"]},{"id":"HP_PLUS_WHD","metrics":["E_heat_kWh","E_cool_kWh","E_WHD_kWh"]},{"id":"HP_PLUS_WHD_HRV","metrics":["E_heat_kWh","E_cool_kWh","E_WHD_kWh","E_HRV_kWh"]}],
+ "aggregation_bases":["SUM_REPORTED_MONTHS","PRINTED_ANNUAL"],
+ "representation_half_width_kWh":"1/20",
+ "source":"New normalized143selected Table3tokens,11metric/year rows and two orientation captures from the same web PDF text/assessor. Reuse all168parent Table6tokens in place. Original PDF/HTML/hourly bodies and visual screenshots are NOT acquired;source review records failed transport attempts and current extraction limits.",
+ "comparisons":"Retain all96matched metric/year/month comparisons. Determine actual calendar year/month from the two source periods,not display order. For three dated gap months use D/(D-number_of_reported_gap_dates);else1. Preserve both raw Table3-minus-Table6 and modeled-proration residuals. This is a conditional reported-day model,not missing-hour reconstruction or confirmed source preprocessing.",
+ "boxes":"Use independent nonnegative closed+/-0.05kWhrepresentation boxes on each energy token,including zero-form tokens. Propagate factor>0exactly. BOXES_OVERLAP iff zero lies in the residual interval;else BOXES_DISJOINT. Overlap is non-refutation under this box convention,not proof of exact unrounded equality,rounding mechanism or metrology. Retain nominal differences and all boundary-touching cases.",
+ "annual":"For all11Table3metric/year rows,compare the sum of12monthly boxes against the independent printed-annual box. Keep nominal annual-minus-sum residuals and all statuses. Annual and summed-month bases remain separate,never silently reconciled.",
+ "electrical_boundaries":"For each of3listed selected electrical groups,two years and both bases,retain nominal kWh and representation boxes:12cards. Y1WHD has typed STRUCTURAL_NOT_USED_BY_SOURCE contribution0under the stated configuration,not a zero measurement. Resistance is already within heating electricity and is not added again. No heat/cooling-service numerator or COPis synthesized. These selected groups are not proven exhaustive whole-HVAC or whole-building boundaries.",
+ "contrasts":"For each selected boundary and aggregation basis,compute Y1minusY2electricity and relative decrease1-Y2/Y1 with exact interval propagation,requiring positive Y1. Retain6contrasts. Weather,ventilation,controls,heater ratings,dehumidification,service and periods differ;descriptive decreases are not causal savings,matched-service efficiency or validated native maps.",
+ "audit":"Import no new primary parser/model/study. Use separate month-row CSV parsing with integer decikWhand old Table6centi-COP units. Compare every143new literal token and168old token across both normalized representations,including13typed NAfields. Recompute calendars by date arithmetic,proration/boxes by scaled integers,all annual and electrical-boundary/contrast cards and the entire report. Written accounting,source assessor,Fraction and serialization are shared;no independent physical validation or proof assistant.",
+ "unit_roles":{"energy":"kWh","calendar_day":"d","proration_factor":"1","relative_decrease":"1"},
+ "limits":[
+  "One reported facility and two noncontemporaneous test periods;not24independent specimens,new measurements or an untouched holdout.",
+  "Normalized text transcriptions only,one source assessor/channel. Original publisher body bytes,visual screenshot review,independent human source review,rights review and hourly bodies remain unavailable or pending. No acquisition success is invented.",
+  "Reported-day factors do not reconstruct actual missing hours,calendar coverage or raw preprocessing. Source prose/dated-footnote discrepancy remains explicit. A printed mismatch does not identify its cause or justify editing a source value.",
+  "Independent nonnegative closed half-digit boxes are conditional representation sensitivities,not measurement uncertainty,covariance,confidence intervals or proof of a shared physical value/rounding convention.",
+  "Electrical grouping boundaries are declared selected end uses,not complete whole-HVAC/building denominators. Structural Y1WHDabsence is not a measured zero. Thermal/electrical quantities and already included resistance are not double counted.",
+  "Period decreases do not establish causal savings,climate-normalized performance,matched service,seasonal efficiency,equipment ratings,native calibration or physical model validation.",
+  "All older native/scientific code,source cells,failed acquisitions,pilot source-hash refusal,surrogate negatives and first outcomes remain unchanged. No publication,installation,hardware,operating authority or recovered-laptop merge. Source export/fresh installation remain storage-gated."
+ ],
+ "maximum_report_bytes":4194304,"maximum_new_evidence_bytes":8388608,
+ "failure_policy":"Exclusive first outcomes. Preserve all96comparisons,11annualchecks,12selected-boundary cards,6contrasts and every mismatch. Postcapture scientific changes require a successor/deviation,not source edits,favorable filtering or tolerance relaxation."
+}

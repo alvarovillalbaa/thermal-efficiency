@@ -1,0 +1,13 @@
+{
+  "study": "en04/nist-room-radiant-innovation/1.0.0",
+  "trigger_receipt_sha256": "08ba6063ac10b0f12e6f0efd52400fa572b4ddf218959fb52e77901721817668",
+  "shared_receipt_sha256": "c4bc0d0639b208698ac6968e6f3532a365bdad8fd2a388a473f66eccefdaa68c",
+  "retentions_per_hour": ["1/4", "1/2", "3/4", "1"],
+  "maximum_applied_correction_K": ["1/4", "1/2", "1", null],
+  "cache_max_age_h": 4,
+  "cohort": "Use the complete chronological trigger rosters and both UTC block alignments. Keep the December training tail for calibration and the same February-June test windows in Year 1 and Year 2, including the inherited Year 2 tail.",
+  "schedule": "Freeze the predecessor's shared request choices, threshold and cache. Report the periodic first-slot control for both UTC alignments. Use the same request times for every predictor within a calendar.",
+  "state": "At a request, cache the difference between its valid room's last available radiant reading and its concurrent driver-only radiant estimate, and the corresponding radiant-air gap. Update rooms independently, only on scheduled requests with eligible inputs. Cache expiration follows elapsed issue hours. Requested forecasts use the matched hourly comparator and its invalid-sensor fallback. At skipped issues use the current driver estimate plus retention raised to the age in hours times the cached residual, optionally capped, then clip to the original radiant screen. The cached-gap control uses the same available cache and expiration. No held-out targets enter request generation or correction.",
+  "selection": "On the unchanged trigger schedule select one card for both rooms and alignments. First minimize the worst ratio of increase against hourly MAE or p95 to the inherited limits. Then minimize the sum of room MAEs. Keep the driver-only card first for exact ties. Seal the selection card before test forecasts.",
+  "primary": "The selected card must stay within 10 mK MAE and 20 mK p95 of the hourly radiant comparison in both rooms, years and alignments. Preserve the primary frozen-card outcome, separate test scores for all registered cards as retrospective sensitivity, and selected-card age breakdown. Report the fixed periodic transfer separately."
+}

@@ -1,0 +1,12 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "bf5fd1cb5c79f6a9fe21dcecb50272f6db7458bb649e12730dcf0392a642ef75",
+    "drivers.py": "884587f04335ab3b86c039b8ea609a1117d137d557e4d697fc64f36a5d2b6004",
+    "observations.py": "e68529eef36b1f6c21d9dee4d10147e04dc97b92cbb078654b07f125adc7b3e3",
+    "protocol.json": "30cf9759d702e99bd74c0b596736e03840a52b2fc7a38d6707b8548c81ae9f2f",
+    "run.py": "ca3f636da6939f49073e3602475c58c5b5baaaefac407ab7e035244020144ff3",
+    "tests/test_forcing.py": "5363727c9f8714137159db3e2ccdd4787c49972b61b4126b4d63a3cb5cfed173"
+  },
+  "version": "en04/nist-room-forcing/1.0.0"
+}

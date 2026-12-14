@@ -1,0 +1,9 @@
+{
+  "study": "en04/nist-room-excursion-gate/1.0.0",
+  "parent_receipt_sha256": "19b51901e6d3027d8fc1983dde907b26bd279839fef29dee66eb46048d90e474",
+  "cohort": "Retain the complete UTC target-day admission of the parent across both rooms and both horizons. Score only the 48 one-hour roles on each retained day, with the same stale reading and forecast. Use the same February–June Year 1 calibration, matched Year 2 transfer and full Year 2 transfer dates.",
+  "score": "Absolute predicted change from the stale room temperature. Issue only an inside declaration when this score is strictly below its calibrated threshold. A declaration is false if the observed absolute change exceeds 0.5 K. Retain the fixed age-aware and timely-driver forecasts without refitting.",
+  "calibration": "For each complete Year 1 day take the smallest forecast score among the observed excursions, or positive infinity if there are none. For each target daily error budget alpha in 1/20, 1/10 and 1/5, use the order statistic at floor(alpha*(n+1)) as a strict threshold across both rooms. Compare an equally divided alpha/2 per room with separate thresholds. A zero rank abstains everywhere.",
+  "primary": "Age-aware forecast, shared 1/10 threshold, February–June Year 2. Count declarations and false declarations, days with decisions and days with any false declaration. Compare to the parent marginal and joint symmetric bands. Report unconditional and conditional denominators, route counts by room, and all registered budgets and passes. Never select a rule from Year 2.",
+  "limits": "Retrospective with dependent days in the same test dwelling. The calibration target does not guarantee transfer risk. The 0.5 K predicate is a diagnostic change from a stale measurement, not an occupied comfort guarantee or authority to run equipment."
+}

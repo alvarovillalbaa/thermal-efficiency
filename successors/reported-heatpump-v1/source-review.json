@@ -1,0 +1,30 @@
+{
+  "source_title": "Small Changes Yield Large Results at NIST's Net-Zero Energy Residential Test Facility",
+  "DOI": "10.1115/1.4037815",
+  "primary_URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5865221/",
+  "PDF_URL": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=921737",
+  "read_at": "2026-11-19",
+  "selected_table": "Table6,seven metrics in two test years and12source month columns:168numeric cells,not the full publication table.",
+  "captures": {
+    "table6-pmc.tsv": "Normalized metric-row transcription from the PMC HTML table.",
+    "table6-pdf.csv": "Separate month-row transcription checked against NIST PDF extracted text on printed page20 (zero-based page19)."
+  },
+  "source_representations_read": ["PMC table6 and footnotes a-e", "NIST PDF extracted table6 text,page20", "Paper sections2.2,3.2-3.4 for equipment,boundary,missing-data and cross-year changes"],
+  "original_HTML_PDF_or_hourly_body_bytes_preserved": false,
+  "normalized_capture_bytes_are_original_publisher_bytes": false,
+  "source_assessors": 1,
+  "independent_human_source_review": "PENDING",
+  "source_exposed_before_freeze": true,
+  "periods": {"Y1": "July2013-June2014", "Y2": "February2015-January2016"},
+  "source_column_order": ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+  "Y2_column_order_is_chronology": false,
+  "source_gap_tags": [{"year": "Y1", "month": "Aug", "reported_dates": "August2-6,2013"}, {"year": "Y2", "month": "Oct", "reported_dates": "October20-22,2015"}, {"year": "Y2", "month": "Jan", "reported_dates": "January26,2016"}],
+  "source_subsystem_values_prorated_for_missing_days": false,
+  "heating_thermal_load_includes_resistive_heat": true,
+  "resistive_row_is_electrical_consumption_subterm": "Table6 energy-usage block and section3.4 identify resistive energy; any symmetric thermal subtraction additionally assumes unity electrical-to-heat conversion as an explicit bookkeeping condition.",
+  "excluded_table_metrics": "Outdoor/indoor temperatures,degree days,runtimes,dehumidification COP and water-removal efficiency are not transcribed. Dehumidification COP is explicitly a daily-ratio average and cannot be recovered as an energy ratio from the retained cells.",
+  "cross_year_confounding": "Weather,ventilation,thermostat logic,resistance rating and dehumidification configuration changed. No matched-service intervention or causal savings estimate follows.",
+  "boundary": "Published air-to-air heat-pump mode quantities only. These are not a full HVAC/building denominator,minute traces,equipment calibration,native model validation or climate transfer.",
+  "rights": "Public primary text inspected;independent redistribution rights review remains unresolved. No publication authorized.",
+  "hourly_acquisition_status": "NOT_ACQUIRED;see ../nist-hvac-intake-v1 and preserved transport receipts."
+}

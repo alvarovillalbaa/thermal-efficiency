@@ -1,0 +1,14 @@
+{
+  "purpose": "Inspect exact primary metadata,aggregation rules,source integrity list and known issues before registering a full hourly HVAC analysis. The hourly coefficient/performance body is not acquired in this phase.",
+  "selection": "NIST NZERTF Year1,July2013-June2014,HVAC hourly aggregate. One lab test facility with simulated occupancy; not multiple physical homes or randomized controls.",
+  "maximum_seconds_each": 45,
+  "redirects": 0,
+  "automatic_retries": 0,
+  "requests": [
+    {"id": "index", "filename": "nist-data-index.html", "url": "https://pages.nist.gov/netzero/data.html", "maximum_bytes": 131072},
+    {"id": "metadata", "filename": "Metadata-hour.csv", "url": "https://s3.amazonaws.com/nist-netzero/2014-data-files/Metadata-hour.csv", "maximum_bytes": 131072},
+    {"id": "hashes", "filename": "publisher-hashes.csv", "url": "https://pages.nist.gov/netzero/data/hashes.csv", "maximum_bytes": 131072},
+    {"id": "dictionary", "filename": "NZERTF-Data-Dictionary.docx", "url": "https://s3.amazonaws.com/nist-netzero/NZERTF-Data-Dictionary.docx", "maximum_bytes": 2097152},
+    {"id": "issues", "filename": "Log_NZERTF_Year1_ForDataRelease.xlsx", "url": "https://s3.amazonaws.com/nist-netzero/Log_NZERTF_Year1_ForDataRelease.xlsx", "maximum_bytes": 1048576}
+  ]
+}

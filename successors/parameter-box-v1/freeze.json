@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "b429216e20d0873039ec4fcd1135d9abbe5848040aa90f6410bdec0c7cca770c",
+    "independent.py": "221f05bb39c0938f8def58643c7bb9e4f9a20a5373c9f9d4d3312ac95cfbd82a",
+    "kernel.py": "3e8b4dd92a157aa655f48b4b10e8693517e5376ab741a45d5d8ed94e8eaf9af4",
+    "protocol.json": "0030f789dbac54f560b3e3c3ac2d3c815cbeab5a72a0aa689cd7f618db30c87e",
+    "record.py": "fe748fd6878cb99afdcb3c3484ccfb22fc92f2530a6d141e14cd168b1bc7907b",
+    "reference.md": "23fc989477f039824c42f7e74e6ee2edfd00e4839427af46694fb45278eae06b",
+    "source-binding.json": "0ef55ccbe3c640a45f1b09a7d66c0f3e54ab607be214b877ae5c7b617d7d711a",
+    "source.py": "6069e357097d676f29611994aae6b62a71c3b237aa67f1253c26933735ca773d",
+    "study.py": "5277682c99888ecf6aa87c1b4cec9bc8740f86cb7b3a6bd92724cfa0742b12f8",
+    "tests/unit/test_parameter_box.py": "3979c0811b3df7c3b43ec56cb611639a79e43493ae78b645f81a605b3adc0d50"
+  },
+  "recorded_at": "2026-11-22T11:11:44.729507+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en04/parameter-box/1.0.0"
+}

@@ -1,0 +1,10 @@
+{
+  "version":"en04/nist-minute-parity/requests/1.0.0",
+  "maximum_total_body_bytes":393216,
+  "requests":[
+    {"id":"minute-y1","path":"minute-y1.prefix.csv","url":"https://s3.amazonaws.com/nist-netzero/2014-data-files/HVAC-minute.csv","range":"bytes=0-65535","maximum_bytes":65536},
+    {"id":"minute-y2","path":"minute-y2.prefix.csv","url":"https://s3.amazonaws.com/nist-netzero/2015-data-files/HVAC-minute.csv","range":"bytes=0-65535","maximum_bytes":65536},
+    {"id":"minute-metadata-y1","path":"minute-metadata-y1.csv","url":"https://s3.amazonaws.com/nist-netzero/2014-data-files/Metadata-minute.csv","range":null,"maximum_bytes":131072},
+    {"id":"minute-metadata-y2","path":"minute-metadata-y2.csv","url":"https://s3.amazonaws.com/nist-netzero/2015-data-files/Metadata-minute.csv","range":null,"maximum_bytes":131072}
+  ]
+}

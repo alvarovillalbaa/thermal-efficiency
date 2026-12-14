@@ -1,0 +1,11 @@
+{
+  "study": "en04/nrel-joint-weather-reversals/1.0.0",
+  "radius_receipt_sha256": "aef92cfd7cabfb5bfe1985511f90b0a250f2bf41a12a48c58520885d5b7972d1",
+  "budgets_F": ["1/2", "1", "2"],
+  "question": "How many of the 55 equal-bin auxiliary-runtime orderings can reverse strictly and simultaneously under one shared temperature mixture?",
+  "geometry": "Use the same six matched bin centres, uniform reference, absolute transport cost and adverse share rounding as the shared-weather radius study. Apply one common mixture to all 11 all-electric sites.",
+  "method": "Prune any pair individually excluded at the budget by the verified radius study. Enumerate every nonempty subset of the remaining pairs. Maximize its minimum strict-reversal margin by exact linear programming. Record a feasible shared mixture and a matching weighted-contrast transport bound for every subset.",
+  "primary": "Report the maximum simultaneous robust reversal count at each budget and every subset attaining that count. Retain the best minimum margin and its common weights. A zero margin only supports a tie.",
+  "audit": "Reconstruct the oriented adverse contrasts independently from the second Table 12 transcription. Check the necessity of the individual filters, every subset identity, exact witness transport and independent dual cost bounds.",
+  "limits": "Modeled sensitivity in six matched temperature bins for published auxiliary heating runtime outside defrost. Exposure probabilities, hourly electricity, whole-season representativeness and equipment effects remain open."
+}

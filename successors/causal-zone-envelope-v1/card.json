@@ -1,0 +1,21 @@
+{
+  "C_kwh_K": "5",
+  "H_kw_K": "0.2",
+  "dt_h": "0.25",
+  "temperature_min_c": "19.5",
+  "temperature_max_c": "20.5",
+  "initial_temperature_c": "20",
+  "checkpoint_temperature_c": "20",
+  "checkpoint_indices": [176, 192],
+  "hp_max_kw": "16",
+  "backup_max_kw": "6",
+  "control_kw": "0.02",
+  "active_aux_kw": "0.20",
+  "flow_max_kg_s": "2",
+  "supply_c": "35",
+  "return_c": "30",
+  "water_cp_kj_kg_K": "4.18",
+  "store_capacity_kwh": "0",
+  "cop_source_c": ["-10", "10", "30", "65"],
+  "cop_at_supply": ["2.4", "3.4", "4.2", "4.5"]
+}

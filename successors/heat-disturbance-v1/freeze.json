@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "edaffb3e68451311f932e6653c825c6cdf3cb340affec7377510a3af67c43c9d",
+    "kernel.py": "f6ba030c014be819d12f3e885b084c093f974225d3a0fe8c74c16677a0dcd013",
+    "protocol.json": "6acb4c8ca0d9d51a01e5c6e4fa97909a4c13d6a5a2aff99fd4847563bc68ce1c",
+    "record.py": "1688f986bf3ba53afa9998c2192ff50f5a0c78f9d0fec877661bc0cf8540e27d",
+    "reference.md": "43dfa8a835384457a2618f1b253afa0b2c524eaab6ee3ceb4246ebcb112cd7d4",
+    "source-binding.json": "5d9f11ded09fc54432a4e9b39be74feacab60d9cbdab706d957a0cbc4ff1ef3f",
+    "source.py": "4dfe386d0e8f6e71e672de11c4d84b47cf4e4b4ba79479e92439c28adfe96d1a",
+    "study.py": "68c4c544c53cbaf475f918c753edbefa736a3e87fd9c83efe8199fef91a5b917",
+    "tests/unit/test_disturbance.py": "9a7dc228da6c713230a31eaaf39aa63336e7fb7e35db35398920fd30c5b6d008"
+  },
+  "recorded_at": "2026-11-22T00:37:16.725966+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en04/heat-disturbance/1.0.0"
+}

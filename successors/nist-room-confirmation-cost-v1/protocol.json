@@ -1,0 +1,8 @@
+{
+  "study": "en04/nist-room-confirmation-cost/1.0.0",
+  "tradeoff_receipt_sha256": "75d1e6fa55198a007db58a334953e94439a9872b523f43f65a176649169c8e8c",
+  "domain": "positive_alerts_variable_confirmations",
+  "control": "positive_alerts_immediate_confirmations",
+  "shared_gain_targets_at_equal_false": [1, 5, 10, 13],
+  "maximum_states_per_month": 250000
+}

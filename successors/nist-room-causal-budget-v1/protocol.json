@@ -1,0 +1,16 @@
+{
+  "study": "en04/nist-room-causal-budget/1.0.0",
+  "parent_receipt_sha256": "ece3765f8271a06c486f588f0dd55eb855216f571a0681ddc5bbbfb1457f38c9",
+  "roster": "The same 132 matched Year 2 UTC target days and 6336 room-hours from the frozen 12-hour peak study.",
+  "budget_false_target_days_per_utc_month": 2,
+  "budget_reason": "Set an absolute prospective cap without using Year 2 calendar completeness. Two was the common floor of the inherited caps on the five matched calibration-month cohorts.",
+  "score_cutoff_sources": ["pooled_month_room", "separate_month_room"],
+  "feedback": ["endpoint", "first_breach"],
+  "extra_label_delay_h": [0, 6, 24],
+  "controllers": ["observed_only", "reserved"],
+  "primary": "Evaluate the separate-month Year 1 cutoffs for all three scores with endpoint settlement and zero additional delay. Compare unrestricted, observed-only and reserved declarations. Require at most two false target days per month in every reserved replay.",
+  "secondary": "Repeat with pooled Year 1 cutoffs and the registered label timing grid. Compare coverage, rejected eligible declarations, false room-hours, affected dates and the largest committed day count. Show every result without selecting a threshold from Year 2.",
+  "clock": "Process release events at or before the forecast issue time before processing that issue. Wait until the path endpoint to settle a correct declaration. For first-breach feedback, settle a false declaration when the first breached hourly average is complete. Label delivery adds the declared extra delay in either case.",
+  "declarations": "Once a false declaration is confirmed, stop further declarations for that target day. The observed-only policy also stops on an exhausted confirmed monthly budget. The reserved policy counts every unresolved accepted target day against the monthly budget and may repeat declarations on an already reserved day until a false result becomes known.",
+  "scope": "Retrospective replay with archived forecasts and observed hourly averages. Two days is a counting bound on declarations made by the reserved controller under the stated event semantics. It supplies no probability bound, subhourly comfort evidence, or live controls authorization."
+}

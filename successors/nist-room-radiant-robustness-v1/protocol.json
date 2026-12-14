@@ -1,0 +1,10 @@
+{
+  "study": "nist-room-radiant-robustness-v1",
+  "parent_receipt_sha256": "b52a76779dd423de1b9177170fbdd385ddd5ff43f4b25c53c4449a0e20102a60",
+  "calendar": "year2/0",
+  "fixed_witness_spacings_h": [18, 19],
+  "search_spacing_h": 19,
+  "maximum_radius_uK": 100000,
+  "maximum_search_nodes": 65536,
+  "perturbation": "Independent symmetric integer microkelvin offsets to each admitted quantized radiant value used at a scored requested issue. Screen admission, missingness, all baseline requests, driver-only inputs, targets and nominal hourly comparator remain fixed."
+}

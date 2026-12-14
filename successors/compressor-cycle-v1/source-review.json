@@ -1,0 +1,10 @@
+{
+  "accessed_at": "2026-11-19",
+  "source": "https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/coils.html#single-speed-electric-heat-pump-dx-air-heating-coil",
+  "read_scope": "Single-speed electric heat-pump DX heating description,especially part-load correlation and runtime fraction near retrieved lines2276-2289",
+  "method_support": "The manual treats compressor cycling as a distinct part-load efficiency concern. This supports retaining that mechanism explicitly,but supplies no validation for our first-order zone or authored fixed startup-energy/dwell cards.",
+  "external_curve_or_fitted_coefficient_imported": false,
+  "new_measured_payload_bytes": 0,
+  "native_source_owner": "thermal-efficiency",
+  "new_model_status": "Authored algebraic extension;not an EnergyPlus execution or real-device identification."
+}

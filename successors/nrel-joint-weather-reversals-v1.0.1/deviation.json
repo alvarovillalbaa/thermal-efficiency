@@ -1,0 +1,6 @@
+{
+  "study": "en04/nrel-joint-weather-reversals/1.0.1",
+  "predecessor_freeze_sha256": "94b710207da9ad4893e2d101489a4949da364dcb001f802f5f43b642161f483b",
+  "change": "Serialize Fraction values as exact rational strings in the versioned output driver.",
+  "evidence": "The first capture failed during JSON serialization and retained a zero-byte result. All numerical code, inputs, subset roles and certificate checks carry forward."
+}

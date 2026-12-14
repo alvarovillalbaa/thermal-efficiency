@@ -1,0 +1,12 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "c05bf8c4c948407ba13759947bf61b2bba6742146151786deb0fe7383d35aa7a",
+    "protocol.json": "a3dcb7852fa7cf01093d5d34f3c5c767c5a5c64108b4a6102bfdb766a0b7ed24",
+    "run.py": "b7beb53f3533f86cdecedca7641b2844087de7c33cafd45ea6e01ddec9602373",
+    "source.py": "06add42855c00494ab991c3f249cfab35aea011b9a8aa5c197072a0740c5a6b4",
+    "tests/test_jump.py": "4471ecf8dc6364ec6110883e62e4ae857168aa45fa0fcd5fc287748269af2a09"
+  },
+  "recorded_at": "2026-11-25T02:31:38.493727+00:00",
+  "version": "en04/capacity-jump/1.0.0"
+}

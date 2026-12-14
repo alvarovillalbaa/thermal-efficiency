@@ -1,0 +1,18 @@
+{
+  "before_first_complete_new_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "aeeee27139f10a3a9d9e47fad24072f2239ed01fe2c9c1fc4acc1211449027be",
+    "mathlib.py": "6a3170b9eb4c02be2d1844be57ed23fde3a3011705827ff72bcc2f85709d7978",
+    "model.md": "19cb8d02175ba53fdd50c78e829e2bb2855768a6c8e278f29e22e4ff4001bdd4",
+    "protocol.json": "ebb607057fb8c2ec1782fc3fec2bd79c94514c48c2add724deda0cae6279bd5f",
+    "record.py": "2eb460b05446cca25234f359e401912a7494ad5bbf19b33658b72f68bd488d09",
+    "source-binding.json": "9a742ebe6c5604ea8d52bf43d7086de8abc1bcb87dc9045dacbf9867bdd757c7",
+    "source-review.md": "7f2120cfa5a76951f3c1b68f35f9b02305c9a6a5e0002f08c74f6406af5dcb07",
+    "study.py": "1826833e45232d3a0713777fcc0f27381d1d4d15dd89af1309afa07516aa0387",
+    "tests/unit/test_inventory.py": "476019b386a5ad37193f9e7262bd9cd370fb7b8e66d330de007347e0abe92a76"
+  },
+  "recorded_at": "2026-11-21T15:27:37.972538+00:00",
+  "source_outcomes_and_authored_controls_exposed": true,
+  "version": "en04/terminal-inventory/1.0.0"
+}

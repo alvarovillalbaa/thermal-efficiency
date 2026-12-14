@@ -1,0 +1,10 @@
+{
+  "study": "en04/nrel-paired-weather-mismatch/1.0.0",
+  "shared_weather_receipt_sha256": "aef92cfd7cabfb5bfe1985511f90b0a250f2bf41a12a48c58520885d5b7972d1",
+  "per_site_budget_F": ["0", "1/2", "1", "2", "4", "8"],
+  "arms": ["pooled_uniform", "pooled_uniform_equal_mean"],
+  "reference": "The two site distributions average to the six-bin uniform reference. Each site has the same transport distance to uniform. Their mutual distance is twice the reported per-site radius. In the equal mean arm both retain the reference mean temperature.",
+  "primary": "For each oriented equal-bin pair and each rounding endpoint, find the least per-site transport radius that allows a tie. Distinguish an attainable tie from strict reversal above it. Use both display-rounding models and retain their previously verified simultaneous bin-share bounds.",
+  "controls": "Verify attaining paired weights and exact supporting half-planes, including unattainable ties and equal-mean slices. Independently reconstruct the rounding endpoints from the second Table 12 transcription. Compare the same budgets with the archived shared-weather study without treating the two perturbations as interchangeable.",
+  "limits": "Retrospective Table 12 runtime sensitivity across six bin centres. Weather mixes and their differences are modeled scenarios. Hourly electricity, weather representativeness and causal equipment performance remain separate."
+}

@@ -1,0 +1,11 @@
+{
+  "study": "en04/nrel-site2-weather-pairs/1.0.0",
+  "parent_verification_sha256": "1d2adc87a9a7ddebd926122a3878aaea476dc6044b789615565e50936d4de824",
+  "temperature_rgb_hex": "1f77b4",
+  "gray_rule_minimum": 600,
+  "nonzero_temperature_ticks_F": [70, 60, 50, 40, 30, 20, 10],
+  "temperature_zero_F": 0,
+  "maximum_grid_residual_px": 1,
+  "temperature_calipers_F": [2, 4, 6, 8],
+  "contrast": "outage_minus_pre_outage_outdoor_unit_plus_auxiliary_kWh"
+}

@@ -1,0 +1,10 @@
+{
+  "study": "en04/nist-room-radiant-spacing/1.0.0",
+  "parent_receipt_sha256": "a0edb506f9468fe7181debe63fbb9723e676b37fbd45a5c88aba451d62a14fff",
+  "reference_spacings_utc_h": [20, 48],
+  "maximum_inverse_probes": 26,
+  "mae_weight_pairs": [[1, 0], [0, 1], [1, 1], [3, 1], [1, 3]],
+  "tail_weight_uK": [0, 10000, 50000, 250000, 1000000, 10000000],
+  "primary": "Largest integer elapsed UTC-hour separation between consecutive added shared radiant requests that permits all four error budgets. Retain the frozen baseline requests and issue cohorts. Prove feasibility by an audited schedule and exclusion by exact weighted interval scheduling with a nonnegative gain vector. Preserve an enclosure if the weighted search cannot close it.",
+  "scope": "Hindsight diagnostic on existing NIST house forecast errors. Restrict the separation to additional requests only. No issue without a scored change can improve the budgets. The 20 h reference is a hard separation analogue to one extra request per ten two-hour blocks, not its accumulated allowance. Preserve 48 h as a separate reference."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "WEB_ADAPTER_CONTENT_TYPE_REFUSALS",
+  "observed_before_local_acquisition": true,
+  "observations": [
+    {"url": "https://s3.amazonaws.com/nist-netzero/2014-data-files/Metadata-hour.csv", "error": "Unsupported content-type: binary/octet-stream"},
+    {"url": "https://s3.amazonaws.com/nist-netzero/Log_NZERTF_Year1_ForDataRelease.xlsx", "error": "Unsupported content-type: binary/octet-stream"},
+    {"url": "https://pages.nist.gov/netzero/data/hashes.csv", "error": "Unsupported content-type: text/csv"},
+    {"url": "https://s3.amazonaws.com/nist-netzero/NZERTF-Data-Dictionary.docx", "error": "Unsupported content-type: binary/octet-stream"}
+  ],
+  "original_body_bytes_captured_by_web_tool": false,
+  "interpretation": "These are web-tool rendering refusals,not proof that the public bodies are unavailable. The separately registered curl requests preserve their own terminal outcomes without retries."
+}

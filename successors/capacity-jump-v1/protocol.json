@@ -1,0 +1,17 @@
+{
+  "version": "en04/capacity-jump/1.0.0",
+  "registration": "Follow-up after exposure to the capacity-exchange study. Freeze before refining its weakest direction and calculating the new cohort bounds.",
+  "question": "How does one admissible jump from minimum to maximum capacity tighten the mismatch thresholds, including the unresolved 1 mK case?",
+  "source_files_sha256": {
+    "successors/capacity-exchange-v1/freeze.json": "fec4d6fe3a4782eb2bb7dcba108a4def64787c409964ac8ce48f412de2ad9bab",
+    "successors/capacity-exchange-v1/protocol.json": "0fc42ab7dc33ca28886fc4017e644a202a28aee64ab011087555f6db412d59ec",
+    "successors/capacity-exchange-v1/results/study.json": "c02af4b63d320ba43c7b170147712667947d623627643e96c7e99e0762204ecd",
+    "successors/capacity-exchange-v1/results/audit.json": "5299dd1665d1a26c1958aa7f3827c8d47f062a6fc31ff246ed18d9bba2b00059",
+    "docs/results/2026/11-25/capacity-exchange-verification.json": "6f36c41d6623e0e034cad161dd5a8c08c00c3d304be773701b56300a34b9fce7"
+  },
+  "target": {"role_id": 2021, "critical_job_id": 219, "test_budget_K": "1/1000"},
+  "refinement": {"temperature_margin_width_K": "1/1000000", "maximum_cover_depth": 26, "maximum_leaves_per_job": 8192},
+  "point_audit_slack_K": "1/1000000000",
+  "cohort": "Retain all 5832 roles, parent budgets, net heat error, comfort band, and fixed weather phase. Evaluate both directional reference supports for each of the 171 variable-capacity roles. The targeted study refines only one directed reserve.",
+  "decision_rule": "Intersect the accepted bound with each directed reserve divided by the single-jump mixing gain. Use budget strictly greater than the upper endpoint for a refutation. At a zero-time support use the positive-time limit, maintaining the original initial state. Use the refined reserve for the targeted role's sufficient bound and keep the sharper of the two sufficient bounds."
+}

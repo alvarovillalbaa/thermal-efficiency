@@ -1,0 +1,9 @@
+{
+  "study": "en04/nist-room-radiant-19h/1.0.0",
+  "parent_receipt_sha256": "3348ba234a39d8ab8809cdb6a7fe5556b1fe98f0ed7eda8f33d4c9d70999ac47",
+  "calendar": "year2/0",
+  "spacing_h": 19,
+  "tight_parent_weights": 6,
+  "maximum_search_nodes": 500000,
+  "scope": "Exact branch search for the remaining 19 h case. Reuse the 18 h witness and 20 h exclusion. Select six nonnegative weights by ascending relative conditional slack from the frozen 19 h ledger, and append the remaining cost axes. Retain the exact living-room tail resource in every suffix bound. A feasible schedule or a complete pruned branch tree resolves the case. Record any budget exhaustion explicitly."
+}

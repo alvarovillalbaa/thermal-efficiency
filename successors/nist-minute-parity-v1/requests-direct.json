@@ -1,0 +1,14 @@
+{
+  "version":"en04/nist-minute-parity/direct-transport/1.0.1",
+  "before_first_minute_body_or_comparison":true,
+  "reason":"All four Python-subprocess curl requests failed host DNS with exit6before HTTP. Direct exec_command curl HEAD succeeds;use one separately declared direct GET per source,no retry/redirect,distinct output paths. Original protocol and failed receipts remain.",
+  "parent_requests":"requests.json",
+  "failed_acquisition":"source/acquisition.json",
+  "maximum_total_body_bytes":393216,
+  "requests":[
+    {"id":"minute-y1","path":"minute-y1.prefix.csv","url":"https://s3.amazonaws.com/nist-netzero/2014-data-files/HVAC-minute.csv","range":"bytes=0-65535","maximum_bytes":65536},
+    {"id":"minute-y2","path":"minute-y2.prefix.csv","url":"https://s3.amazonaws.com/nist-netzero/2015-data-files/HVAC-minute.csv","range":"bytes=0-65535","maximum_bytes":65536},
+    {"id":"minute-metadata-y1","path":"minute-metadata-y1.csv","url":"https://s3.amazonaws.com/nist-netzero/2014-data-files/Metadata-minute.csv","range":null,"maximum_bytes":131072},
+    {"id":"minute-metadata-y2","path":"minute-metadata-y2.csv","url":"https://s3.amazonaws.com/nist-netzero/2015-data-files/Metadata-minute.csv","range":null,"maximum_bytes":131072}
+  ]
+}

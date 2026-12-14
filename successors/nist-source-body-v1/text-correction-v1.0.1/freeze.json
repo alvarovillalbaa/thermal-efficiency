@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "README.md": "6090af0b839862167ea936c835bb3c96cabeb7cccf278e928a73eb53a0c68ef3",
+    "audit.py": "d3b3f5913559088fc5156e5326b37278a46967b9250c8d8893ff5f69807d70bb",
+    "inventory.py": "0cb44a3bce35056404b4e118b91329821f64361be5a159963a362d9f660e2830",
+    "protocol.json": "592ce6cf770f885a0c1cd2022c41a428a2b7e6541f70b9821cfa4401bf71fbb1",
+    "record.py": "c304c0c8e66eba6b6780079514649ea73221c3cb6570835077a651b231318164",
+    "test_labels.py": "b216c9f5102358549ab87ded78fd2c29fe7dedc70c7428f11ef115bae392fdbb"
+  },
+  "parent_freeze_sha256": "ae0d53d0a7921e7108e345ef79f15461220c1d41cc3348953166a6189891c1f4",
+  "producer_revision": "en04/nist-source-body/1.0.1"
+}

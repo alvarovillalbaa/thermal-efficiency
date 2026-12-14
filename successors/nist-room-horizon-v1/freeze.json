@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "eec1270234893aa91ba78559fc26c2488beaba6ffb7b4fe1357e8832e4f1d5c0",
+    "independent.py": "3d9c20709f319fca0f4032bc4f631c17bb4365add5bda87a2d572721b9dec22d",
+    "protocol.json": "ddd5347ff4e4ed32ce8a45320afaf1707b6e49e00d626d554e4395ba84eb18e4",
+    "rollout.py": "2f933f75afd94f0c7670c2bf54ae5535f22dc8ca456919b779234205c16b2476",
+    "run.py": "131802c071d729c48d34a7279779b996ef58dfe6edf8a51d01226241d37ce086",
+    "tests/test_horizon.py": "349e53c38dda760014c02d4a1585ea95da4981435ca3c174cc194b8d27ff2992"
+  },
+  "recorded_at": "2026-11-25T05:40:26.988213+00:00",
+  "version": "en04/nist-room-horizon/1.0.0"
+}

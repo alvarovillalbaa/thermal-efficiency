@@ -1,0 +1,9 @@
+{
+  "study": "en04/nrel-fleet-weather-margin/1.0.0",
+  "fleet_verification_sha256": "56434ebb6c520bd93a2ccde4ef06d22fda789f670dc6beeded6b0d76b69180be",
+  "arms": ["pooled_uniform", "pooled_uniform_equal_mean"],
+  "per_site_budgets_F": ["1/2", "1", "2"],
+  "max_certificates_per_case": 1024,
+  "report_margin_floors_percentage_points": ["0.05", "0.10", "0.25", "0.50", "1.00"],
+  "scope": "Certify the maximum common adverse-rounding margin at every attainable strict reversal cardinality, at the same fleet and per-site constraints as the parent"
+}
