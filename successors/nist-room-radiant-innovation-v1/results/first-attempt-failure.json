@@ -1,0 +1,13 @@
+{
+  "study": "en04/nist-room-radiant-innovation/1.0.0",
+  "freeze_sha256": "32168ab1505c0c6dc21fa473270f25dd4d505aeb099a54dd122ca71896f1c1c0",
+  "first_attempt_sha256": "d9c81dc3d6118f32c4bb2268ebdf71426581af0a717148fdedcec01c9bc9ad34",
+  "status": "FAILED",
+  "stage": "training card score aggregation",
+  "exception": "ValueError: max() iterable argument is empty",
+  "location": "reuse.py line 93, worst",
+  "cause": "Aggregating the MAE exhausted the one-pass generator before the p95 aggregation.",
+  "calibration_written": false,
+  "evaluation_written": false,
+  "successor": "en04/nist-room-radiant-innovation/1.0.1"
+}

@@ -1,0 +1,22 @@
+{
+  "candidate_issues": 1615,
+  "decision": "feasible",
+  "extra_requests": 140,
+  "nodes": 23613,
+  "penalty_K": {
+    "living_room": {
+      "MAE_K": "16159967/1616000000",
+      "p95_K": "3943/200000"
+    },
+    "master_bedroom": {
+      "MAE_K": "32318721/3232000000",
+      "p95_K": "13717/1000000"
+    }
+  },
+  "spacing_bracket_h": [
+    19,
+    20
+  ],
+  "status": "PASS",
+  "study_sha256": "9ced6ac079435018cdb4cc3ddf3f77f21b388b503b73eec3f469a61d3d0b220e"
+}

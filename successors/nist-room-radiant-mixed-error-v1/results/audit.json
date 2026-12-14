@@ -1,0 +1,12 @@
+{
+  "failing_points_checked": 106,
+  "jitter_levels_checked": 95,
+  "literal_limit_points_checked": 40,
+  "literal_offset_panels": 52,
+  "passing_segments_checked": 3069,
+  "schedules_checked": 4,
+  "scored_issues": 3232,
+  "signed_room_covers_checked": 380,
+  "status": "PASS",
+  "study_sha256": "9c6fd041c4fa18a7b873c77cab4cfb3b69616a0e1af1799ef047702c2a4de61a"
+}

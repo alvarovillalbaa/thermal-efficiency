@@ -1,0 +1,3121 @@
+{
+  "all_primary_decisions_and_executions_resolved": true,
+  "arithmetic_reconstruction_pass": true,
+  "case_reports": [
+    {
+      "case_id": "heating-mild-nominal",
+      "kernels": {
+        "baseline": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "capped_kernel": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-box",
+      "kernels": {
+        "baseline": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "capped_kernel": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "lower_kernel": {
+          "initial_inside_independent_inner": false,
+          "initial_inside_independent_outer": false,
+          "layers_per_enclosure": 193,
+          "status": "certified_infeasible"
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal",
+      "kernels": {
+        "baseline": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "capped_kernel": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "lower_kernel": {
+          "initial_inside_independent_inner": false,
+          "initial_inside_independent_outer": false,
+          "layers_per_enclosure": 193,
+          "status": "certified_infeasible"
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box",
+      "kernels": {
+        "baseline": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "capped_kernel": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "lower_kernel": {
+          "initial_inside_independent_inner": false,
+          "initial_inside_independent_outer": false,
+          "layers_per_enclosure": 193,
+          "status": "certified_infeasible"
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-warm-nominal",
+      "kernels": {
+        "baseline": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "capped_kernel": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box",
+      "kernels": {
+        "baseline": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        },
+        "capped_kernel": {
+          "initial_inside_independent_inner": true,
+          "initial_inside_independent_outer": true,
+          "layers_per_enclosure": 193,
+          "status": "certified_feasible"
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    }
+  ],
+  "certificate_membership_tolerance": "0",
+  "checker_sha256": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+  "comparison_count": 358199,
+  "errors": [],
+  "finite_numeric_support": "1E-40",
+  "limits": [
+    "Certificates concern only the specified scalar held-input RC model and rectangular disturbances.",
+    "Illustrative path executions are not the robust proof, independent physical units, or an energy optimum.",
+    "Finite commands include conservative cumulative-enclosure buffering; every positive command pays active auxiliaries.",
+    "Displayed heat below1e-40 is never filtered or changed into off; its auxiliary energy is retained.",
+    "Trusted raw seals bind bytes and source declarations, not physical authenticity or operating authority."
+  ],
+  "maximum_absolute_numeric_difference": "4.6280118409070456467094257062492786801368508934811435295507632647370479189109173958877656142444328654533547400E-76",
+  "method": "independent directed Decimal110 exp(+x) adjacent-ULP reciprocal and interval induction; no primary imports",
+  "pair_reports": [
+    {
+      "case_id": "heating-mild-nominal",
+      "path_name": "center",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-mild-nominal",
+      "path_name": "cold_low",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-mild-nominal",
+      "path_name": "warm_high",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-mild-nominal",
+      "path_name": "alternating",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-mild-box",
+      "path_name": "center",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-mild-box",
+      "path_name": "cold_low",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-mild-box",
+      "path_name": "warm_high",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-mild-box",
+      "path_name": "alternating",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-cold-nominal",
+      "path_name": "center",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-cold-nominal",
+      "path_name": "cold_low",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-cold-nominal",
+      "path_name": "warm_high",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-cold-nominal",
+      "path_name": "alternating",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-cold-box",
+      "path_name": "center",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-cold-box",
+      "path_name": "cold_low",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-cold-box",
+      "path_name": "warm_high",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-cold-box",
+      "path_name": "alternating",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-warm-nominal",
+      "path_name": "center",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-warm-nominal",
+      "path_name": "cold_low",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-warm-nominal",
+      "path_name": "warm_high",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-warm-nominal",
+      "path_name": "alternating",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-warm-box",
+      "path_name": "center",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-warm-box",
+      "path_name": "cold_low",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-warm-box",
+      "path_name": "warm_high",
+      "status": "verified_available"
+    },
+    {
+      "case_id": "heating-warm-box",
+      "path_name": "alternating",
+      "status": "verified_available"
+    }
+  ],
+  "precision": 110,
+  "raw_input_sha256": {
+    "card": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+    "freeze": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "matrix": "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+    "study": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b"
+  },
+  "retained_case_count": 6,
+  "retained_pair_count": 24,
+  "retained_slot_count": 48,
+  "schema": "en04-causal-zone-independent-check/1.0.0",
+  "slot_reports": [
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-5.52623814827480223889151453667287710805520326872184192295609741554640338007001022",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-4.526238148274802238891514536672877108055203268721841922956097415546403380070005"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "28.28185081563957792622921894826981295201117243351650920881252857108874594836996844",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "13.3302713399544299643766561509525737951990952970102334380867394392130565352627643175",
+          "control_kwh": "0.36",
+          "electrical_kwh": "17.29027133995442996437665615095257379519909529701023343808673943921305653526276421",
+          "envelope_exchange_kwh": "-53.58588400731920565171436056254950963915506446180490072394317059475539910356267776",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "41.6121221555940078906058750992223867472102677305267426468992680103018024836327328",
+          "zone_delta_kwh": "2.026238148274802238891514536672877108055203268721841922956097415546403380070055"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "39.057139083175223054647682728001587229278499981277731566677119616986848683927102615",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "18.4303817501233875191351793756949335489771880501623195480380589421526452981513923775",
+          "control_kwh": "0.48",
+          "electrical_kwh": "23.71038175012338751913517937569493354897718805016231954803805894215264529815139228",
+          "envelope_exchange_kwh": "-71.98752083329861057378286210369652077825568803144005111471517855913949398207854498",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "57.487520833298610573782862103696520778255688031440051114715178559139493982078495",
+          "zone_delta_kwh": "2.49999999999999999999999999999999999999999999999999999999999999999999999999995"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-nominal:center:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "3.127248339323608805279080232147584781034791065181409511281948601258121965455753",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.41746023361487859472091976785241521896520893481859048871805139874187803454424698",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.857460233614878594720919767852415218965208934818590488718051398741878034544247",
+          "envelope_exchange_kwh": "-5.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "4.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "26.87087765530795959187801163738383112564327270324663548740665602429615220577030094",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "12.70485827598011188812198836261616887435672729675336451259334397570384779422969907",
+          "control_kwh": "0.36",
+          "electrical_kwh": "16.66485827598011188812198836261616887435672729675336451259334397570384779422969896",
+          "envelope_exchange_kwh": "-53.57573593128807148",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "39.57573593128807148",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "37.35930740330474239857366573658967622189763354712023636139533107662179723584178064",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "17.64069259669525698142633426341032377810236645287976363860466892337820276415821935",
+          "control_kwh": "0.48",
+          "electrical_kwh": "22.92069259669525698142633426341032377810236645287976363860466892337820276415821928",
+          "envelope_exchange_kwh": "-71.99999999999999938",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "54.99999999999999938",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-nominal:center:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-5.52623814827480223889151453667287710805520326872184192295609741554640338007001022",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-4.526238148274802238891514536672877108055203268721841922956097415546403380070005"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "28.28185081563957792622921894826981295201117243351650920881252857108874594836996844",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "13.3302713399544299643766561509525737951990952970102334380867394392130565352627643175",
+          "control_kwh": "0.36",
+          "electrical_kwh": "17.29027133995442996437665615095257379519909529701023343808673943921305653526276421",
+          "envelope_exchange_kwh": "-53.58588400731920565171436056254950963915506446180490072394317059475539910356267776",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "41.6121221555940078906058750992223867472102677305267426468992680103018024836327328",
+          "zone_delta_kwh": "2.026238148274802238891514536672877108055203268721841922956097415546403380070055"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "39.057139083175223054647682728001587229278499981277731566677119616986848683927102615",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "18.4303817501233875191351793756949335489771880501623195480380589421526452981513923775",
+          "control_kwh": "0.48",
+          "electrical_kwh": "23.71038175012338751913517937569493354897718805016231954803805894215264529815139228",
+          "envelope_exchange_kwh": "-71.98752083329861057378286210369652077825568803144005111471517855913949398207854498",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "57.487520833298610573782862103696520778255688031440051114715178559139493982078495",
+          "zone_delta_kwh": "2.49999999999999999999999999999999999999999999999999999999999999999999999999995"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-nominal:cold_low:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "3.127248339323608805279080232147584781034791065181409511281948601258121965455753",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.41746023361487859472091976785241521896520893481859048871805139874187803454424698",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.857460233614878594720919767852415218965208934818590488718051398741878034544247",
+          "envelope_exchange_kwh": "-5.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "4.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "26.87087765530795959187801163738383112564327270324663548740665602429615220577030094",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "12.70485827598011188812198836261616887435672729675336451259334397570384779422969907",
+          "control_kwh": "0.36",
+          "electrical_kwh": "16.66485827598011188812198836261616887435672729675336451259334397570384779422969896",
+          "envelope_exchange_kwh": "-53.57573593128807148",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "39.57573593128807148",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "37.35930740330474239857366573658967622189763354712023636139533107662179723584178064",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "17.64069259669525698142633426341032377810236645287976363860466892337820276415821935",
+          "control_kwh": "0.48",
+          "electrical_kwh": "22.92069259669525698142633426341032377810236645287976363860466892337820276415821928",
+          "envelope_exchange_kwh": "-71.99999999999999938",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "54.99999999999999938",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-nominal:cold_low:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-5.52623814827480223889151453667287710805520326872184192295609741554640338007001022",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-4.526238148274802238891514536672877108055203268721841922956097415546403380070005"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "28.28185081563957792622921894826981295201117243351650920881252857108874594836996844",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "13.3302713399544299643766561509525737951990952970102334380867394392130565352627643175",
+          "control_kwh": "0.36",
+          "electrical_kwh": "17.29027133995442996437665615095257379519909529701023343808673943921305653526276421",
+          "envelope_exchange_kwh": "-53.58588400731920565171436056254950963915506446180490072394317059475539910356267776",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "41.6121221555940078906058750992223867472102677305267426468992680103018024836327328",
+          "zone_delta_kwh": "2.026238148274802238891514536672877108055203268721841922956097415546403380070055"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "39.057139083175223054647682728001587229278499981277731566677119616986848683927102615",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "18.4303817501233875191351793756949335489771880501623195480380589421526452981513923775",
+          "control_kwh": "0.48",
+          "electrical_kwh": "23.71038175012338751913517937569493354897718805016231954803805894215264529815139228",
+          "envelope_exchange_kwh": "-71.98752083329861057378286210369652077825568803144005111471517855913949398207854498",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "57.487520833298610573782862103696520778255688031440051114715178559139493982078495",
+          "zone_delta_kwh": "2.49999999999999999999999999999999999999999999999999999999999999999999999999995"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-nominal:warm_high:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "3.127248339323608805279080232147584781034791065181409511281948601258121965455753",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.41746023361487859472091976785241521896520893481859048871805139874187803454424698",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.857460233614878594720919767852415218965208934818590488718051398741878034544247",
+          "envelope_exchange_kwh": "-5.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "4.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "26.87087765530795959187801163738383112564327270324663548740665602429615220577030094",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "12.70485827598011188812198836261616887435672729675336451259334397570384779422969907",
+          "control_kwh": "0.36",
+          "electrical_kwh": "16.66485827598011188812198836261616887435672729675336451259334397570384779422969896",
+          "envelope_exchange_kwh": "-53.57573593128807148",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "39.57573593128807148",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "37.35930740330474239857366573658967622189763354712023636139533107662179723584178064",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "17.64069259669525698142633426341032377810236645287976363860466892337820276415821935",
+          "control_kwh": "0.48",
+          "electrical_kwh": "22.92069259669525698142633426341032377810236645287976363860466892337820276415821928",
+          "envelope_exchange_kwh": "-71.99999999999999938",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "54.99999999999999938",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-nominal:warm_high:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-5.52623814827480223889151453667287710805520326872184192295609741554640338007001022",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-4.526238148274802238891514536672877108055203268721841922956097415546403380070005"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "28.28185081563957792622921894826981295201117243351650920881252857108874594836996844",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "13.3302713399544299643766561509525737951990952970102334380867394392130565352627643175",
+          "control_kwh": "0.36",
+          "electrical_kwh": "17.29027133995442996437665615095257379519909529701023343808673943921305653526276421",
+          "envelope_exchange_kwh": "-53.58588400731920565171436056254950963915506446180490072394317059475539910356267776",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "41.6121221555940078906058750992223867472102677305267426468992680103018024836327328",
+          "zone_delta_kwh": "2.026238148274802238891514536672877108055203268721841922956097415546403380070055"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "39.057139083175223054647682728001587229278499981277731566677119616986848683927102615",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "18.4303817501233875191351793756949335489771880501623195480380589421526452981513923775",
+          "control_kwh": "0.48",
+          "electrical_kwh": "23.71038175012338751913517937569493354897718805016231954803805894215264529815139228",
+          "envelope_exchange_kwh": "-71.98752083329861057378286210369652077825568803144005111471517855913949398207854498",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "57.487520833298610573782862103696520778255688031440051114715178559139493982078495",
+          "zone_delta_kwh": "2.49999999999999999999999999999999999999999999999999999999999999999999999999995"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-nominal:alternating:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "3.127248339323608805279080232147584781034791065181409511281948601258121965455753",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.41746023361487859472091976785241521896520893481859048871805139874187803454424698",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.857460233614878594720919767852415218965208934818590488718051398741878034544247",
+          "envelope_exchange_kwh": "-5.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "4.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "26.87087765530795959187801163738383112564327270324663548740665602429615220577030094",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "12.70485827598011188812198836261616887435672729675336451259334397570384779422969907",
+          "control_kwh": "0.36",
+          "electrical_kwh": "16.66485827598011188812198836261616887435672729675336451259334397570384779422969896",
+          "envelope_exchange_kwh": "-53.57573593128807148",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "39.57573593128807148",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "37.35930740330474239857366573658967622189763354712023636139533107662179723584178064",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "17.64069259669525698142633426341032377810236645287976363860466892337820276415821935",
+          "control_kwh": "0.48",
+          "electrical_kwh": "22.92069259669525698142633426341032377810236645287976363860466892337820276415821928",
+          "envelope_exchange_kwh": "-71.99999999999999938",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "54.99999999999999938",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-nominal:alternating:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.2",
+          "ambient_heat_absorbed_kwh": "0.119737320668524504058868408203125",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.0547039794921875",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.2947039794921875",
+          "envelope_exchange_kwh": "-5.5660721876918480879833762170162478021654631434083586952026790703687186119671875",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0.174441300160712004058868408203125",
+          "zone_delta_kwh": "-4.39163088753113608392450780881312280216546314340835869520267907036871861196719"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "28.61145404571072851864234540588823090261102775775282329812394739280330016800983984",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "13.4763677872930753886911311501614579446736138984807142101069446849963133496639046675",
+          "control_kwh": "0.36",
+          "electrical_kwh": "17.43636778729307538869113115016145794467361389848071421010694468499631334966390455",
+          "envelope_exchange_kwh": "-53.58825459715954202928770453759629309132877022077686983398776126861088257866140199",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "42.0878218330038039073334765560496888472846416562335375082308920777996135176737445",
+          "zone_delta_kwh": "2.499567235844261878045772018453395755955871435456667674243130809188730939012345"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "38.644269646570903048206896249279414109817823556604565529354907502805224283579839765",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "18.2383494540283549579999298507078762841117571549654981353300533076495641817108049775",
+          "control_kwh": "0.48",
+          "electrical_kwh": "23.51834945402835495799992985070787628411175715496549813533005330764956418171080491",
+          "envelope_exchange_kwh": "-71.99055544891238380032809030962756334771998900361837264372541254927480079233579986",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "56.8826191005992580062068260999872903939295807115700636646849608104547884652906448",
+          "zone_delta_kwh": "1.892063651686874205878735790359727046209591707951691020959548261179987672954845"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-box:center:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "3.127248339323608805279080232147584781034791065181409511281948601258121965455753",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.41746023361487859472091976785241521896520893481859048871805139874187803454424698",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.857460233614878594720919767852415218965208934818590488718051398741878034544247",
+          "envelope_exchange_kwh": "-5.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "4.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "26.87087765530795959187801163738383112564327270324663548740665602429615220577030094",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "12.70485827598011188812198836261616887435672729675336451259334397570384779422969907",
+          "control_kwh": "0.36",
+          "electrical_kwh": "16.66485827598011188812198836261616887435672729675336451259334397570384779422969896",
+          "envelope_exchange_kwh": "-53.57573593128807148",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "39.57573593128807148",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "37.35930740330474239857366573658967622189763354712023636139533107662179723584178064",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "17.64069259669525698142633426341032377810236645287976363860466892337820276415821935",
+          "control_kwh": "0.48",
+          "electrical_kwh": "22.92069259669525698142633426341032377810236645287976363860466892337820276415821928",
+          "envelope_exchange_kwh": "-71.99999999999999938",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "54.99999999999999938",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.3611814086731740014165738670582603152195697786921913627067264510675230646157267",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5183740871002664985834261329417396847804302213078086372932735489324769353842733",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.39837408710026649858342613294173968478043022130780863729327354893247693538427332",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-box:center:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "0.23598327708942294155886840820312499999999999999999999999999999999999999999999711",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.109407958984374999999999999999999999999999999999999999999999999999999999999998671",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.549407958984374999999999999999999999999999999999999999999999999999999999999998671",
+          "envelope_exchange_kwh": "-5.94495847191805981960464042665652075595587143545666767424313080918873093901228957",
+          "internal_gain_kwh": "0.6",
+          "useful_heat_kwh": "0.34539123607379794155886840820312499999999999999999999999999999999999999999999578",
+          "zone_delta_kwh": "-4.999567235844261878045772018453395755955871435456667674243130809188730939012285"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "33.270444000144781635668732577139917319877307542821827793996177062272773005891869275",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "16.017377832859022271664743978909771527407334113411709714234715015526840511781875355",
+          "control_kwh": "0.36",
+          "electrical_kwh": "19.9773778328590222716647439789097715274073341134117097142347150155268405117818754",
+          "envelope_exchange_kwh": "-57.18825459715954202928770453759629309132877022077686983398776126861088257866140199",
+          "internal_gain_kwh": "10.4",
+          "useful_heat_kwh": "49.2878218330038039073334765560496888472846416562335375082308920777996135176737445",
+          "zone_delta_kwh": "2.499567235844261878045772018453395755955871435456667674243130809188730939012345"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "45.256176464387727948480906987397626250535499989817465309442818227792233861193143125",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "21.83134436891088262530195511629889452772018804162258580527236033134726012088534205",
+          "control_kwh": "0.48",
+          "electrical_kwh": "27.11134436891088262530195511629889452772018804162258580527236033134726012088534215",
+          "envelope_exchange_kwh": "-76.78752083329861057378286210369652077825568803144005111471517855913949398207854503",
+          "internal_gain_kwh": "12.2",
+          "useful_heat_kwh": "67.087520833298610573782862103696520778255688031440051114715178559139493982078485",
+          "zone_delta_kwh": "2.49999999999999999999999999999999999999999999999999999999999999999999999999994"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "8.377809959320858218471966165988822078692719050874852608498721279684869703862817",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.101745536452582281528033834011177921307280949125147391501278720315130296137183",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.981745536452582281528033834011177921307280949125147391501278720315130296137183",
+          "envelope_exchange_kwh": "-13.6795554957734405",
+          "internal_gain_kwh": "1.2",
+          "useful_heat_kwh": "12.4795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-box:cold_low:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "3.6513721094469549865692207216203285940313874028003706023616759444761232835667583",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.69333646349153241343077927837967140596861259719962939763832405552387671643324173",
+          "control_kwh": "0.04",
+          "electrical_kwh": "2.13333646349153241343077927837967140596861259719962939763832405552387671643324172",
+          "envelope_exchange_kwh": "-5.9447085729384874",
+          "internal_gain_kwh": "0.6",
+          "useful_heat_kwh": "5.3447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "31.5418996375789200637803619005101873086704435793602719886140742377625514020329812",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "15.23383629370915141621963809948981269132955642063972801138592576223744859796701894",
+          "control_kwh": "0.36",
+          "electrical_kwh": "19.193836293709151416219638099489812691329556420639728011385925762237448597967019",
+          "envelope_exchange_kwh": "-57.17573593128807148",
+          "internal_gain_kwh": "10.4",
+          "useful_heat_kwh": "46.77573593128807148",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "43.5710817063467332688215487881193379813945500330354951994744714619235443894625565",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "21.02891829365326611117845121188066201860544996696450480052552853807645561053744367",
+          "control_kwh": "0.48",
+          "electrical_kwh": "26.30891829365326611117845121188066201860544996696450480052552853807645561053744372",
+          "envelope_exchange_kwh": "-76.79999999999999938",
+          "internal_gain_kwh": "12.2",
+          "useful_heat_kwh": "64.59999999999999938",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "8.377809959320858218471966165988822078692719050874852608498721279684869703862817",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.101745536452582281528033834011177921307280949125147391501278720315130296137183",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.981745536452582281528033834011177921307280949125147391501278720315130296137183",
+          "envelope_exchange_kwh": "-13.6795554957734405",
+          "internal_gain_kwh": "1.2",
+          "useful_heat_kwh": "12.4795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-box:cold_low:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.15",
+          "ambient_heat_absorbed_kwh": "0.09185438973235040929415130615234375",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.041027984619140625",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.231027984619140625",
+          "envelope_exchange_kwh": "-5.1957663336142805334154364408694820260129664540705905677650515886987456967874047",
+          "internal_gain_kwh": "1.4",
+          "useful_heat_kwh": "0.13288237435149103429415130615234375",
+          "zone_delta_kwh": "-3.6628839592627894991212851347171382760129664540705905677650515886987456967874"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "23.87291937031062817778240640416441111607411077248753352996124735770820329171037296",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "11.01490246269317572955107015188527773121053088374600397826964472009141022596337156",
+          "control_kwh": "0.36",
+          "electrical_kwh": "14.97490246269317572955107015188527773121053088374600397826964472009141022596337158",
+          "envelope_exchange_kwh": "-49.98825459715954202928770453759629309132877022077686983398776126861088257866140199",
+          "internal_gain_kwh": "17.6",
+          "useful_heat_kwh": "34.8878218330038039073334765560496888472846416562335375082308920777996135176737445",
+          "zone_delta_kwh": "2.499567235844261878045772018453395755955871435456667674243130809188730939012345"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "31.83711253079375365325699266507941580773064838501455480517888142624119150313284817",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "14.720397303297552059198544491506341675500032105394336336727025405534673245947044075",
+          "control_kwh": "0.48",
+          "electrical_kwh": "20.00039730329755205919854449150634167550003210539433633672702540553467324594704412",
+          "envelope_exchange_kwh": "-67.19419311067277809138002404032201496317358547179496824838398605226584999130483722",
+          "internal_gain_kwh": "21.8",
+          "useful_heat_kwh": "46.5575098340913057124555371565857574832306804904088911419059068317758647490798922",
+          "zone_delta_kwh": "1.163316723418527621075513116263742520057095018613922893521920779510014757775055"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "6.3259962210904862440089999609149864528487858552008385379583635942726359877508493",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "2.95355927468295425599100003908501354715121414479916146204163640572736401224915066",
+          "control_kwh": "0.08",
+          "electrical_kwh": "3.83355927468295425599100003908501354715121414479916146204163640572736401224915068",
+          "envelope_exchange_kwh": "-12.0795554957734405",
+          "internal_gain_kwh": "2.8",
+          "useful_heat_kwh": "9.2795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-box:warm_high:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.5946534087763523260945128247049640961325378717897771203729562782828762099629278",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.15005516416213507390548717529503590386746212821022287962704372171712379003707224",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.59005516416213507390548717529503590386746212821022287962704372171712379003707224",
+          "envelope_exchange_kwh": "-5.1447085729384874",
+          "internal_gain_kwh": "1.4",
+          "useful_heat_kwh": "3.7447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "22.12067488998914197959029808430675698902823182086782648678725060683977229042664517",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "10.25506104129892950040970191569324301097176817913217351321274939316022770957335485",
+          "control_kwh": "0.36",
+          "electrical_kwh": "14.21506104129892950040970191569324301097176817913217351321274939316022770957335488",
+          "envelope_exchange_kwh": "-49.97573593128807148",
+          "internal_gain_kwh": "17.6",
+          "useful_heat_kwh": "32.37573593128807148",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "31.04132451985598054969381086992670753800955554785844214511857047939528448814042227",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "14.35867548014401883030618913007329246199044445214155785488142952060471551185957775",
+          "control_kwh": "0.48",
+          "electrical_kwh": "19.6386754801440188303061891300732924619904444521415578548814295206047155118595778",
+          "envelope_exchange_kwh": "-67.19999999999999938",
+          "internal_gain_kwh": "21.8",
+          "useful_heat_kwh": "45.39999999999999938",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "6.3259962210904862440089999609149864528487858552008385379583635942726359877508493",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "2.95355927468295425599100003908501354715121414479916146204163640572736401224915066",
+          "control_kwh": "0.08",
+          "electrical_kwh": "3.83355927468295425599100003908501354715121414479916146204163640572736401224915068",
+          "envelope_exchange_kwh": "-12.0795554957734405",
+          "internal_gain_kwh": "2.8",
+          "useful_heat_kwh": "9.2795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-box:warm_high:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.25",
+          "ambient_heat_absorbed_kwh": "0.1494826095174014571838684082031249999999999999999999999999999999999999999999980375",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.06837997436523437499999999999999999999999999999999999999999999999999999999999909775",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.358379974365234374999999999999999999999999999999999999999999999999999999999999098",
+          "envelope_exchange_kwh": "-5.56535193380315715514190772664180650572576357102717251988947500101684774447392902",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0.217862583882635832183868408203124999999999999999999999999999999999999999999997135",
+          "zone_delta_kwh": "-4.347489349920521322958039318438681505725763571027172519889475001016847744473935"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "28.583531744105517219877438312266126275895216651733756280874659173169592847513540975",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "13.504290088898286687456038243783562571389425004499781227356232904630020670160203605",
+          "control_kwh": "0.36",
+          "electrical_kwh": "17.46429008889828668745603824378356257138942500449978122735623290463002067016020364",
+          "envelope_exchange_kwh": "-53.58825459715954202928770453759629309132877022077686983398776126861088257866140199",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "42.0878218330038039073334765560496888472846416562335375082308920777996135176737445",
+          "zone_delta_kwh": "2.499567235844261878045772018453395755955871435456667674243130809188730939012345"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "38.55177266018053202044634048186652879893489200439508714316994561954855527951156011",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "18.28692524265063061892739667233102773517072778762356393288130029071636691391759199",
+          "control_kwh": "0.48",
+          "electrical_kwh": "23.56692524265063061892739667233102773517072778762356393288130029071636691391759205",
+          "envelope_exchange_kwh": "-71.99077578875490319446146985421227078433572765644814623040490171843680538796756203",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "56.838697902831162639373737154197556534105619792018651076051245910264922193429152",
+          "zone_delta_kwh": "1.84792211407625944491226729998528574976989213557050484564634419182811680546159"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.35190309020567223124048306345190426577075245303784557322854243697875284580683315",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.52765240556776826875951693654809573422924754696215442677145756302124715419316683",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.40765240556776826875951693654809573422924754696215442677145756302124715419316684",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-box:alternating:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "3.12301275911165365633186677316264634508196263729507386136731611137949974676484305",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.421695813826833743668133226837353654918037362704926138632683888620500253235156985",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.86169581382683374366813322683735365491803736270492613863268388862050025323515698",
+          "envelope_exchange_kwh": "-5.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "4.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "26.831287263784031021685329992408472148849337700114049237700662422301161846229813185",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "12.744448667504040458314670007591527851150662299885950762299337577698838153770186895",
+          "control_kwh": "0.36",
+          "electrical_kwh": "16.70444866750404045831467000759152785115066229988595076229933757769883815377018694",
+          "envelope_exchange_kwh": "-53.57573593128807148",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "39.57573593128807148",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "37.306203113101356909257679829023022759702052790446968672296520970659414438801489385",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "17.69379688689864247074232017097697724029794720955303132770347902934058556119851071",
+          "control_kwh": "0.48",
+          "electrical_kwh": "22.97379688689864247074232017097697724029794720955303132770347902934058556119851076",
+          "envelope_exchange_kwh": "-71.99999999999999938",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "54.99999999999999938",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "7.35190309020567223124048306345190426577075245303784557322854243697875284580683315",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.52765240556776826875951693654809573422924754696215442677145756302124715419316683",
+          "control_kwh": "0.08",
+          "electrical_kwh": "4.40765240556776826875951693654809573422924754696215442677145756302124715419316684",
+          "envelope_exchange_kwh": "-12.8795554957734405",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "10.8795554957734405",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-mild-box:alternating:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.23578778717866657432259368896484374999999999999999999999999999999999999999999405",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.3098440551757812499999999999999999999999999999999999999999999999999999999999965325",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.74984405517578124999999999999999999999999999999999999999999999999999999999999653",
+          "envelope_exchange_kwh": "-9.5454006530060112968982478141450186031935982263521160325533293926494731224128331",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "3.54563184235444782432259368896484374999999999999999999999999999999999999999999054",
+          "zone_delta_kwh": "-4.999768810651563472575654125180174853193598226352116032553329392649473122412835"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "48.457036000695851290193565758217887661010161529266977936431509489524921356621315625",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "29.630988416669077820845627803318212641445813485503810347327428579105617205850731875",
+          "control_kwh": "0.36",
+          "electrical_kwh": "33.59098841666907782084562780331821264144581348550381034732742857910561720585073209",
+          "envelope_exchange_kwh": "-89.58825560671336563846353943635592544926237678841867225120560867598106544005916",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "78.0880244173649291110391935615361003024559750147707882837589380686305385624720475",
+          "zone_delta_kwh": "2.49976881065156347257565412518017485319359822635211603255332939264947312241289"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "65.391557266701181771799190686367820059513838770299839164113967785276095425777840375",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "40.095963566597428741983671417328700718741849261140211950601210773863398556300649625",
+          "control_kwh": "0.48",
+          "electrical_kwh": "45.37596356659742874198367141732870071874184926114021195060121077386339855630064986",
+          "envelope_exchange_kwh": "-119.987520833298610513782862103696520778255688031440051114715178559139493982078545",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "105.48752083329861051378286210369652077825568803144005111471517855913949398207849",
+          "zone_delta_kwh": "2.499999999999999999999999999999999999999999999999999999999999999999999999999945"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-nominal:center:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "5.3875837794837992454512215292062498491300111400213729029158193237262386036147476",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.1571247934546881545487784707937501508699888599786270970841806762737613963852524",
+          "control_kwh": "0.04",
+          "electrical_kwh": "3.59712479345468815454877847079375015086998885997862709708418067627376139638525236",
+          "envelope_exchange_kwh": "-9.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "8.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "46.8562962476385546875925503338208434929722362527424904460323134360587698942307526",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "28.7194396836495166324074496661791565070277637472575095539676865639412301057692474",
+          "control_kwh": "0.36",
+          "electrical_kwh": "32.6794396836495166324074496661791565070277637472575095539676865639412301057692476",
+          "envelope_exchange_kwh": "-89.57573593128807132",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "75.57573593128807132",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "63.8427235403077068775570312633114958013546367884598073379705547201515048331629315",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "39.1572764596922924424429687366885041986453632115401926620294452798484951668370685",
+          "control_kwh": "0.48",
+          "electrical_kwh": "44.43727645969229244244296873668850419864536321154019266202944527984849516683706868",
+          "envelope_exchange_kwh": "-119.99999999999999932",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "102.99999999999999932",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-nominal:center:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.23578778717866657432259368896484374999999999999999999999999999999999999999999405",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.3098440551757812499999999999999999999999999999999999999999999999999999999999965325",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.74984405517578124999999999999999999999999999999999999999999999999999999999999653",
+          "envelope_exchange_kwh": "-9.5454006530060112968982478141450186031935982263521160325533293926494731224128331",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "3.54563184235444782432259368896484374999999999999999999999999999999999999999999054",
+          "zone_delta_kwh": "-4.999768810651563472575654125180174853193598226352116032553329392649473122412835"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "48.457036000695851290193565758217887661010161529266977936431509489524921356621315625",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "29.630988416669077820845627803318212641445813485503810347327428579105617205850731875",
+          "control_kwh": "0.36",
+          "electrical_kwh": "33.59098841666907782084562780331821264144581348550381034732742857910561720585073209",
+          "envelope_exchange_kwh": "-89.58825560671336563846353943635592544926237678841867225120560867598106544005916",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "78.0880244173649291110391935615361003024559750147707882837589380686305385624720475",
+          "zone_delta_kwh": "2.49976881065156347257565412518017485319359822635211603255332939264947312241289"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "65.391557266701181771799190686367820059513838770299839164113967785276095425777840375",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "40.095963566597428741983671417328700718741849261140211950601210773863398556300649625",
+          "control_kwh": "0.48",
+          "electrical_kwh": "45.37596356659742874198367141732870071874184926114021195060121077386339855630064986",
+          "envelope_exchange_kwh": "-119.987520833298610513782862103696520778255688031440051114715178559139493982078545",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "105.48752083329861051378286210369652077825568803144005111471517855913949398207849",
+          "zone_delta_kwh": "2.499999999999999999999999999999999999999999999999999999999999999999999999999945"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-nominal:cold_low:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "5.3875837794837992454512215292062498491300111400213729029158193237262386036147476",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.1571247934546881545487784707937501508699888599786270970841806762737613963852524",
+          "control_kwh": "0.04",
+          "electrical_kwh": "3.59712479345468815454877847079375015086998885997862709708418067627376139638525236",
+          "envelope_exchange_kwh": "-9.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "8.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "46.8562962476385546875925503338208434929722362527424904460323134360587698942307526",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "28.7194396836495166324074496661791565070277637472575095539676865639412301057692474",
+          "control_kwh": "0.36",
+          "electrical_kwh": "32.6794396836495166324074496661791565070277637472575095539676865639412301057692476",
+          "envelope_exchange_kwh": "-89.57573593128807132",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "75.57573593128807132",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "63.8427235403077068775570312633114958013546367884598073379705547201515048331629315",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "39.1572764596922924424429687366885041986453632115401926620294452798484951668370685",
+          "control_kwh": "0.48",
+          "electrical_kwh": "44.43727645969229244244296873668850419864536321154019266202944527984849516683706868",
+          "envelope_exchange_kwh": "-119.99999999999999932",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "102.99999999999999932",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-nominal:cold_low:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.23578778717866657432259368896484374999999999999999999999999999999999999999999405",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.3098440551757812499999999999999999999999999999999999999999999999999999999999965325",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.74984405517578124999999999999999999999999999999999999999999999999999999999999653",
+          "envelope_exchange_kwh": "-9.5454006530060112968982478141450186031935982263521160325533293926494731224128331",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "3.54563184235444782432259368896484374999999999999999999999999999999999999999999054",
+          "zone_delta_kwh": "-4.999768810651563472575654125180174853193598226352116032553329392649473122412835"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "48.457036000695851290193565758217887661010161529266977936431509489524921356621315625",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "29.630988416669077820845627803318212641445813485503810347327428579105617205850731875",
+          "control_kwh": "0.36",
+          "electrical_kwh": "33.59098841666907782084562780331821264144581348550381034732742857910561720585073209",
+          "envelope_exchange_kwh": "-89.58825560671336563846353943635592544926237678841867225120560867598106544005916",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "78.0880244173649291110391935615361003024559750147707882837589380686305385624720475",
+          "zone_delta_kwh": "2.49976881065156347257565412518017485319359822635211603255332939264947312241289"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "65.391557266701181771799190686367820059513838770299839164113967785276095425777840375",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "40.095963566597428741983671417328700718741849261140211950601210773863398556300649625",
+          "control_kwh": "0.48",
+          "electrical_kwh": "45.37596356659742874198367141732870071874184926114021195060121077386339855630064986",
+          "envelope_exchange_kwh": "-119.987520833298610513782862103696520778255688031440051114715178559139493982078545",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "105.48752083329861051378286210369652077825568803144005111471517855913949398207849",
+          "zone_delta_kwh": "2.499999999999999999999999999999999999999999999999999999999999999999999999999945"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-nominal:warm_high:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "5.3875837794837992454512215292062498491300111400213729029158193237262386036147476",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.1571247934546881545487784707937501508699888599786270970841806762737613963852524",
+          "control_kwh": "0.04",
+          "electrical_kwh": "3.59712479345468815454877847079375015086998885997862709708418067627376139638525236",
+          "envelope_exchange_kwh": "-9.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "8.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "46.8562962476385546875925503338208434929722362527424904460323134360587698942307526",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "28.7194396836495166324074496661791565070277637472575095539676865639412301057692474",
+          "control_kwh": "0.36",
+          "electrical_kwh": "32.6794396836495166324074496661791565070277637472575095539676865639412301057692476",
+          "envelope_exchange_kwh": "-89.57573593128807132",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "75.57573593128807132",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "63.8427235403077068775570312633114958013546367884598073379705547201515048331629315",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "39.1572764596922924424429687366885041986453632115401926620294452798484951668370685",
+          "control_kwh": "0.48",
+          "electrical_kwh": "44.43727645969229244244296873668850419864536321154019266202944527984849516683706868",
+          "envelope_exchange_kwh": "-119.99999999999999932",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "102.99999999999999932",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-nominal:warm_high:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.23578778717866657432259368896484374999999999999999999999999999999999999999999405",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.3098440551757812499999999999999999999999999999999999999999999999999999999999965325",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.74984405517578124999999999999999999999999999999999999999999999999999999999999653",
+          "envelope_exchange_kwh": "-9.5454006530060112968982478141450186031935982263521160325533293926494731224128331",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "3.54563184235444782432259368896484374999999999999999999999999999999999999999999054",
+          "zone_delta_kwh": "-4.999768810651563472575654125180174853193598226352116032553329392649473122412835"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "48.457036000695851290193565758217887661010161529266977936431509489524921356621315625",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "29.630988416669077820845627803318212641445813485503810347327428579105617205850731875",
+          "control_kwh": "0.36",
+          "electrical_kwh": "33.59098841666907782084562780331821264144581348550381034732742857910561720585073209",
+          "envelope_exchange_kwh": "-89.58825560671336563846353943635592544926237678841867225120560867598106544005916",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "78.0880244173649291110391935615361003024559750147707882837589380686305385624720475",
+          "zone_delta_kwh": "2.49976881065156347257565412518017485319359822635211603255332939264947312241289"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "65.391557266701181771799190686367820059513838770299839164113967785276095425777840375",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "40.095963566597428741983671417328700718741849261140211950601210773863398556300649625",
+          "control_kwh": "0.48",
+          "electrical_kwh": "45.37596356659742874198367141732870071874184926114021195060121077386339855630064986",
+          "envelope_exchange_kwh": "-119.987520833298610513782862103696520778255688031440051114715178559139493982078545",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "105.48752083329861051378286210369652077825568803144005111471517855913949398207849",
+          "zone_delta_kwh": "2.499999999999999999999999999999999999999999999999999999999999999999999999999945"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-nominal:alternating:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "5.3875837794837992454512215292062498491300111400213729029158193237262386036147476",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.1571247934546881545487784707937501508699888599786270970841806762737613963852524",
+          "control_kwh": "0.04",
+          "electrical_kwh": "3.59712479345468815454877847079375015086998885997862709708418067627376139638525236",
+          "envelope_exchange_kwh": "-9.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "8.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "46.8562962476385546875925503338208434929722362527424904460323134360587698942307526",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "28.7194396836495166324074496661791565070277637472575095539676865639412301057692474",
+          "control_kwh": "0.36",
+          "electrical_kwh": "32.6794396836495166324074496661791565070277637472575095539676865639412301057692476",
+          "envelope_exchange_kwh": "-89.57573593128807132",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "75.57573593128807132",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "63.8427235403077068775570312633114958013546367884598073379705547201515048331629315",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "39.1572764596922924424429687366885041986453632115401926620294452798484951668370685",
+          "control_kwh": "0.48",
+          "electrical_kwh": "44.43727645969229244244296873668850419864536321154019266202944527984849516683706868",
+          "envelope_exchange_kwh": "-119.99999999999999932",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "102.99999999999999932",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-nominal:alternating:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.51281548756250654776047410877472763761467889908256880733944954128440366972476715",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.4738562795656536697247706422018348623853211009174311926605504587155963302752273225",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.91385627956565366972477064220183486238532110091743119266055045871559633027522732",
+          "envelope_exchange_kwh": "-9.5542186608306616529848380530961745415646000224763164944196146180916561379493534",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "3.98667176712816021748524475097656249999999999999999999999999999999999999999999445",
+          "zone_delta_kwh": "-4.56754689370250143549959330211961204156460002247631649441961461809165613794935"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "48.457015472958516716287022294414890324755497133321404762027019831297675253813112725",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "29.630976727053121603999388985621851780732449972598954559866375126161891817428529525",
+          "control_kwh": "0.36",
+          "electrical_kwh": "33.59097672705312160399938898562185178073244997259895455986637512616189181742852969",
+          "envelope_exchange_kwh": "-89.5882554461622153632803646381410485078357077313631272305297885877673931191961397",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "78.0879922000116383202864112800367421054879471059203593218933949574595670712416422",
+          "zone_delta_kwh": "2.499736753849422957006046641895693597652239374557232091363606369692173952045505"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "65.123801174060849280959881535737590125709668548807484649550197894425322988124586375",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "39.933687146815409050565908295734621970981746096599391032683774476378081927419889625",
+          "control_kwh": "0.48",
+          "electrical_kwh": "45.21368714681540905056590829573462197098174609659939103268377447637808192741988986",
+          "envelope_exchange_kwh": "-119.989678181023179853032243171248293652779053997487791279177964122403922729640631",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "105.057488320876258331525789831472212096691414645406875682233972370803404915544476",
+          "zone_delta_kwh": "2.067810139853078478493546660223918443912360647919084403056008248399482185903845"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-box:center:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "5.3875837794837992454512215292062498491300111400213729029158193237262386036147476",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.1571247934546881545487784707937501508699888599786270970841806762737613963852524",
+          "control_kwh": "0.04",
+          "electrical_kwh": "3.59712479345468815454877847079375015086998885997862709708418067627376139638525236",
+          "envelope_exchange_kwh": "-9.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "8.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "46.8562962476385546875925503338208434929722362527424904460323134360587698942307526",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "28.7194396836495166324074496661791565070277637472575095539676865639412301057692474",
+          "control_kwh": "0.36",
+          "electrical_kwh": "32.6794396836495166324074496661791565070277637472575095539676865639412301057692476",
+          "envelope_exchange_kwh": "-89.57573593128807132",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "75.57573593128807132",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "63.8427235403077068775570312633114958013546367884598073379705547201515048331629315",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "39.1572764596922924424429687366885041986453632115401926620294452798484951668370685",
+          "control_kwh": "0.48",
+          "electrical_kwh": "44.43727645969229244244296873668850419864536321154019266202944527984849516683706868",
+          "envelope_exchange_kwh": "-119.99999999999999932",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "102.99999999999999932",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.5988435131853529445132594002844024592523893956959439890224219603664963353174313",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.2807119825880876554867405997155975407476106043040560109775780396335036646825687",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.16071198258808765548674059971559754074761060430405601097757803963350366468256872",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-box:center:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.710129240883043029985244750976562499999999999999999999999999999999999999999996525",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.635651245117187499999999999999999999999999999999999999999999999999999999999997925",
+          "control_kwh": "0.04",
+          "electrical_kwh": "2.07565124511718749999999999999999999999999999999999999999999999999999999999999792",
+          "envelope_exchange_kwh": "-9.9455172398496534869912913928722560976522393745572320913636063696921739520454514",
+          "internal_gain_kwh": "0.6",
+          "useful_heat_kwh": "4.34578048600023052998524475097656249999999999999999999999999999999999999999999445",
+          "zone_delta_kwh": "-4.999736753849422957006046641895693597652239374557232091363606369692173952045445"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "52.314294403502147305981113991770138590413459464076107656693922521006757098004207775",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "32.973697796509491014305297288266603515074487641844251665199472436452809973237434475",
+          "control_kwh": "0.36",
+          "electrical_kwh": "36.93369779650949101430529728826660351507448764184425166519947243645280997323743442",
+          "envelope_exchange_kwh": "-93.1882554461622153632803646381410485078357077313631272305297885877673931191961397",
+          "internal_gain_kwh": "10.4",
+          "useful_heat_kwh": "85.2879922000116383202864112800367421054879471059203593218933949574595670712416422",
+          "zone_delta_kwh": "2.499736753849422957006046641895693597652239374557232091363606369692173952045505"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "70.5150751217754960360885262132925315005372228465404567412749970761800734668776212",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "44.5724457115231144776943358904039892777184651848995943734401814829594205152008638",
+          "control_kwh": "0.48",
+          "electrical_kwh": "49.85244571152311447769433589040398927771846518489959437344018148295942051520086365",
+          "envelope_exchange_kwh": "-124.787520833298610513782862103696520778255688031440051114715178559139493982078545",
+          "internal_gain_kwh": "12.2",
+          "useful_heat_kwh": "115.087520833298610513782862103696520778255688031440051114715178559139493982078485",
+          "zone_delta_kwh": "2.49999999999999999999999999999999999999999999999999999999999999999999999999994"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "12.4268328309864292609667693289643323029293675294718924564282084702955506805280475",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "8.0527226647870113390332306710356676970706324705281075435717915297044493194719525",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.9327226647870113390332306710356676970706324705281075435717915297044493194719524",
+          "envelope_exchange_kwh": "-21.6795554957734406",
+          "internal_gain_kwh": "1.2",
+          "useful_heat_kwh": "20.4795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-box:cold_low:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "5.8270425852643650572555292451787385741294630071648782303375250899441061737176415",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.5176659876741223427444707548212614258705369928351217696624749100558938262823585",
+          "control_kwh": "0.04",
+          "electrical_kwh": "3.95766598767412234274447075482126142587053699283512176966247491005589382628235852",
+          "envelope_exchange_kwh": "-9.9447085729384874",
+          "internal_gain_kwh": "0.6",
+          "useful_heat_kwh": "9.3447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "50.7304176542640179063075432676439093753210458290175007531460767103161126236605568",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "32.0453182770240534136924567323560906246789541709824992468539232896838873763394432",
+          "control_kwh": "0.36",
+          "electrical_kwh": "36.00531827702405341369245673235609062467895417098249924685392328968388737633944308",
+          "envelope_exchange_kwh": "-93.17573593128807132",
+          "internal_gain_kwh": "10.4",
+          "useful_heat_kwh": "82.77573593128807132",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "68.9842930705148122245298418417869802523798763656542714399118102705557694779062458",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "43.6157069294851870954701581582130197476201236343457285600881897294442305220937542",
+          "control_kwh": "0.48",
+          "electrical_kwh": "48.895706929485187095470158158213019747620123634345728560088189729444230522093754",
+          "envelope_exchange_kwh": "-124.79999999999999932",
+          "internal_gain_kwh": "12.2",
+          "useful_heat_kwh": "112.59999999999999932",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "12.4268328309864292609667693289643323029293675294718924564282084702955506805280475",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "8.0527226647870113390332306710356676970706324705281075435717915297044493194719525",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.9327226647870113390332306710356676970706324705281075435717915297044493194719524",
+          "envelope_exchange_kwh": "-21.6795554957734406",
+          "internal_gain_kwh": "1.2",
+          "useful_heat_kwh": "20.4795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-box:cold_low:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.3096712850329057833636231293549408783783783783783783783783783783783783783783748275",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.3178917632231841216216216216216216216216216216216216216216216216216216216216196225",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.75789176322318412162162162162162162162162162162162162162162162162162162162161963",
+          "envelope_exchange_kwh": "-9.1629200818116698189783847133200929854769606703954008974756228664911383238532555",
+          "internal_gain_kwh": "1.4",
+          "useful_heat_kwh": "3.62756304825608990498524475097656249999999999999999999999999999999999999999999445",
+          "zone_delta_kwh": "-4.135357033555579913993139962343530485476960670395400897475622866491138323853255"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "44.475569131571276660287408426832499513808428237092488714583239182409035641652031",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "26.41242306844036165999900285320424259167951886882787060731015577505053142958961125",
+          "control_kwh": "0.36",
+          "electrical_kwh": "30.37242306844036165999900285320424259167951886882787060731015577505053142958961124",
+          "envelope_exchange_kwh": "-85.9882554461622153632803646381410485078357077313631272305297885877673931191961397",
+          "internal_gain_kwh": "17.6",
+          "useful_heat_kwh": "70.8879922000116383202864112800367421054879471059203593218933949574595670712416422",
+          "zone_delta_kwh": "2.499736753849422957006046641895693597652239374557232091363606369692173952045505"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "59.5599974617066166738293597924638711515296372910882651288990644159256715581200055",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "35.4674583467472894754393577667840322635975039682854351208537017665416442908904615",
+          "control_kwh": "0.48",
+          "electrical_kwh": "40.74745834674728947543935776678403226359750396828543512085370176654164429089046149",
+          "envelope_exchange_kwh": "-115.1918355287477491922816242388000665273024199635355314436407496856683514772027169",
+          "internal_gain_kwh": "21.8",
+          "useful_heat_kwh": "95.027455808453906149268717559247903415127141259373700249752766182467315849010467",
+          "zone_delta_kwh": "1.63562027970615695698709332044783688782472129583816880611201649679896437180775"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "10.7416496457186743163096856662414048514171851334522232835056583042954643873487152",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.5379058500547662836903143337585951485828148665477767164943416957045356126512848",
+          "control_kwh": "0.08",
+          "electrical_kwh": "7.41790585005476628369031433375859514858281486654777671649434169570453561265128488",
+          "envelope_exchange_kwh": "-20.0795554957734406",
+          "internal_gain_kwh": "2.8",
+          "useful_heat_kwh": "17.2795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-box:warm_high:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "4.9350457712303460347467900451705031291221465367870256410315679215782638856630578",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "2.8096628017081413652532099548294968708778534632129743589684320784217361143369422",
+          "control_kwh": "0.04",
+          "electrical_kwh": "3.24966280170814136525320995482949687087785346321297435896843207842173611433694212",
+          "envelope_exchange_kwh": "-9.1447085729384874",
+          "internal_gain_kwh": "1.4",
+          "useful_heat_kwh": "7.7447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "42.8586076468421735043444322844884684281324759390211308619249113344243740468423829",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "25.5171282844458978156555677155115315718675240609788691380750886655756259531576171",
+          "control_kwh": "0.36",
+          "electrical_kwh": "29.47712828444589781565556771551153157186752406097886913807508866557562595315761712",
+          "envelope_exchange_kwh": "-85.97573593128807132",
+          "internal_gain_kwh": "17.6",
+          "useful_heat_kwh": "68.37573593128807132",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "58.5353030637911938554009079959003764086718076092603797864621375602981023198541559",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "34.8646969362088054645990920040996235913281923907396202135378624397018976801458441",
+          "control_kwh": "0.48",
+          "electrical_kwh": "40.14469693620880546459909200409962359132819239073962021353786243970189768014584412",
+          "envelope_exchange_kwh": "-115.19999999999999932",
+          "internal_gain_kwh": "21.8",
+          "useful_heat_kwh": "93.39999999999999932",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "10.7416496457186743163096856662414048514171851334522232835056583042954643873487152",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.5379058500547662836903143337585951485828148665477767164943416957045356126512848",
+          "control_kwh": "0.08",
+          "electrical_kwh": "7.41790585005476628369031433375859514858281486654777671649434169570453561265128488",
+          "envelope_exchange_kwh": "-20.0795554957734406",
+          "internal_gain_kwh": "2.8",
+          "useful_heat_kwh": "17.2795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-box:warm_high:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "2.50990026295797440667443394016575168918918918918918918918918918918918918918918565",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.476771504170185810810810810810810810810810810810810810810810810810810810810808795",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.9167715041701858108108108108108108108108108108108108108108108108108108108108088",
+          "envelope_exchange_kwh": "-9.5520577295376578075461852446020812194147829822414075681207092994822403939993646",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "3.98667176712816021748524475097656249999999999999999999999999999999999999999999445",
+          "zone_delta_kwh": "-4.565385962409497590060940493625518719414782982241407568120709299482240393999355"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "48.41147413528219886126896391841021998740271318209067366019382187035490493006111795",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "29.6765180647294394590174473616265221180852339238296856616995730871046621411805243",
+          "control_kwh": "0.36",
+          "electrical_kwh": "33.63651806472943945901744736162652211808523392382968566169957308710466214118052422",
+          "envelope_exchange_kwh": "-89.5882554461622153632803646381410485078357077313631272305297885877673931191961397",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "78.0879922000116383202864112800367421054879471059203593218933949574595670712416422",
+          "zone_delta_kwh": "2.499736753849422957006046641895693597652239374557232091363606369692173952045505"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "65.024621560218842684977960044268787349308442315978953704805895108435212455922501925",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "40.030716616013146058167490784547014806213283217868691944074851830203236949271237325",
+          "control_kwh": "0.48",
+          "electrical_kwh": "45.31071661601314605816749078454701480621328321786869194407485183020323694927123721",
+          "envelope_exchange_kwh": "-119.9896889676719141100905569770859770337591819261634701721236440088483829632398893",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "105.0553381762319887431454508288158021555217255338476456488807469386384494051937392",
+          "zone_delta_kwh": "2.06564920856007463305489385172982512176254360768417547675710292979006644195385"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.58424123835255178863822749760286857717327633146205786996693338729550753393838135",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.29531425742088881136177250239713142282672366853794213003306661270449246606161865",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.17531425742088881136177250239713142282672366853794213003306661270449246606161864",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-box:alternating:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "5.38104417824735554600115964517462085162580477197595193568454650576118502969034965",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.16366439469113185399884035482537914837419522802404806431545349423881497030965035",
+          "control_kwh": "0.04",
+          "electrical_kwh": "3.60366439469113185399884035482537914837419522802404806431545349423881497030965032",
+          "envelope_exchange_kwh": "-9.5447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "8.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "46.79451265055309570532598777606618890172676088401931580753549402237024333525146985",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "28.78122328073497561467401222393381109827323911598068419246450597762975666474853015",
+          "control_kwh": "0.36",
+          "electrical_kwh": "32.7412232807349756146740122239338110982732391159806841924645059776297566647485301",
+          "envelope_exchange_kwh": "-89.57573593128807132",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "75.57573593128807132",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "63.75979806715300303996537491884367833052584198745732561318697391542693589888020085",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "39.24020193284699628003462508115632166947415801254267438681302608457306410111979915",
+          "control_kwh": "0.48",
+          "electrical_kwh": "44.52020193284699628003462508115632166947415801254267438681302608457306410111979906",
+          "envelope_exchange_kwh": "-119.99999999999999932",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "102.99999999999999932",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "11.58424123835255178863822749760286857717327633146205786996693338729550753393838135",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "7.29531425742088881136177250239713142282672366853794213003306661270449246606161865",
+          "control_kwh": "0.08",
+          "electrical_kwh": "8.17531425742088881136177250239713142282672366853794213003306661270449246606161864",
+          "envelope_exchange_kwh": "-20.8795554957734406",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "18.8795554957734406",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-cold-box:alternating:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-2.6795256798769102213366251901827237410248841151568266272259518823319563987696778",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.6",
+          "ambient_heat_absorbed_kwh": "16.326445620791330803816706187602268117370680216670371686981565303012799922241531557",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.7446964267102004839842992235177732169427101696943251409042686599468966886518377902",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.824696426710200483984299223517773216942710169694325140904268659946896688651837798",
+          "envelope_exchange_kwh": "-38.3916163676246210664643802209373175932885062712078702006598820806277402121236944",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "23.0711420475015312878010054111200413343133903863646968278858339629596966108933694",
+          "zone_delta_kwh": "1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-nominal:center:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "1.24965325594520119923096230382094481076007172046587647383764077937705148476398632",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.49505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.93505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "envelope_exchange_kwh": "-2.7447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "1.7447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.6",
+          "ambient_heat_absorbed_kwh": "15.135516805330469426303346009562698430848493964318518775154879030558763257007176342",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.2644831946695305736966539904373015691515060356814812248451209694412367429928236052",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.344483194669530573696653990437301569151506035681481224845120969441236742992823608",
+          "envelope_exchange_kwh": "-38.4",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "21.4",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-nominal:center:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-2.6795256798769102213366251901827237410248841151568266272259518823319563987696778",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.6",
+          "ambient_heat_absorbed_kwh": "16.326445620791330803816706187602268117370680216670371686981565303012799922241531557",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.7446964267102004839842992235177732169427101696943251409042686599468966886518377902",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.824696426710200483984299223517773216942710169694325140904268659946896688651837798",
+          "envelope_exchange_kwh": "-38.3916163676246210664643802209373175932885062712078702006598820806277402121236944",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "23.0711420475015312878010054111200413343133903863646968278858339629596966108933694",
+          "zone_delta_kwh": "1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-nominal:cold_low:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "1.24965325594520119923096230382094481076007172046587647383764077937705148476398632",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.49505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.93505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "envelope_exchange_kwh": "-2.7447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "1.7447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.6",
+          "ambient_heat_absorbed_kwh": "15.135516805330469426303346009562698430848493964318518775154879030558763257007176342",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.2644831946695305736966539904373015691515060356814812248451209694412367429928236052",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.344483194669530573696653990437301569151506035681481224845120969441236742992823608",
+          "envelope_exchange_kwh": "-38.4",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "21.4",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-nominal:cold_low:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-2.6795256798769102213366251901827237410248841151568266272259518823319563987696778",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.6",
+          "ambient_heat_absorbed_kwh": "16.326445620791330803816706187602268117370680216670371686981565303012799922241531557",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.7446964267102004839842992235177732169427101696943251409042686599468966886518377902",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.824696426710200483984299223517773216942710169694325140904268659946896688651837798",
+          "envelope_exchange_kwh": "-38.3916163676246210664643802209373175932885062712078702006598820806277402121236944",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "23.0711420475015312878010054111200413343133903863646968278858339629596966108933694",
+          "zone_delta_kwh": "1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-nominal:warm_high:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "1.24965325594520119923096230382094481076007172046587647383764077937705148476398632",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.49505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.93505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "envelope_exchange_kwh": "-2.7447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "1.7447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.6",
+          "ambient_heat_absorbed_kwh": "15.135516805330469426303346009562698430848493964318518775154879030558763257007176342",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.2644831946695305736966539904373015691515060356814812248451209694412367429928236052",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.344483194669530573696653990437301569151506035681481224845120969441236742992823608",
+          "envelope_exchange_kwh": "-38.4",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "21.4",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-nominal:warm_high:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-2.6795256798769102213366251901827237410248841151568266272259518823319563987696778",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.6",
+          "ambient_heat_absorbed_kwh": "16.326445620791330803816706187602268117370680216670371686981565303012799922241531557",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.7446964267102004839842992235177732169427101696943251409042686599468966886518377902",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.824696426710200483984299223517773216942710169694325140904268659946896688651837798",
+          "envelope_exchange_kwh": "-38.3916163676246210664643802209373175932885062712078702006598820806277402121236944",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "23.0711420475015312878010054111200413343133903863646968278858339629596966108933694",
+          "zone_delta_kwh": "1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-nominal:alternating:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "1.24965325594520119923096230382094481076007172046587647383764077937705148476398632",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.49505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.93505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "envelope_exchange_kwh": "-2.7447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "1.7447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.6",
+          "ambient_heat_absorbed_kwh": "15.135516805330469426303346009562698430848493964318518775154879030558763257007176342",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.2644831946695305736966539904373015691515060356814812248451209694412367429928236052",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.344483194669530573696653990437301569151506035681481224845120969441236742992823608",
+          "envelope_exchange_kwh": "-38.4",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "21.4",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-nominal:alternating:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-2.6795256798769102213366251901827237410248841151568266272259518823319563987696778",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.75",
+          "ambient_heat_absorbed_kwh": "16.120645265029023653536486773900785731098052214037845718581919173228785351158782216",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.6402499505068001660293698289872883599298549769107064366734798754276045411854148081",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.870249950506800166029369828987288359929854976910706436673479875427604541185414824",
+          "envelope_exchange_kwh": "-38.08136953565891359822923141270535035000302307579172552802944716632443349357452656",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "22.760895215535823819565856602888074091027907190948552155255399048656389892344197058",
+          "zone_delta_kwh": "1.679525679876910221336625190182723741024884115156826627225951882331956398769675"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-box:center:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "1.24965325594520119923096230382094481076007172046587647383764077937705148476398632",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.49505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.93505531699328620076903769617905518923992827953412352616235922062294851523601368",
+          "envelope_exchange_kwh": "-2.7447085729384874",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "1.7447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.4",
+          "ambient_heat_absorbed_kwh": "10.144835202432866453439446306992782400888166550660894385783145630810031510777854132",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2309007288552051465605536930072175991118334493391056142168543691899684892221458552",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.990900728855205146560553693007217599111833449339105614216854369189968489222145848",
+          "envelope_exchange_kwh": "-28.3757359312880716",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.3757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.75",
+          "ambient_heat_absorbed_kwh": "14.929716449568162276023126595861216044575865961685992806755232900774748685924426561",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.16003671846613025574172459590681671213865084289786252061433218492194459552640106135",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.39003671846613025574172459590681671213865084289786252061433218492194459552640107",
+          "envelope_exchange_kwh": "-38.08975316803429253176485119176803275671451680458385532736956508569669328145084175",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "21.089753168034292531764851191768032756714516804583855327369565085696693281450827658",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.74102834695240177363293739874897121920025569319174791553409262037168026146533589",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.53852714882103922636706260125102878079974430680825208446590737962831973853466407",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.41852714882103922636706260125102878079974430680825208446590737962831973853466408",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-box:center:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-3.04836221601055239222902669445883564058905348369596163334702192170786546053348337",
+          "internal_gain_kwh": "0.6",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-2.44836221601055239222902669445883564058905348369596163334702192170786546053349"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "15.18936133683836196346783337808239651288739592233360159600132584776297251467763943",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.38637459444970963653216662191760348711260407766639840399867415223702748532236077",
+          "control_kwh": "0.36",
+          "electrical_kwh": "10.346374594449709636532166621917603487112604077666398403998674152237027485322360716",
+          "envelope_exchange_kwh": "-31.9757359312880716",
+          "internal_gain_kwh": "10.4",
+          "useful_heat_kwh": "21.5757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "23.37672815438309894590874497522946955100469016485222708059391569540545381911743854",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "9.74916582156615502091348859863819895749740982047098487362771525995575047792976009",
+          "control_kwh": "0.48",
+          "electrical_kwh": "15.029165821566155020913488598638198957497409820470984873627715259955750477929760037",
+          "envelope_exchange_kwh": "-42.87753175993870157459320687940883286791304650162725032087460903365333883651370508",
+          "internal_gain_kwh": "12.2",
+          "useful_heat_kwh": "33.12589397594925396682223357386766850850209998532321195422163095536120429704719846",
+          "zone_delta_kwh": "2.44836221601055239222902669445883564058905348369596163334702192170786546053349"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "4.8491530682787236723540015932635728561882315425307816623609589185125461144413372",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "2.03040242749471732764599840673642714381176845746921833763904108148745388555866282",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.9104024274947173276459984067364271438117684574692183376390410814874538855586628",
+          "envelope_exchange_kwh": "-8.079555495773441",
+          "internal_gain_kwh": "1.2",
+          "useful_heat_kwh": "6.879555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-box:cold_low:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "1.81444549725968955943047275737453081449159435451016889020732715430510306343106868",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.73026307567879784056952724262546918550840564548983110979267284569489693656893132",
+          "control_kwh": "0.04",
+          "electrical_kwh": "1.17026307567879784056952724262546918550840564548983110979267284569489693656893136",
+          "envelope_exchange_kwh": "-3.1447085729384874",
+          "internal_gain_kwh": "0.6",
+          "useful_heat_kwh": "2.5447085729384874",
+          "zone_delta_kwh": "0"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "3.6",
+          "ambient_heat_absorbed_kwh": "15.18936133683836196346783337808239651288739592233360159600132584776297251467763943",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.38637459444970963653216662191760348711260407766639840399867415223702748532236077",
+          "control_kwh": "0.36",
+          "electrical_kwh": "10.346374594449709636532166621917603487112604077666398403998674152237027485322360716",
+          "envelope_exchange_kwh": "-31.9757359312880716",
+          "internal_gain_kwh": "10.4",
+          "useful_heat_kwh": "21.5757359312880716",
+          "zone_delta_kwh": "0"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.8",
+          "ambient_heat_absorbed_kwh": "21.6487678138852774629029272390890302386902416296766369150360550204108587964269886725",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "9.0409853541490150688619239526790025180242751749072184123335100652858344850238392025",
+          "control_kwh": "0.48",
+          "electrical_kwh": "14.320985354149015068861923952679002518024275174907218412333510065285834485023839157",
+          "envelope_exchange_kwh": "-42.88975316803429253176485119176803275671451680458385532736956508569669328145084175",
+          "internal_gain_kwh": "12.2",
+          "useful_heat_kwh": "30.68975316803429253176485119176803275671451680458385532736956508569669328145082766",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "4.8491530682787236723540015932635728561882315425307816623609589185125461144413372",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "2.03040242749471732764599840673642714381176845746921833763904108148745388555866282",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.9104024274947173276459984067364271438117684574692183376390410814874538855586628",
+          "envelope_exchange_kwh": "-8.079555495773441",
+          "internal_gain_kwh": "1.2",
+          "useful_heat_kwh": "6.879555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-box:cold_low:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0",
+      "tiny_positive_heat_commands": 0,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-2.46696824633632820206154977010762723855419478199163753210312092258662024357593416",
+          "internal_gain_kwh": "1.4",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-1.066968246336328202061549770107627238554194781991637532103120922586620243575935"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "2",
+          "ambient_heat_absorbed_kwh": "6.743580743091759812360837103154693598366873501423122857774289404909484193975507205",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "2.779024801708376987639162896845306401633126498576877142225710595090515806024492797",
+          "control_kwh": "0.36",
+          "electrical_kwh": "5.139024801708376987639162896845306401633126498576877142225710595090515806024492816",
+          "envelope_exchange_kwh": "-25.08993546152127572160838296536124437643584322694145068023663740656408011420306366",
+          "internal_gain_kwh": "17.6",
+          "useful_heat_kwh": "9.5226055448001368",
+          "zone_delta_kwh": "2.03267008327886107839161703463875562356415677305854931976336259343591988579694"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "3.5",
+          "ambient_heat_absorbed_kwh": "7.5531080462861501568349712083209134566421035464330854499831075805461510068969285723552686698805014632193368901",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.1140691477594916589558751484839272674363551152056505710893885160755190047464094781827362131861008389619579016",
+          "control_kwh": "0.48",
+          "electrical_kwh": "7.094069147759491658955875148483927267436355115205650571089388516075519004746409501",
+          "envelope_exchange_kwh": "-33.43287903098817469212091362133596910908842065270564780873273776747096965386432471",
+          "internal_gain_kwh": "21.8",
+          "useful_heat_kwh": "10.667177194045641815790846356804840724078458661638736021072496096621670011643338052863004883066602302181294792",
+          "zone_delta_kwh": "-0.965701836942532876330067264531128385009961991066911787660241670849299642221005"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "2.61924835741527051296763277997253142415211189423369252122690813281520959866652458",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.06030713835817048703236722002746857584788810576630747877309186718479040133347542",
+          "control_kwh": "0.08",
+          "electrical_kwh": "1.94030713835817048703236722002746857584788810576630747877309186718479040133347544",
+          "envelope_exchange_kwh": "-6.479555495773441",
+          "internal_gain_kwh": "2.8",
+          "useful_heat_kwh": "3.679555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-box:warm_high:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "1.6",
+      "tiny_positive_heat_commands": 32,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-2.46696824633632820206154977010762723855419478199163753210312092258662024357593416",
+          "internal_gain_kwh": "1.4",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-1.066968246336328202061549770107627238554194781991637532103120922586620243575935"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "2",
+          "ambient_heat_absorbed_kwh": "6.743580743091759812360837103154693598366873501423122857774289404909484193975507205",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "2.779024801708376987639162896845306401633126498576877142225710595090515806024492797",
+          "control_kwh": "0.36",
+          "electrical_kwh": "5.139024801708376987639162896845306401633126498576877142225710595090515806024492816",
+          "envelope_exchange_kwh": "-25.08993546152127572160838296536124437643584322694145068023663740656408011420306366",
+          "internal_gain_kwh": "17.6",
+          "useful_heat_kwh": "9.5226055448001368",
+          "zone_delta_kwh": "2.03267008327886107839161703463875562356415677305854931976336259343591988579694"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "3.5",
+          "ambient_heat_absorbed_kwh": "7.5531080462861501568349712083209134566421035464330854499831075805461510068969285723552686698805014632193368901",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "3.1140691477594916589558751484839272674363551152056505710893885160755190047464094781827362131861008389619579016",
+          "control_kwh": "0.48",
+          "electrical_kwh": "7.094069147759491658955875148483927267436355115205650571089388516075519004746409501",
+          "envelope_exchange_kwh": "-33.43287903098817469212091362133596910908842065270564780873273776747096965386432471",
+          "internal_gain_kwh": "21.8",
+          "useful_heat_kwh": "10.667177194045641815790846356804840724078458661638736021072496096621670011643338052863004883066602302181294792",
+          "zone_delta_kwh": "-0.965701836942532876330067264531128385009961991066911787660241670849299642221005"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "2.61924835741527051296763277997253142415211189423369252122690813281520959866652458",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.06030713835817048703236722002746857584788810576630747877309186718479040133347542",
+          "control_kwh": "0.08",
+          "electrical_kwh": "1.94030713835817048703236722002746857584788810576630747877309186718479040133347544",
+          "envelope_exchange_kwh": "-6.479555495773441",
+          "internal_gain_kwh": "2.8",
+          "useful_heat_kwh": "3.679555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-box:warm_high:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "1.6",
+      "tiny_positive_heat_commands": 32,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0",
+          "ambient_heat_absorbed_kwh": "0",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.04",
+          "envelope_exchange_kwh": "-2.67997060833717195185766218733382355421426048658850370551485081914319314927916164",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "0",
+          "zone_delta_kwh": "-1.679970608337171951857662187333823554214260486588503705514850819143193149279165"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "2.8",
+          "ambient_heat_absorbed_kwh": "10.172196177304458269231728004816279856145129308315811452996415486215042086938786475575",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2707237763813878915652860835097779232594454284129263760703959418829544365005113446",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.430723776381387891565286083509777923259445428412926376070395941882954436500511325",
+          "envelope_exchange_kwh": "-28.38713333449155399508294675842344105237715998912553672718452224551974509219865829",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.44291995368584616079701408832605777940457473672873782906681142809799652343929773468",
+          "zone_delta_kwh": "0.05578661919429216571406732990261672702741474760320110188228918257825143124062"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.45",
+          "ambient_heat_absorbed_kwh": "16.046226908615547290118722292727121316726895978759071945014740214965239523174784593450580251241590672982766652",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.6651920450095256548396512942022813311293867106118789178130861315296043096351804163576753072200740128052152117",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.595192045009525654839651294202281331129386710611878917813086131529604309635180386",
+          "envelope_exchange_kwh": "-38.08723496448219315881477872949819582066943695038564825919526470992990211477138938",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "22.711418953625072944958373586929402647856282689370950862827826346494843832809964948158255558461664685787981864",
+          "zone_delta_kwh": "1.624183989142879786143594857431206827186845738985302603632561636564941718038545"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.73420071284699709266081718661805214017017171838223709179393352566387785655393089",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.54535478292644390733918281338194785982982828161776290820606647433612214344606912",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.42535478292644390733918281338194785982982828161776290820606647433612214344606912",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-box:alternating:capped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0.8",
+      "tiny_positive_heat_commands": 16,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    },
+    {
+      "executed_quarters": 192,
+      "phases_kwh": {
+        "event": {
+          "active_auxiliary_kwh": "0.4",
+          "ambient_heat_absorbed_kwh": "1.207365780649779522219385464004847339855663226216807708740222824926735463483554465",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "0.4818346413026686994377552092941788274146109212592243022786000668990470508288533625",
+          "control_kwh": "0.04",
+          "electrical_kwh": "0.921834641302668699437755209294178827414610921259224302278600066899047050828853372",
+          "envelope_exchange_kwh": "-2.74498704114674038737120800320164289429768889507923311290111207440403394555302783",
+          "internal_gain_kwh": "1",
+          "useful_heat_kwh": "1.68920042195244822165714067329902616727027414747603201101882289182578251431240783",
+          "zone_delta_kwh": "-0.05578661919429216571406732990261672702741474760320110188228918257825143124062"
+        },
+        "pre_event": {
+          "active_auxiliary_kwh": "2.8",
+          "ambient_heat_absorbed_kwh": "10.172196177304458269231728004816279856145129308315811452996415486215042086938786475575",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "4.2707237763813878915652860835097779232594454284129263760703959418829544365005113446",
+          "control_kwh": "0.36",
+          "electrical_kwh": "7.430723776381387891565286083509777923259445428412926376070395941882954436500511325",
+          "envelope_exchange_kwh": "-28.38713333449155399508294675842344105237715998912553672718452224551974509219865829",
+          "internal_gain_kwh": "14",
+          "useful_heat_kwh": "14.44291995368584616079701408832605777940457473672873782906681142809799652343929773468",
+          "zone_delta_kwh": "0.05578661919429216571406732990261672702741474760320110188228918257825143124062"
+        },
+        "recovery": {
+          "active_auxiliary_kwh": "4.45",
+          "ambient_heat_absorbed_kwh": "14.899940015051452002232060208307598674454077288004941184510738179332217747621899008450580251241590672982766652",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "6.1954023345324374220992160137024769695421659357126449995737410349586937458839984463576753072200740128052152117",
+          "control_kwh": "0.48",
+          "electrical_kwh": "11.125402334532437422099216013702476969542165935712644999573741034958693745883998426",
+          "envelope_exchange_kwh": "-38.09534234958388942433127622201007564399624322371758618408447921429091149350587635",
+          "internal_gain_kwh": "17",
+          "useful_heat_kwh": "21.095342349583889424331276222010075643996243223717586184084479214290911493505897338158255558461664685787981864",
+          "zone_delta_kwh": "0"
+        },
+        "tail": {
+          "active_auxiliary_kwh": "0.8",
+          "ambient_heat_absorbed_kwh": "3.73420071284699709266081718661805214017017171838223709179393352566387785655393089",
+          "backup_electrical_kwh": "0",
+          "compressor_electrical_kwh": "1.54535478292644390733918281338194785982982828161776290820606647433612214344606912",
+          "control_kwh": "0.08",
+          "electrical_kwh": "2.42535478292644390733918281338194785982982828161776290820606647433612214344606912",
+          "envelope_exchange_kwh": "-7.279555495773441",
+          "internal_gain_kwh": "2",
+          "useful_heat_kwh": "5.279555495773441",
+          "zone_delta_kwh": "0"
+        }
+      },
+      "slot_id": "heating-warm-box:alternating:uncapped",
+      "status": "finite_supported",
+      "tiny_positive_active_auxiliary_kwh": "0.8",
+      "tiny_positive_heat_commands": 16,
+      "zero_point_preference_positive_active_auxiliary_kwh": "0",
+      "zero_point_preference_positive_commands": 0
+    }
+  ],
+  "status": "passed",
+  "study_id": "EN04-causal-zone-envelope-v1"
+}

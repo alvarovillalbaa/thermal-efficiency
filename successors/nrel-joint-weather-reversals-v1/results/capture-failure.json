@@ -1,0 +1,8 @@
+{
+  "status": "FAILED_BEFORE_RESULT",
+  "freeze_sha256": "94b710207da9ad4893e2d101489a4949da364dcb001f802f5f43b642161f483b",
+  "first_attempt_sha256": "b1a5148bc51c408c9d0946b8904df788cea74d97546c9c3ce409b0667a822f9d",
+  "empty_study_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "error": "TypeError: Object of type Fraction is not JSON serializable",
+  "boundary": "The inherited JSON writer opened the output before rejecting a rational value. The zero-byte output and the original attempt are preserved."
+}
