@@ -1,0 +1,1652 @@
+[
+  {
+    "source": "docs/results/2026/11-25/capacity-exchange-development-retry.json",
+    "original_sha256": "2f1af0a5de68169af6690b7c8c2ebb7602ff473de13a37d8274280860ec7d817",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/capacity-exchange-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 3.429s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/capacity-exchange-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 2.489s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-exchange-development.json",
+    "original_sha256": "d4f20c6883a6cbecb9cba7229544513b8a5726c8c965135fc9ba86feea9b6f94",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/capacity-exchange-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 1,
+          "stderr": ".E..\n======================================================================\nERROR: test_complete_readback_of_frozen_thermal_roles (test_exchange.ExchangeTests.test_complete_readback_of_frozen_thermal_roles)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/thermal-efficiency/successors/capacity-exchange-v1/tests/test_exchange.py\", line 45, in test_complete_readback_of_frozen_thermal_roles\n    finite,periodic,roles = matrix(self.protocol,reopen(self.protocol))\n                                                 ^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/thermal-efficiency/successors/capacity-exchange-v1/exchange_source.py\", line 31, in reopen\n    need(freeze['before_first_complete_matrix'],'prior freezes predate complete outcomes')\n         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'before_first_complete_matrix'\n\n----------------------------------------------------------------------\nRan 4 tests in 0.067s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/capacity-exchange-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 1,
+          "stderr": ".E..\n======================================================================\nERROR: test_complete_readback_of_frozen_thermal_roles (test_exchange.ExchangeTests.test_complete_readback_of_frozen_thermal_roles)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/thermal-efficiency/successors/capacity-exchange-v1/tests/test_exchange.py\", line 45, in test_complete_readback_of_frozen_thermal_roles\n    finite,periodic,roles = matrix(self.protocol,reopen(self.protocol))\n                                                 ^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/thermal-efficiency/successors/capacity-exchange-v1/exchange_source.py\", line 31, in reopen\n    need(freeze['before_first_complete_matrix'],'prior freezes predate complete outcomes')\n         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'before_first_complete_matrix'\n\n----------------------------------------------------------------------\nRan 4 tests in 0.065s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-exchange-first.json",
+    "original_sha256": "a767571de1ed360c191860b5dc5b0357d85bf352601864b2dea193e9397acf52",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/capacity-exchange-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "fec4d6fe3a4782eb2bb7dcba108a4def64787c409964ac8ce48f412de2ad9bab"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"both_parameters_vary\": 64, \"box_roles\": 5832, \"budget_decisions\": {\"1/1000|CERTIFIED\": 300, \"1/1000|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/1000|UNRESOLVED\": 1, \"1/100|CERTIFIED\": 300, \"1/100|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/100|UNRESOLVED\": 1, \"1/10|CERTIFIED\": 292, \"1/10|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/10|UNRESOLVED\": 9, \"1/2|CERTIFIED\": 275, \"1/2|REFUTED\": 6, \"1/2|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/2|UNRESOLVED\": 20, \"1|CERTIFIED\": 267, \"1|REFUTED\": 19, \"1|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1|UNRESOLVED\": 15}, \"finite_cover_leaves\": 34175, \"finite_directional_jobs\": 342, \"fixed_capacity_boxes\": 130, \"margin_widths_within_target\": 342, \"old_refutations\": 5531, \"periodic_cycle_limit_jobs\": 470, \"varying_capacity_boxes\": 171}, \"scientific_sha256\": {\"audit\": \"5299dd1665d1a26c1958aa7f3827c8d47f062a6fc31ff246ed18d9bba2b00059\", \"study\": \"c02af4b63d320ba43c7b170147712667947d623627643e96c7e99e0762204ecd\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-exchange-native.json",
+    "original_sha256": "6b12d3a3a83b7a90301d936c4cf50749686ab6166a7386faea2f482d2b8f8026",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.221s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.229s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "main",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"mode\": \"replay\", \"rows\": 1296, \"feasible\": 862, \"infeasible\": 434, \"errors\": 0}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/report.py",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"comparisons\": 30, \"report_mode\": \"replay\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,verify;print(json.dumps(verify.verify(),sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"empirical_validation\": false, \"exact_replay\": true, \"feasibility_envelopes\": 3, \"fresh_installation\": false, \"higher_order_step_size_max_error_c\": 0.00030661927232245034, \"hosted_ci\": false, \"maximum_normalized_decimal_residual\": 9.85e-16, \"provider_calls\": 0, \"purchased_spend_eur\": 0, \"status_counts\": {\"feasible\": 862, \"infeasible\": 434}, \"timing_diagnostic_s\": {\"predictive\": {\"count\": 648, \"maximum\": 0.12078208301682025, \"median\": 0.00917410451802425, \"minimum\": 0.0008540000417269766, \"sum\": 8.522014117450453}, \"rule\": {\"count\": 648, \"maximum\": 0.02968704199884087, \"median\": 0.001349395461147651, \"minimum\": 0.0009052500245161355, \"sum\": 1.3320710050757043}}, \"verification_cpu_s\": 16.251507, \"verification_wall_s\": 27.123794916959014, \"verified_intervals\": 31104, \"verified_rows\": 1296}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import hashlib,json\nfrom pathlib import Path\nimport check_contracts\ncaptured=[]\noriginal=Path.write_bytes\nexpected=Path('docs/results/2026/11-04/contracts.json').resolve()\ndef sink(path,data):\n    assert path.resolve()==expected,'unexpected native write'\n    captured.append({'path':str(path),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})\n    return len(data)\nPath.write_bytes=sink\ntry:\n    check_contracts.check(Path('../research-contracts'))\nfinally:\n    Path.write_bytes=original\nassert len(captured)==1\nprint(json.dumps({'historical_receipt_preserved':True,'captured_receipt':captured[0]},sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"fnd01_envelopes\": 26,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"domain_schemas\": 2,\n  \"contracts_source_hashes\": {\n    \"src/research_contracts/__init__.py\": \"bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a\",\n    \"src/research_contracts/__main__.py\": \"935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d\",\n    \"src/research_contracts/cli.py\": \"dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07\",\n    \"src/research_contracts/validator.py\": \"d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be\"\n  },\n  \"dependency_use\": \"Existing read-only JSON Schema dependencies; no install or environment mutation\"\n}\n{\"captured_receipt\": {\"bytes\": 678, \"path\": \"{workspace}/thermal-efficiency/docs/results/2026/11-04/contracts.json\", \"sha256\": \"0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd\"}, \"historical_receipt_preserved\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-exchange-python311.json",
+    "original_sha256": "62ef2a64432c3649c5a9c7d8e668c7e947fd0406f47bf1a828fecb6bea1cd9c7",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/capacity-exchange-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "fec4d6fe3a4782eb2bb7dcba108a4def64787c409964ac8ce48f412de2ad9bab"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"both_parameters_vary\": 64, \"box_roles\": 5832, \"budget_decisions\": {\"1/1000|CERTIFIED\": 300, \"1/1000|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/1000|UNRESOLVED\": 1, \"1/100|CERTIFIED\": 300, \"1/100|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/100|UNRESOLVED\": 1, \"1/10|CERTIFIED\": 292, \"1/10|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/10|UNRESOLVED\": 9, \"1/2|CERTIFIED\": 275, \"1/2|REFUTED\": 6, \"1/2|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/2|UNRESOLVED\": 20, \"1|CERTIFIED\": 267, \"1|REFUTED\": 19, \"1|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1|UNRESOLVED\": 15}, \"finite_cover_leaves\": 34175, \"finite_directional_jobs\": 342, \"fixed_capacity_boxes\": 130, \"margin_widths_within_target\": 342, \"old_refutations\": 5531, \"periodic_cycle_limit_jobs\": 470, \"varying_capacity_boxes\": 171}, \"scientific_sha256\": {\"audit\": \"5299dd1665d1a26c1958aa7f3827c8d47f062a6fc31ff246ed18d9bba2b00059\", \"study\": \"c02af4b63d320ba43c7b170147712667947d623627643e96c7e99e0762204ecd\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-exchange-python312.json",
+    "original_sha256": "73394b9dee2eb8f59d02abd0bd312017259ec824e2ed1d5f7d3a1d3f522da183",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/capacity-exchange-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "fec4d6fe3a4782eb2bb7dcba108a4def64787c409964ac8ce48f412de2ad9bab"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"both_parameters_vary\": 64, \"box_roles\": 5832, \"budget_decisions\": {\"1/1000|CERTIFIED\": 300, \"1/1000|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/1000|UNRESOLVED\": 1, \"1/100|CERTIFIED\": 300, \"1/100|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/100|UNRESOLVED\": 1, \"1/10|CERTIFIED\": 292, \"1/10|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/10|UNRESOLVED\": 9, \"1/2|CERTIFIED\": 275, \"1/2|REFUTED\": 6, \"1/2|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/2|UNRESOLVED\": 20, \"1|CERTIFIED\": 267, \"1|REFUTED\": 19, \"1|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1|UNRESOLVED\": 15}, \"finite_cover_leaves\": 34175, \"finite_directional_jobs\": 342, \"fixed_capacity_boxes\": 130, \"margin_widths_within_target\": 342, \"old_refutations\": 5531, \"periodic_cycle_limit_jobs\": 470, \"varying_capacity_boxes\": 171}, \"scientific_sha256\": {\"audit\": \"5299dd1665d1a26c1958aa7f3827c8d47f062a6fc31ff246ed18d9bba2b00059\", \"study\": \"c02af4b63d320ba43c7b170147712667947d623627643e96c7e99e0762204ecd\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-exchange-workspace.json",
+    "original_sha256": "cd8444234a2302a9e90e627a0b5ba889412c606be9151074a6946a099b6c7016",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 2.125s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-jump-development-final.json",
+    "original_sha256": "81b6d128b4b8e648cad351245b3ebc85e20bce6850a27880a9715ff0dea4e366",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/capacity-jump-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.363s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/capacity-jump-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.227s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-jump-development.json",
+    "original_sha256": "2362ef48f7442a661383ddababdd4c7d51e02f4978301ab06a17b3521fe57633",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/capacity-jump-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 4.364s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/capacity-jump-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 3.871s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-jump-first.json",
+    "original_sha256": "56884bd66d087020c661f7f01f38d96f6546d4b0072d1d2de8f37b43a7e8ff3f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/capacity-jump-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "f0d2435bad500a7cd56127d99aa357657ccb092505cbf3ae3a405b41a2de33b8"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"box_roles\": 5832, \"budget_and_role_counts\": {\"1/1000|CERTIFIED\": 170, \"1/1000|REFUTED\": 1, \"1/100|CERTIFIED\": 170, \"1/100|REFUTED\": 1, \"1/10|CERTIFIED\": 162, \"1/10|REFUTED\": 6, \"1/10|UNRESOLVED\": 3, \"1/2|CERTIFIED\": 145, \"1/2|REFUTED\": 18, \"1/2|UNRESOLVED\": 8, \"1|CERTIFIED\": 137, \"1|REFUTED\": 34, \"INHERITED_REFUTATION\": 5531, \"NO_CAPACITY_EXCHANGE\": 130, \"strictly_tighter_upper\": 158}, \"directed_points\": 342, \"prior_unresolved_decisions_changed\": {\"1/1000|REFUTED\": 1, \"1/100|REFUTED\": 1, \"1/10|REFUTED\": 6, \"1/2|REFUTED\": 12, \"1|REFUTED\": 15}, \"refined_cover_leaves\": 1101, \"supports_by_kind\": {\"FIRST_PERIOD\": 219, \"INITIAL_LIMIT\": 56, \"PERIODIC_LIMIT\": 67}, \"variable_capacity_roles\": 171}, \"scientific_sha256\": {\"audit\": \"fd36ff31668057e6cea16fa4b3086bbfc1fcafdeb55d1699d3fb90e8ce68e6b2\", \"study\": \"c583e06c13e59bc049a694b1355dad075f2e4041fc92d3261d832e1ec34c0a4b\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-jump-native.json",
+    "original_sha256": "7f9b525771e6971c5d0aef12b42cf4e4b1c1acd3fd40c0c9d122aeff712eba98",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.583s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.442s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "main",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"mode\": \"replay\", \"rows\": 1296, \"feasible\": 862, \"infeasible\": 434, \"errors\": 0}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/report.py",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"comparisons\": 30, \"report_mode\": \"replay\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,verify;print(json.dumps(verify.verify(),sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"empirical_validation\": false, \"exact_replay\": true, \"feasibility_envelopes\": 3, \"fresh_installation\": false, \"higher_order_step_size_max_error_c\": 0.00030661927232245034, \"hosted_ci\": false, \"maximum_normalized_decimal_residual\": 9.85e-16, \"provider_calls\": 0, \"purchased_spend_eur\": 0, \"status_counts\": {\"feasible\": 862, \"infeasible\": 434}, \"timing_diagnostic_s\": {\"predictive\": {\"count\": 648, \"maximum\": 0.0806860420270823, \"median\": 0.00548739600344561, \"minimum\": 0.0005419579683803022, \"sum\": 4.518908800615463}, \"rule\": {\"count\": 648, \"maximum\": 0.01771791698411107, \"median\": 0.0007669580227229744, \"minimum\": 0.0005480829859152436, \"sum\": 0.7790303619112819}}, \"verification_cpu_s\": 12.024569999999999, \"verification_wall_s\": 16.56622687500203, \"verified_intervals\": 31104, \"verified_rows\": 1296}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import hashlib,json\nfrom pathlib import Path\nimport check_contracts\ncaptured=[]\noriginal=Path.write_bytes\nexpected=Path('docs/results/2026/11-04/contracts.json').resolve()\ndef sink(path,data):\n    assert path.resolve()==expected,'unexpected native write'\n    captured.append({'path':str(path),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})\n    return len(data)\nPath.write_bytes=sink\ntry:\n    check_contracts.check(Path('../research-contracts'))\nfinally:\n    Path.write_bytes=original\nassert len(captured)==1\nprint(json.dumps({'historical_receipt_preserved':True,'captured_receipt':captured[0]},sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"fnd01_envelopes\": 26,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"domain_schemas\": 2,\n  \"contracts_source_hashes\": {\n    \"src/research_contracts/__init__.py\": \"bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a\",\n    \"src/research_contracts/__main__.py\": \"935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d\",\n    \"src/research_contracts/cli.py\": \"dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07\",\n    \"src/research_contracts/validator.py\": \"d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be\"\n  },\n  \"dependency_use\": \"Existing read-only JSON Schema dependencies; no install or environment mutation\"\n}\n{\"captured_receipt\": {\"bytes\": 678, \"path\": \"{workspace}/thermal-efficiency/docs/results/2026/11-04/contracts.json\", \"sha256\": \"0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd\"}, \"historical_receipt_preserved\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-jump-python311.json",
+    "original_sha256": "ce7b64a4214f0234c225eaa8e9764a5ce2a99b629b4645de1747d6dc64eff8bb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/capacity-jump-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "f0d2435bad500a7cd56127d99aa357657ccb092505cbf3ae3a405b41a2de33b8"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"box_roles\": 5832, \"budget_and_role_counts\": {\"1/1000|CERTIFIED\": 170, \"1/1000|REFUTED\": 1, \"1/100|CERTIFIED\": 170, \"1/100|REFUTED\": 1, \"1/10|CERTIFIED\": 162, \"1/10|REFUTED\": 6, \"1/10|UNRESOLVED\": 3, \"1/2|CERTIFIED\": 145, \"1/2|REFUTED\": 18, \"1/2|UNRESOLVED\": 8, \"1|CERTIFIED\": 137, \"1|REFUTED\": 34, \"INHERITED_REFUTATION\": 5531, \"NO_CAPACITY_EXCHANGE\": 130, \"strictly_tighter_upper\": 158}, \"directed_points\": 342, \"prior_unresolved_decisions_changed\": {\"1/1000|REFUTED\": 1, \"1/100|REFUTED\": 1, \"1/10|REFUTED\": 6, \"1/2|REFUTED\": 12, \"1|REFUTED\": 15}, \"refined_cover_leaves\": 1101, \"supports_by_kind\": {\"FIRST_PERIOD\": 219, \"INITIAL_LIMIT\": 56, \"PERIODIC_LIMIT\": 67}, \"variable_capacity_roles\": 171}, \"scientific_sha256\": {\"audit\": \"fd36ff31668057e6cea16fa4b3086bbfc1fcafdeb55d1699d3fb90e8ce68e6b2\", \"study\": \"c583e06c13e59bc049a694b1355dad075f2e4041fc92d3261d832e1ec34c0a4b\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-jump-python312.json",
+    "original_sha256": "7c33d60c16a0bb1406f808cb1db10708ca8558efe5a09e987dbd17e0a2a1c64f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/capacity-jump-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "f0d2435bad500a7cd56127d99aa357657ccb092505cbf3ae3a405b41a2de33b8"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"box_roles\": 5832, \"budget_and_role_counts\": {\"1/1000|CERTIFIED\": 170, \"1/1000|REFUTED\": 1, \"1/100|CERTIFIED\": 170, \"1/100|REFUTED\": 1, \"1/10|CERTIFIED\": 162, \"1/10|REFUTED\": 6, \"1/10|UNRESOLVED\": 3, \"1/2|CERTIFIED\": 145, \"1/2|REFUTED\": 18, \"1/2|UNRESOLVED\": 8, \"1|CERTIFIED\": 137, \"1|REFUTED\": 34, \"INHERITED_REFUTATION\": 5531, \"NO_CAPACITY_EXCHANGE\": 130, \"strictly_tighter_upper\": 158}, \"directed_points\": 342, \"prior_unresolved_decisions_changed\": {\"1/1000|REFUTED\": 1, \"1/100|REFUTED\": 1, \"1/10|REFUTED\": 6, \"1/2|REFUTED\": 12, \"1|REFUTED\": 15}, \"refined_cover_leaves\": 1101, \"supports_by_kind\": {\"FIRST_PERIOD\": 219, \"INITIAL_LIMIT\": 56, \"PERIODIC_LIMIT\": 67}, \"variable_capacity_roles\": 171}, \"scientific_sha256\": {\"audit\": \"fd36ff31668057e6cea16fa4b3086bbfc1fcafdeb55d1699d3fb90e8ce68e6b2\", \"study\": \"c583e06c13e59bc049a694b1355dad075f2e4041fc92d3261d832e1ec34c0a4b\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/capacity-jump-workspace.json",
+    "original_sha256": "4c869860b7720e3b37a0ea7405bab349d06318d7553b8c9c3ee8982c84025030",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 3.039s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-thermal-disturbance-boundary.json",
+    "original_sha256": "604edcd23c86a39cc47b3cd0c3f562929f1e20ba30193d0be407055038ea0f33",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/joint-thermal-boundary-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "2de823b6ef49e1901c53b11ead4183957c9845a5b19ae20fab72bc6adac15285"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"sha256\": \"9e21b86ae2eef6372c2bc47f934e2556340b7e7431561875abd148f18614387f\", \"budget_status\": \"CERTIFIED\"}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/joint-thermal-boundary-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "2de823b6ef49e1901c53b11ead4183957c9845a5b19ae20fab72bc6adac15285"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"sha256\": \"9e21b86ae2eef6372c2bc47f934e2556340b7e7431561875abd148f18614387f\", \"budget_status\": \"CERTIFIED\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/joint-thermal-boundary-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "2de823b6ef49e1901c53b11ead4183957c9845a5b19ae20fab72bc6adac15285"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"sha256\": \"9e21b86ae2eef6372c2bc47f934e2556340b7e7431561875abd148f18614387f\", \"budget_status\": \"CERTIFIED\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-thermal-disturbance-development.json",
+    "original_sha256": "b07fb8fe053736bdfaead8971f927534fc4696965d08caceceaaf8016b735610",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/joint-thermal-disturbance-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.008s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/joint-thermal-disturbance-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.008s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-thermal-disturbance-first.json",
+    "original_sha256": "74b517d7db33c7606e67044efec9510281b7a43fd342fc504477fdc6cc915db1",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/joint-thermal-disturbance-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "e3bd45e8ea48b668c009ea739b0d5db824f5110d8216f309a157822ca6f8a2ca"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"box_roles\": 5832, \"box_widths_within_target\": 301, \"by_budget_and_status\": {\"1/1000|CERTIFIED\": 300, \"1/1000|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/1000|UNRESOLVED\": 1, \"1/100|CERTIFIED\": 298, \"1/100|REFUTED\": 3, \"1/100|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/10|REFUTED\": 301, \"1/10|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/25|CERTIFIED\": 249, \"1/25|REFUTED\": 52, \"1/25|REFUTED_BY_ZERO_DISTURBANCE\": 5531}, \"directional_cover_leaves\": 37507, \"directional_jobs\": 514, \"directional_widths_within_target\": 514, \"eligible_boxes\": 301, \"limiting_upper_supports\": {\"FINITE_POINT\": 57, \"PERIODIC_LIMIT\": 244}, \"nominal_radius_overlaps\": 66, \"old_refutations\": 5531, \"reduced_period_jobs\": 468, \"source_cases\": 324, \"source_holds_examined\": 36092}, \"scientific_sha256\": {\"audit\": \"4d543bdcd4f3cbedd560447c5f438455dd5c8044f6ffdde0377b7132cb0be300\", \"study\": \"f9213e2da6ba0a64a73a8fc268c34b05e2325e36cb7af104aa32bf6dda1caac4\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-thermal-disturbance-native.json",
+    "original_sha256": "d1e37a44896a651518cd6eea56078ccf16bb3a9b1763ea0b633460bd0c83f994",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.141s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.149s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "main",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"mode\": \"replay\", \"rows\": 1296, \"feasible\": 862, \"infeasible\": 434, \"errors\": 0}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/report.py",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"comparisons\": 30, \"report_mode\": \"replay\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,verify;print(json.dumps(verify.verify(),sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"empirical_validation\": false, \"exact_replay\": true, \"feasibility_envelopes\": 3, \"fresh_installation\": false, \"higher_order_step_size_max_error_c\": 0.00030661927232245034, \"hosted_ci\": false, \"maximum_normalized_decimal_residual\": 9.85e-16, \"provider_calls\": 0, \"purchased_spend_eur\": 0, \"status_counts\": {\"feasible\": 862, \"infeasible\": 434}, \"timing_diagnostic_s\": {\"predictive\": {\"count\": 648, \"maximum\": 0.03373458294663578, \"median\": 0.004721541510662064, \"minimum\": 0.0006720410310663283, \"sum\": 4.29947572137462}, \"rule\": {\"count\": 648, \"maximum\": 0.005301375000271946, \"median\": 0.0009171875135507435, \"minimum\": 0.0006714999908581376, \"sum\": 0.6511757401749492}}, \"verification_cpu_s\": 12.612765, \"verification_wall_s\": 13.252162707969546, \"verified_intervals\": 31104, \"verified_rows\": 1296}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import hashlib,json\nfrom pathlib import Path\nimport check_contracts\ncaptured=[]\noriginal=Path.write_bytes\nexpected=Path('docs/results/2026/11-04/contracts.json').resolve()\ndef sink(path,data):\n    assert path.resolve()==expected,'unexpected native write'\n    captured.append({'path':str(path),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})\n    return len(data)\nPath.write_bytes=sink\ntry:\n    check_contracts.check(Path('../research-contracts'))\nfinally:\n    Path.write_bytes=original\nassert len(captured)==1\nprint(json.dumps({'historical_receipt_preserved':True,'captured_receipt':captured[0]},sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"fnd01_envelopes\": 26,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"domain_schemas\": 2,\n  \"contracts_source_hashes\": {\n    \"src/research_contracts/__init__.py\": \"bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a\",\n    \"src/research_contracts/__main__.py\": \"935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d\",\n    \"src/research_contracts/cli.py\": \"dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07\",\n    \"src/research_contracts/validator.py\": \"d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be\"\n  },\n  \"dependency_use\": \"Existing read-only JSON Schema dependencies; no install or environment mutation\"\n}\n{\"captured_receipt\": {\"bytes\": 678, \"path\": \"{workspace}/thermal-efficiency/docs/results/2026/11-04/contracts.json\", \"sha256\": \"0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd\"}, \"historical_receipt_preserved\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-thermal-disturbance-python311.json",
+    "original_sha256": "461edcac4744fcdd965c27b1f05536eb8425d1a0db4549402333c22da10697f2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/joint-thermal-disturbance-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "e3bd45e8ea48b668c009ea739b0d5db824f5110d8216f309a157822ca6f8a2ca"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"box_roles\": 5832, \"box_widths_within_target\": 301, \"by_budget_and_status\": {\"1/1000|CERTIFIED\": 300, \"1/1000|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/1000|UNRESOLVED\": 1, \"1/100|CERTIFIED\": 298, \"1/100|REFUTED\": 3, \"1/100|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/10|REFUTED\": 301, \"1/10|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/25|CERTIFIED\": 249, \"1/25|REFUTED\": 52, \"1/25|REFUTED_BY_ZERO_DISTURBANCE\": 5531}, \"directional_cover_leaves\": 37507, \"directional_jobs\": 514, \"directional_widths_within_target\": 514, \"eligible_boxes\": 301, \"limiting_upper_supports\": {\"FINITE_POINT\": 57, \"PERIODIC_LIMIT\": 244}, \"nominal_radius_overlaps\": 66, \"old_refutations\": 5531, \"reduced_period_jobs\": 468, \"source_cases\": 324, \"source_holds_examined\": 36092}, \"scientific_sha256\": {\"audit\": \"4d543bdcd4f3cbedd560447c5f438455dd5c8044f6ffdde0377b7132cb0be300\", \"study\": \"f9213e2da6ba0a64a73a8fc268c34b05e2325e36cb7af104aa32bf6dda1caac4\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-thermal-disturbance-python312.json",
+    "original_sha256": "f6020e3f2903d3405822c1f2c7c7c2d413244f9985ec2f93b4b0a11a05fda1bf",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/joint-thermal-disturbance-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "e3bd45e8ea48b668c009ea739b0d5db824f5110d8216f309a157822ca6f8a2ca"
+          ],
+          "cwd": "thermal-efficiency",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"box_roles\": 5832, \"box_widths_within_target\": 301, \"by_budget_and_status\": {\"1/1000|CERTIFIED\": 300, \"1/1000|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/1000|UNRESOLVED\": 1, \"1/100|CERTIFIED\": 298, \"1/100|REFUTED\": 3, \"1/100|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/10|REFUTED\": 301, \"1/10|REFUTED_BY_ZERO_DISTURBANCE\": 5531, \"1/25|CERTIFIED\": 249, \"1/25|REFUTED\": 52, \"1/25|REFUTED_BY_ZERO_DISTURBANCE\": 5531}, \"directional_cover_leaves\": 37507, \"directional_jobs\": 514, \"directional_widths_within_target\": 514, \"eligible_boxes\": 301, \"limiting_upper_supports\": {\"FINITE_POINT\": 57, \"PERIODIC_LIMIT\": 244}, \"nominal_radius_overlaps\": 66, \"old_refutations\": 5531, \"reduced_period_jobs\": 468, \"source_cases\": 324, \"source_holds_examined\": 36092}, \"scientific_sha256\": {\"audit\": \"4d543bdcd4f3cbedd560447c5f438455dd5c8044f6ffdde0377b7132cb0be300\", \"study\": \"f9213e2da6ba0a64a73a8fc268c34b05e2325e36cb7af104aa32bf6dda1caac4\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-hvac-forecast-development.json",
+    "original_sha256": "ab442cc9d31fdcd7000865ff0eb152e2b0b705d5b3068d799c03fd1f86b5a53e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/nist-hvac-forecast-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/nist-hvac-forecast-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-hvac-forecast-first.json",
+    "original_sha256": "8d6c9b72de2e13c8bcd3ca8ef52343ccf0b2cc8d7c89d2e35d0d5738c38fd734",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-hvac-forecast-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "9d6e066be2bdd1e86a86238575e1b099f000a015b0faafe7299f3c0c12fcdbb0"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": {\"hvac\": 8761, \"indoor\": 8761, \"outdoor\": 8761}, \"union_hours\": 8761, \"joined_hours\": 8761, \"pair_outcomes\": {\"living_room\": {\"train/high_to_high\": 2556, \"train/high_to_low\": 148, \"train/low_to_low\": 1431, \"train/low_to_high\": 150, \"train/missing\": 117, \"train/room_or_weather_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/high_to_high\": 2541, \"test/high_to_low\": 130, \"test/low_to_low\": 1500, \"test/low_to_high\": 131, \"test/missing\": 27, \"test/room_or_weather_screen\": 13}, \"master_bedroom\": {\"train/high_to_high\": 2556, \"train/high_to_low\": 148, \"train/low_to_low\": 1431, \"train/low_to_high\": 150, \"train/missing\": 117, \"train/room_or_weather_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/high_to_high\": 2541, \"test/high_to_low\": 130, \"test/low_to_low\": 1500, \"test/low_to_high\": 131, \"test/missing\": 27, \"test/room_or_weather_screen\": 13}}, \"train_pairs\": 8570, \"test_pairs\": 8604, \"scored_residuals\": 43020}, \"scientific_sha256\": {\"study\": \"c9d4a669d7f706a13d26e2022a17e7b1bb5af702cb0868b0b01d9aba04f68b2b\", \"audit\": \"7444fa8b1dab641f2d492807eec7954a6539dad479930c189047b34fb0238265\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-hvac-forecast-native.json",
+    "original_sha256": "99efd6fd17adc093ef567631dd7bedadcd36308a0c968da24a4b78c478fa5a77",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.240s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.260s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "main",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"mode\": \"replay\", \"rows\": 1296, \"feasible\": 862, \"infeasible\": 434, \"errors\": 0}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/report.py",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"comparisons\": 30, \"report_mode\": \"replay\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,verify;print(json.dumps(verify.verify(),sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"empirical_validation\": false, \"exact_replay\": true, \"feasibility_envelopes\": 3, \"fresh_installation\": false, \"higher_order_step_size_max_error_c\": 0.00030661927232245034, \"hosted_ci\": false, \"maximum_normalized_decimal_residual\": 9.85e-16, \"provider_calls\": 0, \"purchased_spend_eur\": 0, \"status_counts\": {\"feasible\": 862, \"infeasible\": 434}, \"timing_diagnostic_s\": {\"predictive\": {\"count\": 648, \"maximum\": 0.12534558301558718, \"median\": 0.015446666511707008, \"minimum\": 0.0009062080061994493, \"sum\": 13.907039776910096}, \"rule\": {\"count\": 648, \"maximum\": 0.05007199995452538, \"median\": 0.0014023539843037724, \"minimum\": 0.0009064170299097896, \"sum\": 2.140726966492366}}, \"verification_cpu_s\": 16.238131999999997, \"verification_wall_s\": 40.848001916951034, \"verified_intervals\": 31104, \"verified_rows\": 1296}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import hashlib,json\nfrom pathlib import Path\nimport check_contracts\ncaptured=[]\noriginal=Path.write_bytes\nexpected=Path('docs/results/2026/11-04/contracts.json').resolve()\ndef sink(path,data):\n    assert path.resolve()==expected,'unexpected native write'\n    captured.append({'path':str(path),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})\n    return len(data)\nPath.write_bytes=sink\ntry:\n    check_contracts.check(Path('../research-contracts'))\nfinally:\n    Path.write_bytes=original\nassert len(captured)==1\nprint(json.dumps({'historical_receipt_preserved':True,'captured_receipt':captured[0]},sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"fnd01_envelopes\": 26,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"domain_schemas\": 2,\n  \"contracts_source_hashes\": {\n    \"src/research_contracts/__init__.py\": \"bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a\",\n    \"src/research_contracts/__main__.py\": \"935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d\",\n    \"src/research_contracts/cli.py\": \"dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07\",\n    \"src/research_contracts/validator.py\": \"d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be\"\n  },\n  \"dependency_use\": \"Existing read-only JSON Schema dependencies; no install or environment mutation\"\n}\n{\"captured_receipt\": {\"bytes\": 678, \"path\": \"{workspace}/thermal-efficiency/docs/results/2026/11-04/contracts.json\", \"sha256\": \"0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd\"}, \"historical_receipt_preserved\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-hvac-forecast-python311.json",
+    "original_sha256": "33490f8b3710a3f4ce68372e55602125a6949f2aa4593e7baafb85dffae53db1",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-hvac-forecast-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "9d6e066be2bdd1e86a86238575e1b099f000a015b0faafe7299f3c0c12fcdbb0"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": {\"hvac\": 8761, \"indoor\": 8761, \"outdoor\": 8761}, \"union_hours\": 8761, \"joined_hours\": 8761, \"pair_outcomes\": {\"living_room\": {\"train/high_to_high\": 2556, \"train/high_to_low\": 148, \"train/low_to_low\": 1431, \"train/low_to_high\": 150, \"train/missing\": 117, \"train/room_or_weather_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/high_to_high\": 2541, \"test/high_to_low\": 130, \"test/low_to_low\": 1500, \"test/low_to_high\": 131, \"test/missing\": 27, \"test/room_or_weather_screen\": 13}, \"master_bedroom\": {\"train/high_to_high\": 2556, \"train/high_to_low\": 148, \"train/low_to_low\": 1431, \"train/low_to_high\": 150, \"train/missing\": 117, \"train/room_or_weather_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/high_to_high\": 2541, \"test/high_to_low\": 130, \"test/low_to_low\": 1500, \"test/low_to_high\": 131, \"test/missing\": 27, \"test/room_or_weather_screen\": 13}}, \"train_pairs\": 8570, \"test_pairs\": 8604, \"scored_residuals\": 43020}, \"scientific_sha256\": {\"study\": \"c9d4a669d7f706a13d26e2022a17e7b1bb5af702cb0868b0b01d9aba04f68b2b\", \"audit\": \"7444fa8b1dab641f2d492807eec7954a6539dad479930c189047b34fb0238265\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-hvac-forecast-python312.json",
+    "original_sha256": "1771af7e04bc7e93d113f0753886b31105fbfb05163d08628647a37093ffb4ed",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-hvac-forecast-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "9d6e066be2bdd1e86a86238575e1b099f000a015b0faafe7299f3c0c12fcdbb0"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": {\"hvac\": 8761, \"indoor\": 8761, \"outdoor\": 8761}, \"union_hours\": 8761, \"joined_hours\": 8761, \"pair_outcomes\": {\"living_room\": {\"train/high_to_high\": 2556, \"train/high_to_low\": 148, \"train/low_to_low\": 1431, \"train/low_to_high\": 150, \"train/missing\": 117, \"train/room_or_weather_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/high_to_high\": 2541, \"test/high_to_low\": 130, \"test/low_to_low\": 1500, \"test/low_to_high\": 131, \"test/missing\": 27, \"test/room_or_weather_screen\": 13}, \"master_bedroom\": {\"train/high_to_high\": 2556, \"train/high_to_low\": 148, \"train/low_to_low\": 1431, \"train/low_to_high\": 150, \"train/missing\": 117, \"train/room_or_weather_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/high_to_high\": 2541, \"test/high_to_low\": 130, \"test/low_to_low\": 1500, \"test/low_to_high\": 131, \"test/missing\": 27, \"test/room_or_weather_screen\": 13}}, \"train_pairs\": 8570, \"test_pairs\": 8604, \"scored_residuals\": 43020}, \"scientific_sha256\": {\"study\": \"c9d4a669d7f706a13d26e2022a17e7b1bb5af702cb0868b0b01d9aba04f68b2b\", \"audit\": \"7444fa8b1dab641f2d492807eec7954a6539dad479930c189047b34fb0238265\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-hvac-forecast-workspace.json",
+    "original_sha256": "fa5863f0d18fc0a6d66c877533d169e940e134393de7b388c49904f462851a75",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 2.307s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-drift-development-corrected.json",
+    "original_sha256": "7f6ba3cc3a58da8e82ff5a4f935fd1cad22b8607c1877fc01bfc294d0a56edae",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1.0.1/run.py",
+            "preflight"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"publisher_matched_bodies\": [\"hvac\", \"indoor\", \"outdoor\"]}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1.0.1/run.py",
+            "preflight"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"publisher_matched_bodies\": [\"hvac\", \"indoor\", \"outdoor\"]}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-drift-development.json",
+    "original_sha256": "48189566de0dfd123297505e7388cea7af5aff39f8024d3c5018f7804c01b6f0",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-drift-first-corrected.json",
+    "original_sha256": "7a3146f35d3d7e59ae63107cdc3793dfe0c552da70d14e0bccf5ac7ad4228af6",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1.0.1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "1960d7a28ee88dcf9d762dd4578cdb9d8c083d3284b1fba7c3f8ff7a0e395bc7"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": {\"hvac\": 8761, \"indoor\": 8761, \"outdoor\": 8761}, \"union_hours\": 8761, \"joined_hours\": 8761, \"pair_outcomes\": {\"living_room\": {\"train/above_low_power_limit\": 2854, \"train/eligible\": 1431, \"train/missing\": 117, \"train/temperature_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/above_low_power_limit\": 2802, \"test/eligible\": 1500, \"test/missing\": 27, \"test/temperature_screen\": 13}, \"master_bedroom\": {\"train/above_low_power_limit\": 2854, \"train/eligible\": 1431, \"train/missing\": 117, \"train/temperature_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/above_low_power_limit\": 2802, \"test/eligible\": 1500, \"test/missing\": 27, \"test/temperature_screen\": 13}}}, \"scientific_sha256\": {\"study\": \"8e5d49dee48f09ac1b2a6ebea822935941b61df7fbde8a10b3cad786d91be99d\", \"audit\": \"0dcb8cd0d0f0f1481965377531d2c9fd5beedf50349e129ad35366dae5c01a27\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-drift-first.json",
+    "original_sha256": "84f7275f558c23e996b2347bdfe12fdce814d36767125b6489e576de752898c7",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "9b6b37074f290be11041df35c5f020f722d1e278dfe0850b13d0f5d068b77ad8"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 1,
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/thermal-efficiency/successors/nist-room-drift-v1/run.py\", line 219, in <module>\n    main()\n  File \"{workspace}/thermal-efficiency/successors/nist-room-drift-v1/run.py\", line 197, in main\n    bodies, fields = sources(p, receipt)\n                     ^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/thermal-efficiency/successors/nist-room-drift-v1/run.py\", line 41, in sources\n    need(digest(path) == item['sha256'], f'unchanged existing {role}')\n  File \"{workspace}/thermal-efficiency/successors/nist-room-drift-v1/run.py\", line 20, in need\n    raise ValueError(detail)\nValueError: unchanged existing hvac\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-drift-native.json",
+    "original_sha256": "1ad33543e81c172840b4bde55bbe6b4369fc7e1963b4768ed514fe97da04dfad",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.461s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.478s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "main",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"mode\": \"replay\", \"rows\": 1296, \"feasible\": 862, \"infeasible\": 434, \"errors\": 0}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/report.py",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"comparisons\": 30, \"report_mode\": \"replay\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,verify;print(json.dumps(verify.verify(),sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"empirical_validation\": false, \"exact_replay\": true, \"feasibility_envelopes\": 3, \"fresh_installation\": false, \"higher_order_step_size_max_error_c\": 0.00030661927232245034, \"hosted_ci\": false, \"maximum_normalized_decimal_residual\": 9.85e-16, \"provider_calls\": 0, \"purchased_spend_eur\": 0, \"status_counts\": {\"feasible\": 862, \"infeasible\": 434}, \"timing_diagnostic_s\": {\"predictive\": {\"count\": 648, \"maximum\": 0.1038094160030596, \"median\": 0.011087645980296656, \"minimum\": 0.0008958749822340906, \"sum\": 9.14287105173571}, \"rule\": {\"count\": 648, \"maximum\": 0.02560187497874722, \"median\": 0.0013068955158814788, \"minimum\": 0.000906334025785327, \"sum\": 1.3551947997766547}}, \"verification_cpu_s\": 15.892514000000002, \"verification_wall_s\": 29.517267749994062, \"verified_intervals\": 31104, \"verified_rows\": 1296}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import hashlib,json\nfrom pathlib import Path\nimport check_contracts\ncaptured=[]\noriginal=Path.write_bytes\nexpected=Path('docs/results/2026/11-04/contracts.json').resolve()\ndef sink(path,data):\n    assert path.resolve()==expected,'unexpected native write'\n    captured.append({'path':str(path),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})\n    return len(data)\nPath.write_bytes=sink\ntry:\n    check_contracts.check(Path('../research-contracts'))\nfinally:\n    Path.write_bytes=original\nassert len(captured)==1\nprint(json.dumps({'historical_receipt_preserved':True,'captured_receipt':captured[0]},sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"fnd01_envelopes\": 26,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"domain_schemas\": 2,\n  \"contracts_source_hashes\": {\n    \"src/research_contracts/__init__.py\": \"bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a\",\n    \"src/research_contracts/__main__.py\": \"935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d\",\n    \"src/research_contracts/cli.py\": \"dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07\",\n    \"src/research_contracts/validator.py\": \"d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be\"\n  },\n  \"dependency_use\": \"Existing read-only JSON Schema dependencies; no install or environment mutation\"\n}\n{\"captured_receipt\": {\"bytes\": 678, \"path\": \"{workspace}/thermal-efficiency/docs/results/2026/11-04/contracts.json\", \"sha256\": \"0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd\"}, \"historical_receipt_preserved\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-drift-python311.json",
+    "original_sha256": "8b901eae1f3dcf1a8eda2bbd999f0d414b652fc50997b4ceb8e098602eff473c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1.0.1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "1960d7a28ee88dcf9d762dd4578cdb9d8c083d3284b1fba7c3f8ff7a0e395bc7"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": {\"hvac\": 8761, \"indoor\": 8761, \"outdoor\": 8761}, \"union_hours\": 8761, \"joined_hours\": 8761, \"pair_outcomes\": {\"living_room\": {\"train/above_low_power_limit\": 2854, \"train/eligible\": 1431, \"train/missing\": 117, \"train/temperature_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/above_low_power_limit\": 2802, \"test/eligible\": 1500, \"test/missing\": 27, \"test/temperature_screen\": 13}, \"master_bedroom\": {\"train/above_low_power_limit\": 2854, \"train/eligible\": 1431, \"train/missing\": 117, \"train/temperature_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/above_low_power_limit\": 2802, \"test/eligible\": 1500, \"test/missing\": 27, \"test/temperature_screen\": 13}}}, \"scientific_sha256\": {\"study\": \"8e5d49dee48f09ac1b2a6ebea822935941b61df7fbde8a10b3cad786d91be99d\", \"audit\": \"0dcb8cd0d0f0f1481965377531d2c9fd5beedf50349e129ad35366dae5c01a27\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-drift-python312.json",
+    "original_sha256": "349ecf9b09ec32bc931a6ff21fa66f077e9fb1c466aa35d43b9e0faf279a6a9c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-drift-v1.0.1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "1960d7a28ee88dcf9d762dd4578cdb9d8c083d3284b1fba7c3f8ff7a0e395bc7"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": {\"hvac\": 8761, \"indoor\": 8761, \"outdoor\": 8761}, \"union_hours\": 8761, \"joined_hours\": 8761, \"pair_outcomes\": {\"living_room\": {\"train/above_low_power_limit\": 2854, \"train/eligible\": 1431, \"train/missing\": 117, \"train/temperature_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/above_low_power_limit\": 2802, \"test/eligible\": 1500, \"test/missing\": 27, \"test/temperature_screen\": 13}, \"master_bedroom\": {\"train/above_low_power_limit\": 2854, \"train/eligible\": 1431, \"train/missing\": 117, \"train/temperature_screen\": 14, \"partition_edge/partition_edge\": 2, \"test/above_low_power_limit\": 2802, \"test/eligible\": 1500, \"test/missing\": 27, \"test/temperature_screen\": 13}}}, \"scientific_sha256\": {\"study\": \"8e5d49dee48f09ac1b2a6ebea822935941b61df7fbde8a10b3cad786d91be99d\", \"audit\": \"0dcb8cd0d0f0f1481965377531d2c9fd5beedf50349e129ad35366dae5c01a27\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-drift-workspace.json",
+    "original_sha256": "0ef34a4695f6b07d1453def960f8a35c6719028cd61c620479ca66b73e02a5fb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 3.083s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-horizon-development.json",
+    "original_sha256": "4b9ca413da40f752556e36305d2ab294b323d7e2ecd0fedb15a8a93321025564",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/nist-room-horizon-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/thermal-efficiency/successors/nist-room-horizon-v1/tests"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-horizon-first.json",
+    "original_sha256": "5edc317741ea01c4f5ae080f85c3ead98dce04a8020e77f6c5dcbb16e8769e98",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-horizon-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "551b033cfa298da46bdca0a529cbf004b0d8132aef91764a3c95397812dcccd7"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"joined_hours\": 8761, \"rooms\": 2, \"horizons\": 4, \"training_windows\": 34048, \"test_windows\": 34136, \"scored_endpoints\": 238952}, \"scientific_sha256\": {\"study\": \"43212f32e6491d73bb662c3c1ed21390c5a3dc525713dfdfa5b8e3518abc1007\", \"audit\": \"9c44c8be10035e57c5d58c28367628bee1ee2d539a7a7809afa5468dfec47df5\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-horizon-native.json",
+    "original_sha256": "6f217e7cade7211da9f39f4f4a925d0e4840da49cbc2ba7e4ae6494c53d675a0",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.118s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.128s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "main",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"mode\": \"replay\", \"rows\": 1296, \"feasible\": 862, \"infeasible\": 434, \"errors\": 0}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/report.py",
+            "--replay"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"comparisons\": 30, \"report_mode\": \"replay\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,verify;print(json.dumps(verify.verify(),sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"empirical_validation\": false, \"exact_replay\": true, \"feasibility_envelopes\": 3, \"fresh_installation\": false, \"higher_order_step_size_max_error_c\": 0.00030661927232245034, \"hosted_ci\": false, \"maximum_normalized_decimal_residual\": 9.85e-16, \"provider_calls\": 0, \"purchased_spend_eur\": 0, \"status_counts\": {\"feasible\": 862, \"infeasible\": 434}, \"timing_diagnostic_s\": {\"predictive\": {\"count\": 648, \"maximum\": 0.06323975004488602, \"median\": 0.004728021478513256, \"minimum\": 0.0005440000095404685, \"sum\": 3.3624366769799963}, \"rule\": {\"count\": 648, \"maximum\": 0.004864917020313442, \"median\": 0.0006988960085436702, \"minimum\": 0.0005461670225486159, \"sum\": 0.5009931654203683}}, \"verification_cpu_s\": 10.19601, \"verification_wall_s\": 10.613108291989192, \"verified_intervals\": 31104, \"verified_rows\": 1296}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import hashlib,json\nfrom pathlib import Path\nimport check_contracts\ncaptured=[]\noriginal=Path.write_bytes\nexpected=Path('docs/results/2026/11-04/contracts.json').resolve()\ndef sink(path,data):\n    assert path.resolve()==expected,'unexpected native write'\n    captured.append({'path':str(path),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})\n    return len(data)\nPath.write_bytes=sink\ntry:\n    check_contracts.check(Path('../research-contracts'))\nfinally:\n    Path.write_bytes=original\nassert len(captured)==1\nprint(json.dumps({'historical_receipt_preserved':True,'captured_receipt':captured[0]},sort_keys=True))"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"fnd01_envelopes\": 26,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"domain_schemas\": 2,\n  \"contracts_source_hashes\": {\n    \"src/research_contracts/__init__.py\": \"bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a\",\n    \"src/research_contracts/__main__.py\": \"935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d\",\n    \"src/research_contracts/cli.py\": \"dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07\",\n    \"src/research_contracts/validator.py\": \"d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be\"\n  },\n  \"dependency_use\": \"Existing read-only JSON Schema dependencies; no install or environment mutation\"\n}\n{\"captured_receipt\": {\"bytes\": 678, \"path\": \"{workspace}/thermal-efficiency/docs/results/2026/11-04/contracts.json\", \"sha256\": \"0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd\"}, \"historical_receipt_preserved\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-horizon-python311.json",
+    "original_sha256": "dc449036bc05e9d6a9c77e2d7b52d362c93e6c58380dd7c6b1c714dadc0bf69c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-horizon-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "551b033cfa298da46bdca0a529cbf004b0d8132aef91764a3c95397812dcccd7"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"joined_hours\": 8761, \"rooms\": 2, \"horizons\": 4, \"training_windows\": 34048, \"test_windows\": 34136, \"scored_endpoints\": 238952}, \"scientific_sha256\": {\"study\": \"43212f32e6491d73bb662c3c1ed21390c5a3dc525713dfdfa5b8e3518abc1007\", \"audit\": \"9c44c8be10035e57c5d58c28367628bee1ee2d539a7a7809afa5468dfec47df5\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-horizon-python312.json",
+    "original_sha256": "ec7bf44172c1bb92a7a6802891c746397a059171ba1e56e233baaa410ee5a2a2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/thermal-efficiency/successors/nist-room-horizon-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "551b033cfa298da46bdca0a529cbf004b0d8132aef91764a3c95397812dcccd7"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"joined_hours\": 8761, \"rooms\": 2, \"horizons\": 4, \"training_windows\": 34048, \"test_windows\": 34136, \"scored_endpoints\": 238952}, \"scientific_sha256\": {\"study\": \"43212f32e6491d73bb662c3c1ed21390c5a3dc525713dfdfa5b8e3518abc1007\", \"audit\": \"9c44c8be10035e57c5d58c28367628bee1ee2d539a7a7809afa5468dfec47df5\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nist-room-horizon-workspace.json",
+    "original_sha256": "415a5d6d0b1f825b9e7bc27ad57a1785e4a762b6119f5c7b7987571f2746b98f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 2.369s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "thermal-efficiency",
+          "pythonpath": "{workspace}/thermal-efficiency:{workspace}/thermal-efficiency/src:{workspace}/thermal-efficiency/scripts:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]

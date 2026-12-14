@@ -1,0 +1,275 @@
+[
+  {
+    "source": "docs/results/2026/11-18/continuous-comfort-closure-checks.json",
+    "original_sha256": "0adc7d63b858211fa216797e58623b387bc4cc2bba2492f35033167748a82954",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze_continuous_comfort.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "{\"status\": \"PASS\", \"source_rows\": 1296, \"admitted_building_rows\": 864, \"not_applicable_process_rows\": 432, \"building_intervals\": 20736, \"exact_rational_grouped_readback_predicates\": 17715, \"counts\": {\"legacy_relation\": {\"below_legacy\": 204, \"overlaps_guard\": 660}, \"continuous_comfort_screen\": {\"FAIL\": 204, \"PASS\": 660}, \"legacy_comfort_screen\": {\"FAIL\": 204, \"PASS\": 660}, \"source_status\": {\"feasible\": 574, \"infeasible\": 290}}, \"by_fault\": {\"actuator_delay\": {\"admitted\": 144, \"legacy_relations\": {\"below_legacy\": 52, \"overlaps_guard\": 92}}, \"demand_spike\": {\"admitted\": 144, \"legacy_relations\": {\"below_legacy\": 8, \"overlaps_guard\": 136}}, \"forecast_error\": {\"admitted\": 144, \"legacy_relations\": {\"overlaps_guard\": 144}}, \"map_error\": {\"admitted\": 144, \"legacy_relations\": {\"overlaps_guard\": 144}}, \"nominal\": {\"admitted\": 144, \"legacy_relations\": {\"overlaps_guard\": 144}}, \"sensor_bias\": {\"admitted\": 144, \"legacy_relations\": {\"below_legacy\": 144}}}, \"display_continuous_minus_legacy_range_Kh\": [-0.5696619304066625, 0.0], \"display_largest_fractional_reduction\": {\"run_id\": \"cooling-r1-w3-actuator_delay-storage-rule\", \"lower_reduction_fraction\": 0.9704296516153283, \"upper_reduction_fraction\": 0.9704296516153283}, \"display_max_source_endpoint_gap_K\": 1.085881222117066e-14, \"comfort_only_screen_changes\": 0, \"source_overall_statuses_edited\": false, \"physical_validation\": false, \"new_holdout\": false, \"CSV_endpoint_or_nonapplicable_blank_readbacks\": 20736, \"all_original_functional_bounds_unchanged\": true}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "scripts/analyze_continuous_comfort.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "{\"status\": \"PASS\", \"source_rows\": 1296, \"admitted_building_rows\": 864, \"not_applicable_process_rows\": 432, \"building_intervals\": 20736, \"exact_rational_grouped_readback_predicates\": 17715, \"counts\": {\"legacy_relation\": {\"below_legacy\": 204, \"overlaps_guard\": 660}, \"continuous_comfort_screen\": {\"FAIL\": 204, \"PASS\": 660}, \"legacy_comfort_screen\": {\"FAIL\": 204, \"PASS\": 660}, \"source_status\": {\"feasible\": 574, \"infeasible\": 290}}, \"by_fault\": {\"actuator_delay\": {\"admitted\": 144, \"legacy_relations\": {\"below_legacy\": 52, \"overlaps_guard\": 92}}, \"demand_spike\": {\"admitted\": 144, \"legacy_relations\": {\"below_legacy\": 8, \"overlaps_guard\": 136}}, \"forecast_error\": {\"admitted\": 144, \"legacy_relations\": {\"overlaps_guard\": 144}}, \"map_error\": {\"admitted\": 144, \"legacy_relations\": {\"overlaps_guard\": 144}}, \"nominal\": {\"admitted\": 144, \"legacy_relations\": {\"overlaps_guard\": 144}}, \"sensor_bias\": {\"admitted\": 144, \"legacy_relations\": {\"below_legacy\": 144}}}, \"display_continuous_minus_legacy_range_Kh\": [-0.5696619304066625, 0.0], \"display_largest_fractional_reduction\": {\"run_id\": \"cooling-r1-w3-actuator_delay-storage-rule\", \"lower_reduction_fraction\": 0.9704296516153283, \"upper_reduction_fraction\": 0.9704296516153283}, \"display_max_source_endpoint_gap_K\": 1.085881222117066e-14, \"comfort_only_screen_changes\": 0, \"source_overall_statuses_edited\": false, \"physical_validation\": false, \"new_holdout\": false, \"CSV_endpoint_or_nonapplicable_blank_readbacks\": 20736, \"all_original_functional_bounds_unchanged\": true}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "prior_owner_non_navigation_sha256_bytes_mtime_preserved": 190,
+      "both_frozen_lineages_and_parent_sources_reopened": true,
+      "new_text_files_without_trailing_whitespace": 50
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-comfort-development-checks.json",
+    "original_sha256": "8e2a09d9a99fd305661251bd82aa46ec66541a99634cc6d51279482f5d8f03f4",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/continuous-comfort-v1/tests/unit",
+            "-v"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "test_both_sides_can_be_violated (test_comfort.T2ContinuousComfort.test_both_sides_can_be_violated) ... ok\ntest_boundary_is_zero_measure (test_comfort.T2ContinuousComfort.test_boundary_is_zero_measure) ... ok\ntest_carried_state_matches_single_interval (test_comfort.T2ContinuousComfort.test_carried_state_matches_single_interval) ... ok\ntest_exponential_encloses_independent (test_comfort.T2ContinuousComfort.test_exponential_encloses_independent) ... ok\ntest_exponential_refuses_domain (test_comfort.T2ContinuousComfort.test_exponential_refuses_domain) ... ok\ntest_hot_crossing_symmetry (test_comfort.T2ContinuousComfort.test_hot_crossing_symmetry) ... ok\ntest_independent_analytic_reference (test_comfort.T2ContinuousComfort.test_independent_analytic_reference) ... ok\ntest_initial_enclosure_preserved (test_comfort.T2ContinuousComfort.test_initial_enclosure_preserved) ... ok\ntest_invalid_domain (test_comfort.T2ContinuousComfort.test_invalid_domain) ... ok\ntest_lower_crossing_analytic (test_comfort.T2ContinuousComfort.test_lower_crossing_analytic) ... ok\ntest_no_reset_after_ambient_jump (test_comfort.T2ContinuousComfort.test_no_reset_after_ambient_jump) ... ok\ntest_nonfinite_state_refused (test_comfort.T2ContinuousComfort.test_nonfinite_state_refused) ... ok\ntest_peak_is_not_only_last_endpoint (test_comfort.T2ContinuousComfort.test_peak_is_not_only_last_endpoint) ... ok\ntest_recovery_crosses_before_endpoint (test_comfort.T2ContinuousComfort.test_recovery_crosses_before_endpoint) ... ok\ntest_signed_environmental_ledger (test_comfort.T2ContinuousComfort.test_signed_environmental_ledger) ... ok\ntest_stationary_inside (test_comfort.T2ContinuousComfort.test_stationary_inside) ... ok\ntest_stationary_outside (test_comfort.T2ContinuousComfort.test_stationary_outside) ... ok\ntest_tier (test_comfort.T2ContinuousComfort.test_tier) ... ok\ntest_unoccupied_still_propagates (test_comfort.T2ContinuousComfort.test_unoccupied_still_propagates) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 0.110s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/continuous-comfort-v1/tests/unit",
+            "-v"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "test_both_sides_can_be_violated (test_comfort.T2ContinuousComfort.test_both_sides_can_be_violated) ... ok\ntest_boundary_is_zero_measure (test_comfort.T2ContinuousComfort.test_boundary_is_zero_measure) ... ok\ntest_carried_state_matches_single_interval (test_comfort.T2ContinuousComfort.test_carried_state_matches_single_interval) ... ok\ntest_exponential_encloses_independent (test_comfort.T2ContinuousComfort.test_exponential_encloses_independent) ... ok\ntest_exponential_refuses_domain (test_comfort.T2ContinuousComfort.test_exponential_refuses_domain) ... ok\ntest_hot_crossing_symmetry (test_comfort.T2ContinuousComfort.test_hot_crossing_symmetry) ... ok\ntest_independent_analytic_reference (test_comfort.T2ContinuousComfort.test_independent_analytic_reference) ... ok\ntest_initial_enclosure_preserved (test_comfort.T2ContinuousComfort.test_initial_enclosure_preserved) ... ok\ntest_invalid_domain (test_comfort.T2ContinuousComfort.test_invalid_domain) ... ok\ntest_lower_crossing_analytic (test_comfort.T2ContinuousComfort.test_lower_crossing_analytic) ... ok\ntest_no_reset_after_ambient_jump (test_comfort.T2ContinuousComfort.test_no_reset_after_ambient_jump) ... ok\ntest_nonfinite_state_refused (test_comfort.T2ContinuousComfort.test_nonfinite_state_refused) ... ok\ntest_peak_is_not_only_last_endpoint (test_comfort.T2ContinuousComfort.test_peak_is_not_only_last_endpoint) ... ok\ntest_recovery_crosses_before_endpoint (test_comfort.T2ContinuousComfort.test_recovery_crosses_before_endpoint) ... ok\ntest_signed_environmental_ledger (test_comfort.T2ContinuousComfort.test_signed_environmental_ledger) ... ok\ntest_stationary_inside (test_comfort.T2ContinuousComfort.test_stationary_inside) ... ok\ntest_stationary_outside (test_comfort.T2ContinuousComfort.test_stationary_outside) ... ok\ntest_tier (test_comfort.T2ContinuousComfort.test_tier) ... ok\ntest_unoccupied_still_propagates (test_comfort.T2ContinuousComfort.test_unoccupied_still_propagates) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 0.109s\n\nOK\n"
+        }
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-comfort-first-audit-command.json",
+    "original_sha256": "56b7b8c6e787cf2a1faf3d51499e2b2807ed12d8012dee1c82406072b1de2126",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/continuous-comfort-v1/study.py",
+        "audit",
+        "--freeze-sha256",
+        "0a9d46c3ba8ac564f92bc0a3f60aec06378507b06e45118310d89f4a0f6c47dc",
+        "--study-sha256",
+        "1ee5b9f73d2241a49722096559ca7adc28a8b9d1285368ba5bb9624471b3862c"
+      ],
+      "started_at": "2026-11-18T15:21:42.790036+00:00",
+      "finished_at": "2026-11-18T15:21:48.454302+00:00",
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"90f670213f516e7eea859e8784d477591f5b0250048f0343e56c15ca0fb33043\"}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-comfort-first-capture-command.json",
+    "original_sha256": "1ab4aed0a6af515d34b1749b6320734f39cb72a9f2ba6dc1eca28f1c0fffa25b",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/continuous-comfort-v1/study.py",
+        "capture",
+        "--freeze-sha256",
+        "0a9d46c3ba8ac564f92bc0a3f60aec06378507b06e45118310d89f4a0f6c47dc"
+      ],
+      "started_at": "2026-11-18T15:20:50.209985+00:00",
+      "finished_at": "2026-11-18T15:20:54.537159+00:00",
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"1ee5b9f73d2241a49722096559ca7adc28a8b9d1285368ba5bb9624471b3862c\"}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-comfort-native-checks.json",
+    "original_sha256": "823e5e90332b7c82fb98902af79b813a0b626380e84aed877838a49072a306b3",
+    "content": {
+      "status": "FAIL",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.081s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,verify;print(json.dumps(verify.verify()))"
+          ],
+          "returncode": 0,
+          "stdout": "{\"verified_rows\": 1296, \"verified_intervals\": 31104, \"maximum_normalized_decimal_residual\": 9.85e-16, \"exact_replay\": true, \"feasibility_envelopes\": 3, \"higher_order_step_size_max_error_c\": 0.00030661927232245034, \"status_counts\": {\"feasible\": 862, \"infeasible\": 434}, \"timing_diagnostic_s\": {\"rule\": {\"count\": 648, \"median\": 0.0004186040023341775, \"minimum\": 0.0003149999974993989, \"maximum\": 0.0014252500113798305, \"sum\": 0.27807649604801554}, \"predictive\": {\"count\": 648, \"median\": 0.001740145504300017, \"minimum\": 0.00031454100098926574, \"maximum\": 0.015661707991966978, \"sum\": 1.8220368859765586}}, \"verification_wall_s\": 6.097342958004447, \"verification_cpu_s\": 6.040285, \"provider_calls\": 0, \"purchased_spend_eur\": 0, \"empirical_validation\": false, \"fresh_installation\": false, \"hosted_ci\": false}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "pilot",
+            "--replay"
+          ],
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/thermal-efficiency/scripts/study.py\", line 97, in <module>\n    execute(args.stage, args.replay)\n  File \"{workspace}/thermal-efficiency/scripts/study.py\", line 45, in execute\n    protocol, freeze = frozen(stage)\n                       ^^^^^^^^^^^^^\n  File \"{workspace}/thermal-efficiency/scripts/study.py\", line 38, in frozen\n    raise ValueError(\"protocol/source changed after freeze; preserve outcomes and register a new version\")\nValueError: protocol/source changed after freeze; preserve outcomes and register a new version\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "main",
+            "--replay"
+          ],
+          "returncode": 0,
+          "stdout": "{\"stage\": \"main\", \"mode\": \"replay\", \"rows\": 1296, \"feasible\": 862, \"infeasible\": 434, \"errors\": 0}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/report.py",
+            "--replay"
+          ],
+          "returncode": 0,
+          "stdout": "{\"comparisons\": 30, \"report_mode\": \"replay\"}\n",
+          "stderr": ""
+        }
+      ],
+      "native_verifier_invocation": "Called verify.verify() directly because its CLI overwrites the frozen first verification receipt. Same verification function; new receipt only.",
+      "source_export_or_fresh_installation": "NOT_EXECUTED_storage_guard_failed"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-comfort-v1.0.1-development-checks.json",
+    "original_sha256": "418d110c53a732a70e462a7f561c050c5dec8b7a11b9fc00e7329b236172ba9c",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/continuous-comfort-v1.0.1/tests/unit",
+            "-v"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "test_negative_box (test_gap.T2GapControls.test_negative_box) ... ok\ntest_positive_box_under_hostile_context (test_gap.T2GapControls.test_positive_box_under_hostile_context) ... ok\ntest_unordered_refused (test_gap.T2GapControls.test_unordered_refused) ... ok\ntest_zero_crossing_box (test_gap.T2GapControls.test_zero_crossing_box) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/continuous-comfort-v1.0.1/tests/unit",
+            "-v"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "test_negative_box (test_gap.T2GapControls.test_negative_box) ... ok\ntest_positive_box_under_hostile_context (test_gap.T2GapControls.test_positive_box_under_hostile_context) ... ok\ntest_unordered_refused (test_gap.T2GapControls.test_unordered_refused) ... ok\ntest_zero_crossing_box (test_gap.T2GapControls.test_zero_crossing_box) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n"
+        }
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-comfort-v1.0.1-first-audit-command.json",
+    "original_sha256": "478fc5f46759de5bca1b84c116a8e5529ee1acdc15ef9d0bd56147771ef3d960",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/continuous-comfort-v1.0.1/study.py",
+        "audit",
+        "--freeze-sha256",
+        "27f91c19a52078cd0c4dfd6219bbc042425b7aa1098841fcc4a2f9dfa81c80b1",
+        "--study-sha256",
+        "6548efd120ca9fed9be6eedfc918560e8eec5428bb053f2edb798fbf9c08f49a"
+      ],
+      "started_at": "2026-11-18T15:24:46.711315+00:00",
+      "finished_at": "2026-11-18T15:24:51.908038+00:00",
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"05dd37ce6da79077f1f5599453dbab9842a95413fc2391fab8e15a1758ed0323\"}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-comfort-v1.0.1-first-capture-command.json",
+    "original_sha256": "ef729374655dab12c764c6322a76dea8a2b3d041d9fe34f60e104d8d02a14509",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/continuous-comfort-v1.0.1/study.py",
+        "capture",
+        "--freeze-sha256",
+        "27f91c19a52078cd0c4dfd6219bbc042425b7aa1098841fcc4a2f9dfa81c80b1"
+      ],
+      "started_at": "2026-11-18T15:24:42.787660+00:00",
+      "finished_at": "2026-11-18T15:24:46.710246+00:00",
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"6548efd120ca9fed9be6eedfc918560e8eec5428bb053f2edb798fbf9c08f49a\"}\n",
+      "stderr": ""
+    }
+  }
+]

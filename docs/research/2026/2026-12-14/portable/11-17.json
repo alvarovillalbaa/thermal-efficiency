@@ -1,0 +1,208 @@
+[
+  {
+    "source": "docs/results/2026/11-17/causal-zone-independent-authored-checks.json",
+    "original_sha256": "389242d6714d38ef7acfa509978cdf327a88c920c07f169b019ee08e51510683",
+    "content": {
+      "checker_sha256": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+      "core_sha256": "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16",
+      "development_history": {
+        "correction": "Own110exp endpoints retained as exact Fractions until final endpoint conversion; independent admissible-heat enclosure containment and general structural point-off boundary; no numerical gate relaxation.",
+        "initial_fixed_harness_run": {
+          "comparisons": 2805,
+          "retention": "preceding tool-command stdout in conversation; the3.12 run below is the bounded persisted repetition",
+          "runtime": "3.12",
+          "status": "PASS"
+        },
+        "peer_findings": "Peer reported wrong-stage boundary rejection and observed narrowed-obligation false acceptance against b54; peer owns exact independent receipt. No claim of an observed old valid-wide failure.",
+        "prior_checker_sha256": "b54b20d61cf24bc84fb09bf68e6c3af56764cd20cffb39d89553e51d1afbae26",
+        "prior_component_adapter_passes": {
+          "comparisons": 2632,
+          "runtimes": [
+            "3.12",
+            "3.11"
+          ],
+          "source_harness_location": "exact inline command in conversation; no standalone old source snapshot retained"
+        }
+      },
+      "harness_path": "docs/results/2026/11-17/causal-zone-independent-authored-checks.py",
+      "harness_sha256": "cb210e98db8b16c776fc5292f9c95e62dd53b8d943b0182a04beb7613f33e684",
+      "recorded_at_utc": "2026-11-17T04:19:46.980278+00:00",
+      "registered_case_solves": 0,
+      "registered_matrix_read": false,
+      "runs": [
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.12",
+            "-B",
+            "docs/results/2026/11-17/causal-zone-independent-authored-checks.py",
+            "--expected-checker-sha256",
+            "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+            "--expected-core-sha256",
+            "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16"
+          ],
+          "cwd": "{workspace}/thermal-efficiency",
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"authored_fixture_groups\": [\"constant\", \"structural-off\", \"box\", \"transient-cumulative-two-command\", \"valid-wide-boundary-and-two-narrowed-obligation-tampers\"], \"checker_sha256\": \"2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12\", \"comparisons\": 2805, \"core_sha256\": \"d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16\", \"expected_tamper_refusals\": [{\"reason\": \"independent inward admissible heat containment\", \"widened_endpoint\": false}, {\"reason\": \"independent inward admissible heat containment\", \"widened_endpoint\": true}], \"harness_sha256\": \"cb210e98db8b16c776fc5292f9c95e62dd53b8d943b0182a04beb7613f33e684\", \"independent_checker_primary_import\": false, \"maximum_absolute_numeric_difference\": \"2.0100166666388889550262896829572166226045504251520408917721428473115951856628258000000000000000000000000000000E-59\", \"outer_harness_primary_import\": \"authored input/output generation only\", \"registered_case_solves\": 0, \"registered_matrix_read\": false, \"status\": \"PASS\"}\n",
+          "stdout_sha256": "c37bcffcadba6e0b93d32e31c9e6f29596710ed08f66f611ffd6e5a79aee6583"
+        },
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.11",
+            "-B",
+            "docs/results/2026/11-17/causal-zone-independent-authored-checks.py",
+            "--expected-checker-sha256",
+            "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+            "--expected-core-sha256",
+            "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16"
+          ],
+          "cwd": "{workspace}/thermal-efficiency",
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"authored_fixture_groups\": [\"constant\", \"structural-off\", \"box\", \"transient-cumulative-two-command\", \"valid-wide-boundary-and-two-narrowed-obligation-tampers\"], \"checker_sha256\": \"2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12\", \"comparisons\": 2805, \"core_sha256\": \"d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16\", \"expected_tamper_refusals\": [{\"reason\": \"independent inward admissible heat containment\", \"widened_endpoint\": false}, {\"reason\": \"independent inward admissible heat containment\", \"widened_endpoint\": true}], \"harness_sha256\": \"cb210e98db8b16c776fc5292f9c95e62dd53b8d943b0182a04beb7613f33e684\", \"independent_checker_primary_import\": false, \"maximum_absolute_numeric_difference\": \"2.0100166666388889550262896829572166226045504251520408917721428473115951856628258000000000000000000000000000000E-59\", \"outer_harness_primary_import\": \"authored input/output generation only\", \"registered_case_solves\": 0, \"registered_matrix_read\": false, \"status\": \"PASS\"}\n",
+          "stdout_sha256": "c37bcffcadba6e0b93d32e31c9e6f29596710ed08f66f611ffd6e5a79aee6583"
+        }
+      ],
+      "schema": "en04-causal-zone-independent-authored-checks/1.0.0",
+      "scope": "Exposed authored two-quarter software fixtures and component tamper regressions only; no registered matrix read or six-case main solve. Outer harness imports primary solely for authored output generation; checker imports no primary. Reported maximum includes expected negative probe comparisons.",
+      "status": "PASS",
+      "stdout_bytes_identical": true
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/causal-zone-independent-execution.json",
+    "original_sha256": "2039e8ec229f7cd214929dcfd59f7fd377ee907f990f190c411d50b0c8024482",
+    "content": {
+      "checker_source_sha256": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+      "compressed_study_sha256": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+      "first_capture_and_development_records": {
+        "causal-zone-independent-authored-checks.json": {
+          "bytes": 5382,
+          "sha256": "389242d6714d38ef7acfa509978cdf327a88c920c07f169b019ee08e51510683"
+        },
+        "causal-zone-independent-first-command.json": {
+          "bytes": 1373,
+          "sha256": "654541a7873aece6411d43e7725d25b405247ce87c2f9cb905ea666035c89809"
+        },
+        "causal-zone-prefreeze-peer-review.json": {
+          "bytes": 8368,
+          "sha256": "3aa816add5a125a911f92b8ea2b0fc1d3b98a6d9d45022bc49c460e1c8e812cd"
+        }
+      },
+      "freeze_sha256": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+      "independent_report": {
+        "bytes": 169868,
+        "path": "successors/causal-zone-envelope-v1/results/independent.json",
+        "sha256": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3"
+      },
+      "readonly_checks": [
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.12",
+            "-B",
+            "independent_check.py",
+            "--check",
+            "--freeze-sha256",
+            "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+            "--study-sha256",
+            "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b"
+          ],
+          "cwd": "{workspace}/thermal-efficiency/successors/causal-zone-envelope-v1",
+          "elapsed_s": 6.6061574580089655,
+          "exit_code": 0,
+          "finished_at_utc": "2026-11-17T04:24:46.935901+00:00",
+          "first_report_unchanged": true,
+          "started_at_utc": "2026-11-17T04:24:40.329649+00:00",
+          "stderr": "",
+          "stdout_bytes": 169868,
+          "stdout_equals_retained_report": true,
+          "stdout_sha256": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3"
+        },
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.11",
+            "-B",
+            "independent_check.py",
+            "--check",
+            "--freeze-sha256",
+            "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+            "--study-sha256",
+            "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b"
+          ],
+          "cwd": "{workspace}/thermal-efficiency/successors/causal-zone-envelope-v1",
+          "elapsed_s": 7.443601040984504,
+          "exit_code": 0,
+          "finished_at_utc": "2026-11-17T04:24:54.379817+00:00",
+          "first_report_unchanged": true,
+          "started_at_utc": "2026-11-17T04:24:46.936166+00:00",
+          "stderr": "",
+          "stdout_bytes": 169868,
+          "stdout_equals_retained_report": true,
+          "stdout_sha256": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3"
+        }
+      ],
+      "recorded_at_utc": "2026-11-17T04:24:54.381797+00:00",
+      "schema": "en04-causal-zone-independent-execution/1.0.0",
+      "scope": {
+        "first_independent_capture_count": 1,
+        "frozen_source_edited": false,
+        "new_measurements": 0,
+        "physical_validation": false,
+        "primary_model_reexecuted": false,
+        "readonly_check_count": 2
+      },
+      "status": "PASS",
+      "stdout_retention": "Both exact check outputs equal the unchanged retained first report; the receipt binds that one artifact instead of duplicating it.",
+      "verification_summary": {
+        "all_primary_decisions_and_executions_resolved": true,
+        "arithmetic_reconstruction_pass": true,
+        "comparison_count": 358199,
+        "errors": [],
+        "maximum_absolute_numeric_difference": "4.6280118409070456467094257062492786801368508934811435295507632647370479189109173958877656142444328654533547400E-76",
+        "retained_case_count": 6,
+        "retained_pair_count": 24,
+        "retained_slot_count": 48,
+        "status": "passed"
+      }
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/causal-zone-independent-first-command.json",
+    "original_sha256": "654541a7873aece6411d43e7725d25b405247ce87c2f9cb905ea666035c89809",
+    "content": {
+      "command": [
+        "PYTHONDONTWRITEBYTECODE=1",
+        "python3.12",
+        "-B",
+        "independent_check.py",
+        "--capture",
+        "--freeze-sha256",
+        "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+        "--study-sha256",
+        "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b"
+      ],
+      "cwd": "{workspace}/thermal-efficiency/successors/causal-zone-envelope-v1",
+      "elapsed_s": 6.5638308330089785,
+      "exit_code": 0,
+      "finished_at_utc": "2026-11-17T04:23:39.286408+00:00",
+      "freeze_sha256": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+      "mode": "first_capture",
+      "primary_model_reexecuted": false,
+      "report_bytes": 169868,
+      "report_path": "successors/causal-zone-envelope-v1/results/independent.json",
+      "report_sha256": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+      "schema": "en04-causal-zone-independent-command/1.0.0",
+      "started_at_utc": "2026-11-17T04:23:32.722480+00:00",
+      "stderr": "",
+      "stdout_bytes": 169868,
+      "stdout_equals_retained_report": true,
+      "stdout_retention": "Exact stdout is retained as the first independent report when stdout_equals_retained_report is true.",
+      "stdout_sha256": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+      "study_sha256": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b"
+    }
+  }
+]
