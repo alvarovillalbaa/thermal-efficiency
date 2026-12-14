@@ -1,0 +1,65 @@
+{
+  "study": "en04/nist-room-radiant-risk/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "a3b3a1d01bf1954744b1a6bbe682e0c31e80d844ddcbab9f6cf2bfca7b4c4777",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "trigger_receipt_sha256": "08ba6063ac10b0f12e6f0efd52400fa572b4ddf218959fb52e77901721817668",
+    "shared_receipt_sha256": "c4bc0d0639b208698ac6968e6f3532a365bdad8fd2a388a473f66eccefdaa68c",
+    "physical_buildings": 1,
+    "test_issues": {"year1": 3437, "year2": 3232},
+    "rooms": ["living_room", "master_bedroom"],
+    "utc_alignments_per_year": 2
+  },
+  "primary": {
+    "selected_card": "depth3/tail1000",
+    "fit_complete_blocks_pooled": 478,
+    "fit_distinct_issues": 479,
+    "validation_issues_by_alignment": [268, 267],
+    "validation_cards_meeting_all_margins": 0,
+    "requests_per_two_hour_block": 1,
+    "margins_mK": {"MAE": 10, "p95": 20},
+    "worst_test_penalties_mK_rounded": {"MAE": 15.119, "p95": 49.792},
+    "worst_p95_penalty_mK_by_year": {
+      "year1": {"previous_trigger": 35.955, "selected": 24.689},
+      "year2": {"previous_trigger": 38.338, "selected": 49.792}
+    },
+    "test_comparisons_passing": 2,
+    "test_comparisons_total": 8,
+    "criterion_met": false
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "selection_written_before_test_scoring": true,
+    "exact_matched_issue_tape_hourly_driver_and_fixed_phase_controls": true,
+    "independently_reconstructed_candidate_ranks": 10,
+    "independently_scored_test_calendars": 4,
+    "independently_scored_room_calendar_comparisons": 8,
+    "focused_unit_tests_per_python": 4,
+    "owner_native_unit_tests": 22,
+    "owner_native_verifier": {
+      "replayed_main_rows": 1296,
+      "independently_accounted_intervals": 31104,
+      "maximum_normalized_decimal_residual": 9.85e-16,
+      "feasibility_envelopes": 3
+    },
+    "gitless": {
+      "exact_capture_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "read_set_files": 162,
+      "read_set_bytes": 24399375,
+      "denial_probes": ["socket creation", "DNS", "original workspace reads", "file writes", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "edited tree source", "edited selection", "edited study"]
+    }
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-risk-v1/freeze.json": "a3b3a1d01bf1954744b1a6bbe682e0c31e80d844ddcbab9f6cf2bfca7b4c4777",
+    "successors/nist-room-radiant-risk-v1/results/audit.json": "bae04805da560ee5e6f98379eb3698167a2a2a4b2b46fc4f4b81b9b9b53568e9",
+    "successors/nist-room-radiant-risk-v1/results/calibration.json": "6eb6ca55e92f7f353d536738f5902957c4b5d5c5e5a55a0f34064b6951264732",
+    "successors/nist-room-radiant-risk-v1/results/export-read-set.json": "d245e819438a01bf9496414d5d4a6469d622e2b1d18e2ed77ad05a5bdcd2fd63",
+    "successors/nist-room-radiant-risk-v1/results/first-attempt.json": "79613a45ebc981d0f6430de3fa9e5dc35aeb408b238e22136df57922feb5b10d",
+    "successors/nist-room-radiant-risk-v1/results/study.json": "8cb57941891d643d7994f8944004f03948fb15ededd53b49727f33c9fc761ac9",
+    "docs/results/2026/11-27/nist-room-radiant-risk-findings.md": "8fc69654e19c31e645622ab8957727751d8b181e31b8a52083111515b4223479"
+  },
+  "limitations": "Retrospective reuse of prior test cohorts from one NIST house. Policy selection is chronological within the schedule study. Independent buildings, actual telemetry release timing, physical polling cost and closed-loop service remain unverified."
+}

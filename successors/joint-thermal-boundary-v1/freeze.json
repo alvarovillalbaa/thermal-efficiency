@@ -1,0 +1,8 @@
+{
+  "before_targeted_refinement": true,
+  "files_sha256": {
+    "protocol.json": "6a4dec1a007ec298056937ef44353d1f80ea9b2b92afcc5aadc148c4d2641e11",
+    "run.py": "8179586378c69d833d9570e2a72687d6bef235a50df541dd91da209d97df6b40"
+  },
+  "version": "en04/joint-thermal-boundary/1.0.0"
+}

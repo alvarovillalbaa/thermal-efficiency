@@ -1,0 +1,10 @@
+{
+  "source_inputs": "successors/compressor-cycle-v1/inputs.json",
+  "source_study": "successors/compressor-cycle-v1/results/study.json",
+  "outdoor_amplitude_K": ["0", "1", "3", "5"],
+  "weather_period_h": "24",
+  "phase_rad": "Unknown, unrestricted; fixed phase for each realization.",
+  "forcing": "Ta(t)=source mean Ta+A*cos(2*pi*t/24+phi). This is an authored sensitivity, not recorded weather.",
+  "state": "Unique bounded steady response from the infinite past. No arbitrary initial error or real warm-up is admitted.",
+  "electrical_model": "Not evaluated: instantaneous outdoor variation would require a supported time-varying COP/transient model."
+}

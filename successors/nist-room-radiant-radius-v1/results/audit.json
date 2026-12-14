@@ -1,0 +1,41 @@
+{
+  "best_witness": {
+    "extra_reads": 138,
+    "slack": [
+      750,
+      0,
+      276,
+      15
+    ]
+  },
+  "candidate_issues": 1615,
+  "count_certificates": [
+    {
+      "cap": 138,
+      "extra_reads": 138,
+      "slack": [
+        750,
+        0,
+        276,
+        15
+      ]
+    },
+    {
+      "cap": 137,
+      "excluded_leaves": 1997
+    }
+  ],
+  "inherited_radius_excluded_leaves": 15834,
+  "probe": {
+    "extra_reads": 139,
+    "slack": [
+      1024,
+      0,
+      4680,
+      15
+    ]
+  },
+  "scored_issues": 3232,
+  "status": "PASS",
+  "study_sha256": "5c78c08b92144a2eec465a0af78701385f06f96a0c6a89434a78c8b4b1a07f49"
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "version": "en04/nist-room-forcing/1.0.0",
+  "execution_version": "en04/nist-room-forcing/1.0.1",
+  "design_freeze_sha256": "b94b056a99d2a21a8471ca8991b4f8ad7c4c7848a31071b29c2ac7aa1dbbd31b",
+  "execution_freeze_sha256": "04a712de9e1308eb0d2563d919c8077a8008a43e7eb0cfc0ce38ecd84a75bbc5",
+  "scientific_sha256": "f1b29fb47330e5dbe15884a415c1d5da53a713467523b9c2ee5800b7548e1012",
+  "parent_owner_receipt_sha256": "6c12001d803d2183fc3ececeec35a1cf3767ef0c684f10794893e38fd771af6a",
+  "first_rational_capture_python_3_12": "PASS",
+  "integer_capture_python_3_11_matches_rational": true,
+  "integer_replay_python_3_12_matches_captures": true,
+  "counts": {
+    "test_windows": 25532,
+    "closed_form_endpoint_checks": 153192,
+    "independently_checked_persistence_and_direct_endpoints": 51064,
+    "trailing_profile_slots": 152560,
+    "origin_fallback_slots": 0,
+    "training_windows": 8434,
+    "independently_decoded_room_edges": 17176,
+    "independently_checked_driver_grid_losses": 36,
+    "independent_clock_profile_checks": 17474,
+    "signed_error_additivity_summaries": 24
+  },
+  "native_unit_tests_passed": 22,
+  "focused_unit_tests_passed": 7,
+  "native_verifier": {
+    "verified_rows": 1296,
+    "verified_intervals": 31104,
+    "exact_replay": true,
+    "historical_timing_receipt_restored_to_verified_baseline": true
+  },
+  "git_diff_check": "PASS",
+  "evidence_scope": "Chronological, previously exposed Year 1 NIST room forecasts and measured-driver diagnostics. Findings are conditional on origin aggregate availability and the recorded controller."
+}

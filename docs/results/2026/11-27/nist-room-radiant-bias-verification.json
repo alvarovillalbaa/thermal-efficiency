@@ -1,0 +1,129 @@
+{
+  "study": "nist-room-radiant-bias-v1",
+  "status": "PASS",
+  "freeze_sha256": "c932c352e4fa5c64ce90c8236bb72a7332770d7b46aad9395290714da168b134",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "calendar": "year2/0",
+    "issue_sha256": "fdc0361550dbf327b8a61f0d2526bef7d02ebb83e2bdd92847a630b510fb4098",
+    "parent_receipt": "docs/results/2026/11-27/nist-room-radiant-radius-verification.json",
+    "parent_receipt_sha256": "68372bbc8ade9c56d7f2bb09c286586743e67aac8a583c2c6928bce78b92d0d7",
+    "parent_study_sha256": "5c78c08b92144a2eec465a0af78701385f06f96a0c6a89434a78c8b4b1a07f49"
+  },
+  "primary": {
+    "scored_issues": 3232,
+    "schedules": {
+      "archived_18h": {
+        "spacing_h": 18,
+        "added_reads": 146,
+        "fixed_independent_radius_uK": 77,
+        "fixed_constant_bias_radius_uK": 1201,
+        "limiting_room": "living_room",
+        "first_failing_bias_uK": -1202,
+        "failing_sum_and_count_slack": [
+          125243,
+          -1
+        ]
+      },
+      "archived_19h": {
+        "spacing_h": 19,
+        "added_reads": 140,
+        "fixed_independent_radius_uK": 0,
+        "fixed_constant_bias_radius_uK": 3,
+        "limiting_room": "living_room",
+        "first_failing_bias_uK": 4,
+        "failing_sum_and_count_slack": [
+          -6,
+          0
+        ]
+      },
+      "radius5_138_reads": {
+        "spacing_h": 19,
+        "added_reads": 138,
+        "fixed_independent_radius_uK": 5,
+        "fixed_constant_bias_radius_uK": 358,
+        "limiting_room": "living_room",
+        "first_failing_bias_uK": 359,
+        "failing_sum_and_count_slack": [
+          -5,
+          1
+        ]
+      },
+      "radius5_139_reads": {
+        "spacing_h": 19,
+        "added_reads": 139,
+        "fixed_independent_radius_uK": 5,
+        "fixed_constant_bias_radius_uK": 381,
+        "limiting_room": "living_room",
+        "first_failing_bias_uK": 382,
+        "failing_sum_and_count_slack": [
+          -16,
+          1
+        ]
+      }
+    },
+    "tested_maximum_magnitude_per_room_uK": 100000
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "literal_forecast_audit": {
+      "fixed_schedules_checked": 4,
+      "literal_forecast_offset_panels": 1059,
+      "passing_intervals_checked": 776,
+      "scored_issues": 3232,
+      "signed_room_limits_checked": 16,
+      "status": "PASS",
+      "study_sha256": "d2a568d32a2831536496bd64ddc7ffe9d50e25979b61a4e6a71b06d94d507b64"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 256,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 25069481,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "missing passing bias"
+      ]
+    },
+    "native_unit_tests": 22,
+    "native_verified_rows": 1296,
+    "native_decimal_intervals": 31104,
+    "native_maximum_normalized_decimal_residual": 9.85e-16,
+    "native_exact_replay": true,
+    "native_feasibility_envelopes": 3,
+    "native_verifier_read_only": true,
+    "native_fnd01_envelopes": 26,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_rejections": 3,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-bias-v1/freeze.json": "c932c352e4fa5c64ce90c8236bb72a7332770d7b46aad9395290714da168b134",
+    "successors/nist-room-radiant-bias-v1/results/first-attempt.json": "c7c83f31d7ba1b1ee37ecabe60c430b37791b8723b3729695e8fcf26d1da5a8e",
+    "successors/nist-room-radiant-bias-v1/results/study.json": "d2a568d32a2831536496bd64ddc7ffe9d50e25979b61a4e6a71b06d94d507b64",
+    "successors/nist-room-radiant-bias-v1/results/audit.json": "113f5f31e248fe9afb963614573c248faf16743042856c680f0426f38686670e",
+    "successors/nist-room-radiant-bias-v1/results/export-manifest.json": "c4f8b8d25028e7a5323a62e900c693a05bf1217a2531fa071d22731ad355b13e",
+    "docs/results/2026/11-27/nist-room-radiant-bias-findings.md": "da1f2082399e6695105650762eac6584d11e382e20aafc5da4aff3bec7fe322e"
+  },
+  "evidence_boundary": "Fixed hindsight schedules, discrete post-screening per-room offset, nominal comparator and frozen one-hour forecasts. No optimization across other schedules under common bias, and no instrument calibration or prospective operating result."
+}

@@ -1,0 +1,65 @@
+{
+  "source": "NIST Net-Zero Energy Residential Test Facility Instrumented Data, Year 2",
+  "doi": "10.18434/T46W2X",
+  "catalogue": "https://pages.nist.gov/netzero/data.html",
+  "transport": "Verified TLS with curl, bounded per-body transfer; recorded actual received object length and matching ETag MD5.",
+  "identity": "Actual body hashes differ from the index and the HTTP custom checksum fields. The recorded SHA-256 pins identify the specific objects used.",
+  "bodies": {
+    "indoor": {
+      "url": "https://s3.amazonaws.com/nist-netzero/2015-data-files/IndEnv-hour.csv",
+      "owner_path": "successors/nist-room-transfer-v1/raw/IndEnv-hour.csv",
+      "http_status": 200,
+      "http_bytes": 6092301,
+      "etag_md5": "22919742f9bb948955065ac491c417c6",
+      "sha256": "3143c0f470b12c94e71f628d72e4fad9f761e92f81f043737e0c920c09728a2e",
+      "index_bytes": 5393564,
+      "advertised_sha256": "0ed2e308a6d574716136418aa9d1fe99e21976febc0942dff0e59e33cfd67c5f",
+      "advertised_md5": "36658ac283fed8459ae1b298057b5d6f",
+      "http_date": "Wed, 25 Nov 2026 12:51:37 GMT",
+      "last_modified": "Mon, 18 May 2020 19:41:23 GMT",
+      "reused_existing_exact_body": false
+    },
+    "outdoor": {
+      "url": "https://s3.amazonaws.com/nist-netzero/2015-data-files/OutEnv-hour.csv",
+      "owner_path": "successors/nist-room-transfer-v1/raw/OutEnv-hour.csv",
+      "http_status": 200,
+      "http_bytes": 671871,
+      "etag_md5": "ecd73aa63bda189563a41852a197994c",
+      "sha256": "1177186bf4ec2a1635e812f4edaa4fa44fa40c6abf5a9d432ad209d46ede970f",
+      "index_bytes": 553254,
+      "advertised_sha256": "970bf65ee931cec8555bbd7459ce4f11f5ac898d7a48760e2faf8c4c70fd808a",
+      "advertised_md5": "5c0676120251c190b4692b38a6770b74",
+      "http_date": "Wed, 25 Nov 2026 12:51:37 GMT",
+      "last_modified": "Mon, 18 May 2020 19:40:31 GMT",
+      "reused_existing_exact_body": false
+    },
+    "hvac": {
+      "url": "https://s3.amazonaws.com/nist-netzero/2015-data-files/HVAC-hour.csv",
+      "owner_path": "successors/nist-source-body-v1/raw/hvac-y2.csv",
+      "http_status": 200,
+      "http_bytes": 1655750,
+      "etag_md5": "713f83ecbdc3b5684ab0f82af532151a",
+      "sha256": "cb53f339d64d4ac6698342bc563710dc0f82c2b185a0aab0b3ddd76daaf1b20c",
+      "index_bytes": 1400707,
+      "advertised_sha256": "19ab5c957cc09852832e142383bb56c3343acaddef7e687e38415b42a5ac1ef6",
+      "advertised_md5": "c72576255d85192ca5e032617d73015a",
+      "http_date": "Wed, 25 Nov 2026 12:51:36 GMT",
+      "last_modified": "Mon, 18 May 2020 19:39:52 GMT",
+      "reused_existing_exact_body": true
+    },
+    "metadata": {
+      "url": "https://s3.amazonaws.com/nist-netzero/2015-data-files/Metadata-hour.csv",
+      "owner_path": "successors/nist-source-body-v1/raw/metadata-y2.csv",
+      "http_status": 200,
+      "http_bytes": 65632,
+      "etag_md5": "e766a8095bec3c38e0d158ba99a75f85",
+      "sha256": "d960162aa5120397da4f33180066815406ffa8808fbef40bcac3bdd74f89b631",
+      "index_bytes": 69048,
+      "advertised_sha256": "ac271b8c0267e00147c7c11e962c1be4a845be598d7b8a4c44ab62103dafadd4",
+      "advertised_md5": "7959304c9c9c99821ef61743f0280164",
+      "http_date": "Wed, 25 Nov 2026 12:51:49 GMT",
+      "last_modified": "Mon, 18 May 2020 19:40:43 GMT",
+      "reused_existing_exact_body": true
+    }
+  }
+}

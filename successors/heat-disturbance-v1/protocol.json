@@ -1,0 +1,33 @@
+{
+  "version":"en04/heat-disturbance/1.0.0",
+  "question":"What supremal arbitrary bounded additive net-heat disturbance preserves every original independent initial-band/fixed-weather-phase trajectory for all future times under the unchanged repeated heat tape?",
+  "registration":"Before first complete new matrix. All324source outcomes,27tapes,108weather roles,prior continuous covers,states and failures exposed. No independent confirmation,external preregistration or novelty claim.",
+  "cases":324,
+  "nominal_admitted_cases":22,
+  "nominal_refuted_cases":302,
+  "heat_disturbance_budgets_kw":["0","1/1000","1/100","1/10"],
+  "budget_roles":1296,
+  "radius_width_target_kw":"1/10000",
+  "maximum_cover_depth":24,
+  "maximum_cover_leaves_per_case":65536,
+  "maximum_constructive_cycles":4096,
+  "phase_wall_seconds":1800,
+  "maximum_report_bytes":12582912,
+  "maximum_new_evidence_bytes":25165824,
+  "model":"C*T'=H*(Tout-T)+g+Q*u_F+d(t),with unchanged positive fixed C,H,exact repeated48h heat tape,24h sinusoidal weather with one unknown fixed phase,and each original independent initial band. The disturbance is any measurable net-heat function with|d(t)|<=D in kW,for all future time. It need not repeat,follow a stochastic law or be observed by a controller. Negative disturbance may represent added heat loss;it is not a commanded negative heater output.",
+  "positive_kernel":"For the same initial state,DeltaT(t)=1/C*integral_0^t exp(-(t-s)/tau)*d(s)ds,tau=C/H. Positive convolution gives exact extrema +/-D/H*(1-exp(-t/tau)),attained by the two constant disturbances. Thus arbitrary bounded disturbance comfort is equivalent to comfort of these two extremal constant-input systems;no time-grid or sampled random disturbance stands in for that class.",
+  "all_future_reduction":"For each constant extremal disturbance and fixed phase,T(nF+s)=(1-alpha^n)*Tper_d(s)+alpha^n*Tfirst_d(s). The periodic limit shifts by+/-D/H. Closed comfort is equivalent to first-horizon and periodic-limit comfort. The first-horizon disturbance starts from zero,not a steady temperature offset. For D=0 reuse the exact original all-time status;302old violations refute every larger disturbance class through the admissible zero disturbance.",
+  "supremal_radius":"For each of22nominally admitted cases,the feasible D set is a nonempty closed bounded interval[0,Dstar]. Dstar is the infimum of H*lower/upper nominal phase-envelope margins divided by1-exp(-t/tau),over0<t<=F,and the two periodic-limit margins multiplied by H. Initial t=0 is checked separately. A complete hold-wise binary time cover proves a lower radius;one actual point or periodic endpoint supplies an upper support. Enclose Dstar with absolute width<=1e-4kW,or preserve RADIUS_WIDTH_UNRESOLVED on resource exhaustion.302nominal failures have an empty nonnegative-radius set,not an admitted zero-radius point.",
+  "continuous_certificate":"For each leaf[a,b],the inherited nominal temperature range supplies both margin lowers. Divide H*max(0,minmargin) by1-exp(-b/tau)_lower to get a radius lower for every time in that leaf;clipping to0 uses the independently accepted nominal certificate. Adaptive best-lower refinement evaluates point supports and stores a complete prefix tree for every hold. The final lower also respects the periodic lower. Stop by the declared width or caps;save every case and failure. Primary numerical primitives remain the pinned64bit positive-series/40bit envelope APIs;they are not new observations.",
+  "upper_support_and_probe":"At a finite point,nominal extreme-phase envelope and transient denominator enclose the constant-disturbance threshold. At a periodic endpoint,the steady phase radius gives a limiting threshold. The selected support upper bounds Dstar,without claiming that its upper endpoint itself is excluded. An explicit probe D=upper+radius_width_target is strictly refuted. Periodic supports are converted to finite witnesses by contraction with initial offset0 and one fixed phase;doubling supplies a sufficient cycle count,not a first violation time. Registered budgets above the upper use that same support;budgets at or below the lower are certified;interior bracket budgets remain unresolved.",
+  "audit":"No new primary kernel/study import or adaptive search. Rebuild all7470old finite cover leaves/302old violating points with inherited independent96bit alternating-series/half-angle arithmetic. Reconstruct all2651old periodic endpoints by direct affine propagation. Independently read each new complete time tree,prove the reported lower,contain selected upper support arithmetic,and verify strict constant-disturbance probes and every1296budget classification. Source,Fraction,written ODE and inherited numerical API families remain shared;not a formal program proof or independent physical validation.",
+  "unit_roles":{"temperature":"degC","temperature_difference":"K","capacitance":"kWh/K","conductance":"kW/K","net_heat_disturbance":"kW","time":"h","radius":"kW"},
+  "limits":[
+    "All source cases,tapes,plant coefficients,weather amplitudes and initial bands are authored and reused. Numeric radius width is not metrological uncertainty or measured disturbance tolerance.",
+    "Only additive net-heat disturbance is arbitrary. Fixed C,H,nominal heat tape and fixed weather phase remain;parameter drift,humidity,infiltration physics,defrost,actuator delay and closed-loop control are not identified.",
+    "The result certifies the stated thermal comfort interval,not real equipment service,COP,electricity saving,physical startup/dwell,reliability or a downstream flexibility/electrical offer. Signed net heat is not a new compressor command.",
+    "Upper support bounds a supremal radius;the concrete excluded probe is strictly above that support. No exact numerical Dstar,minimum violation time,measured weather/gain error,independent confirmation or physical operating authority.",
+    "All302old violations,22old certificates,repeat-seam dwell labels,source failures and empirical HOLDs remain unchanged. No measurement,new empirical body,environment,source-tree copy,hardware,publication,native/consumer admission or recovered-laptop merge. Fresh export/install remain storage-gated."
+  ],
+  "failure_policy":"Exclusive first capture/audit. Preserve all324radius outcomes,1296budget roles,unresolveds and failures. Scientific changes after freeze require a successor/deviation."
+}

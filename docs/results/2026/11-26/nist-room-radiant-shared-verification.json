@@ -1,0 +1,70 @@
+{
+  "study": "en04/nist-room-radiant-shared/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "1c409a1a8ab0518406559cf0c2b8825bc77037a19d2d0802a2856ddd1ebb4621",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "trigger_receipt_sha256": "08ba6063ac10b0f12e6f0efd52400fa572b4ddf218959fb52e77901721817668",
+    "building_count": 1,
+    "room_order": ["living_room", "master_bedroom"],
+    "exact_matched_issues": {"year1": 3437, "year2": 3232},
+    "alignments_per_year": 2
+  },
+  "primary": {
+    "both_rooms_meet_both_original_margins_in_all_calendars": true,
+    "smallest_all_calendar_witnessed_grid_factor": "3/4",
+    "largest_refuted_grid_factor": "1/2",
+    "exact_factor_bracket_from_marginal_lower_and_shared_witness_upper": ["12371/20000", "1867/2500"],
+    "exact_bracket_basis": "The lower endpoint is the pinned Year 2 even-alignment living-room marginal p95 excess divided by 20 mK. The upper endpoint is the largest of all normalized penalties in the four exact factor 3/4 schedules. This comparison does not create any new schedule.",
+    "year2_half_margin_refutations": {
+      "even": {"living_room_p95_exceedances_budget": 161, "minimum": 166},
+      "odd": {"both_rooms_sum_absolute_error_budget_uK": 456460293, "minimum": 458059056}
+    },
+    "certificate_count": {"witness": 14, "refuted": 6, "indeterminate": 0}
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_hourly_reference_and_issue_tapes_reproduced": true,
+    "study_replay_python": "3.11.16",
+    "study_read_set_files": 152,
+    "study_read_set_bytes": 24363928,
+    "study_read_set_sha256": "4e42d0f773fa6a57cd9306ba11343517b658eb36927642d0c103b0be8e2bbf60",
+    "byte_exact_study_and_first_attempt": true,
+    "corrected_audit_version": "en04/nist-room-radiant-shared-audit/1.0.1",
+    "corrected_audit_freeze_sha256": "fd13fd67b6d2b59316c11edde539ce60aa799b158adde32bdf45d19f95447362",
+    "corrected_audit_capture_python": "3.12.14",
+    "corrected_audit_replay_python": "3.11.16",
+    "corrected_read_set_files": 160,
+    "corrected_read_set_bytes": 24370427,
+    "corrected_read_set_sha256": "3c57d8d4822a78c89f3ea1e50754ea98d2fb0f43163c58b1199a7d3444034552",
+    "byte_exact_audit_report_and_attempt": true,
+    "independent_block_and_factor_cases": 61835,
+    "read_set_hashes_checked_at_source_and_staging": true,
+    "denial_probes": ["socket creation", "DNS", "original workspace read", "file write", "directory creation"],
+    "isolated_tamper_refusals": ["wrong original freeze pin", "changed shared method", "changed trigger comparison", "changed first attempt", "altered additive budget"],
+    "study_unit_tests_per_python": 5,
+    "corrected_audit_unit_tests_per_python": 2,
+    "owner_units": 22,
+    "workspace_units": 18,
+    "git_diff_check": "PASS",
+    "owner_baseline": {
+      "verified_rows": 1296,
+      "independently_accounted_intervals": 31104,
+      "exact_replay": true,
+      "trajectory_envelopes": 3,
+      "maximum_normalized_decimal_residual": 9.85e-16,
+      "historical_verification_receipt_sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"
+    }
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-shared-v1/freeze.json": "1c409a1a8ab0518406559cf0c2b8825bc77037a19d2d0802a2856ddd1ebb4621",
+    "successors/nist-room-radiant-shared-v1/results/first-attempt.json": "72f900fd424fabf19b4a9f63cf31565b8ce4764f472279d19cd6dd80cf674e71",
+    "successors/nist-room-radiant-shared-v1/results/study.json": "39a6eafd98f41b748dd271bbcc42abcb175b509793412dbe441dca44ca481f32",
+    "successors/nist-room-radiant-shared-v1/results/first-audit-attempt.json": "7ae44e95dce06f4dbcf85fcb2c0781157bf04117910868d97fecab1c2c9735ee",
+    "successors/nist-room-radiant-shared-v1/audit-v1.0.1/freeze.json": "fd13fd67b6d2b59316c11edde539ce60aa799b158adde32bdf45d19f95447362",
+    "successors/nist-room-radiant-shared-v1/audit-v1.0.1/results/first-attempt.json": "8307402502e2313fc08796b51bbcbcdb7a35a682fbe272642a4f1b1d1dfacc91",
+    "successors/nist-room-radiant-shared-v1/audit-v1.0.1/results/audit.json": "cbdfb3105503a92147745df3cd82d59a4d4f56fe61ab15bdef4d26c4269d9748",
+    "docs/results/2026/11-26/nist-room-radiant-shared-findings.md": "0cbe546ec2ab31abf688f6e0c4babb2559215116247d1aa9a270658f345c455d"
+  },
+  "scope": "A shared arrangement exists in hindsight for each retained calendar, under the frozen one-hour forecasts and measured errors. The first audit failure and reader-only correction are retained. Live acquisition decisions, transfer to another building and closed-loop energy effects remain open."
+}

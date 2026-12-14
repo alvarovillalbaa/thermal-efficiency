@@ -1,0 +1,80 @@
+{
+  "study": "en04/nist-room-radiant-innovation/1.0.1",
+  "status": "PASS",
+  "freeze_sha256": "4f3cdaded62f1df866f1f11b4ae33e255b123357c3a4320e8110ecd558463222",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "trigger_receipt_sha256": "08ba6063ac10b0f12e6f0efd52400fa572b4ddf218959fb52e77901721817668",
+    "shared_receipt_sha256": "c4bc0d0639b208698ac6968e6f3532a365bdad8fd2a388a473f66eccefdaa68c",
+    "physical_buildings": 1,
+    "test_issues": {"year1": 3437, "year2": 3232},
+    "rooms": ["living_room", "master_bedroom"],
+    "utc_alignments_per_year": 2
+  },
+  "primary": {
+    "selected_card": "retention:1/2/cap:none",
+    "selected_card_age_limit_h": 4,
+    "margins_mK": {"MAE": 10, "p95": 20},
+    "worst_penalties_mK_display": {
+      "trigger_driver": {"MAE": 15.157, "p95": 38.338},
+      "trigger_selected": {"MAE": 11.090, "p95": 56.025},
+      "trigger_copied_gap": {"MAE": 13.583, "p95": 84.581},
+      "fixed_first_selected": {"MAE": 11.930, "p95": 35.640}
+    },
+    "retrospective_grid_cards": 17,
+    "registered_cards_passing_all_test_limits": 0,
+    "selected_card_meets_test_criterion": false,
+    "exploratory_blend_joint_eligible_weights": [],
+    "blend_affine_mae_exclusions": [
+      {"year": "year1", "phase": "0", "room": "living_room", "support_at_weight": "1/2", "minimum_excess_mK": "2071/49100"},
+      {"year": "year1", "phase": "1", "room": "living_room", "support_at_weight": "1", "minimum_excess_mK": "32596/429625"},
+      {"year": "year1", "phase": "1", "room": "master_bedroom", "support_at_weight": "1/2", "minimum_excess_mK": "779153/3437000"},
+      {"year": "year2", "phase": "0", "room": "living_room", "support_at_weight": "1", "minimum_excess_mK": "948487/3232000"},
+      {"year": "year2", "phase": "1", "room": "living_room", "support_at_weight": "1", "minimum_excess_mK": "315579/646400"}
+    ]
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "causal_calls_only_on_requests": true,
+    "identical_request_schedule_digests_and_inherited_driver_scores": true,
+    "independent_thermal_error_roles": 664412,
+    "independent_test_calendars": 8,
+    "independent_affine_blend_check_issue_roles": 26676,
+    "corrected_method_units_per_python": 5,
+    "owner_unit_tests": 22,
+    "owner_native_read_only_verifier": {
+      "verified_rows": 1296,
+      "independently_accounted_intervals": 31104,
+      "maximum_normalized_decimal_residual": 9.85e-16,
+      "exact_replay": true,
+      "trajectory_envelopes": 3,
+      "historical_receipt_sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"
+    },
+    "gitless": {
+      "replay_and_exploratory_blend_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 174,
+      "logical_bytes": 24466793,
+      "sha256_manifest_sha256": "4dba20049f6689cc48e305a3c41a84ca1802e15a1c2f818b05bbd1362a714693",
+      "original_and_staged_hashes_agree": true,
+      "byte_identical_capture_and_blend": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed first capture marker", "changed shared predecessor", "false selected result"],
+      "staging_retry": "A historical source locator uses the sibling directory name thermal-efficiency. The successful staging preserved that directory name."
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-innovation-v1/freeze.json": "32168ab1505c0c6dc21fa473270f25dd4d505aeb099a54dd122ca71896f1c1c0",
+    "successors/nist-room-radiant-innovation-v1/results/first-attempt.json": "d9c81dc3d6118f32c4bb2268ebdf71426581af0a717148fdedcec01c9bc9ad34",
+    "successors/nist-room-radiant-innovation-v1/results/first-attempt-failure.json": "206221ffd15313e65276a7cce4f168dd0b8acd1b1d2ad2435dd3f39f257924ba",
+    "successors/nist-room-radiant-innovation-v1.0.1/freeze.json": "4f3cdaded62f1df866f1f11b4ae33e255b123357c3a4320e8110ecd558463222",
+    "successors/nist-room-radiant-innovation-v1.0.1/results/first-attempt.json": "38964b1948f638d109cd91998e72c006b1595f2b0ce8e881513d82da4c4ac983",
+    "successors/nist-room-radiant-innovation-v1.0.1/results/calibration.json": "d4743e517bc75f810b2f01e95ddb00c4d96258f8c7a9690ea0cc237c1142f6b1",
+    "successors/nist-room-radiant-innovation-v1.0.1/results/study.json": "bafd0b3081ba765ffff28a6de6b13e5dbe1e0676eca50743ee771db3893d40ec",
+    "successors/nist-room-radiant-innovation-v1.0.1/blend.py": "df954b5a5b7c32144a438156cf2ddbd4f35f5201b803af79aeb4a301b2d3e055",
+    "successors/nist-room-radiant-innovation-v1.0.1/results/blend.json": "059a12acd2a71b09870f65293f48e77f3f9d653538af20ebb244f34e569e178e",
+    "docs/results/2026/11-27/nist-room-radiant-innovation-findings.md": "d8c90f7f1bc9a58fa84072ad1448163b35e7b9255daddbef795b0de5e8453e8a"
+  },
+  "scope": "One-hour room-temperature forecast comparison at fixed shared request times in one NIST house. The first aggregation failure is retained. Predictor selection uses the inherited training period. The continuous final-prediction blend was pinned after the main result. Live telemetry, additional sites and closed-loop energy performance remain open."
+}

@@ -1,0 +1,28 @@
+{
+  "version": "en04/nist-hvac-forecast/1.0.0",
+  "question": "Does the origin supply-to-return air temperature difference improve next-hour forecasts beyond the outdoor gradient and electrical heat-pump power, including when later power crosses the low-power threshold?",
+  "registration": "The three Year 1 hourly bodies are already exposed. Freeze the new models and score strata before fitting or examining the new forecast errors.",
+  "source_files_sha256": {
+    "successors/nist-room-drift-v1.0.1/protocol.json": "3d15818f92749f82a832f37de1e0e3060eaa4f31d073e73e8c515b33dd81cc5b",
+    "successors/nist-room-drift-v1.0.1/freeze.json": "1960d7a28ee88dcf9d762dd4578cdb9d8c083d3284b1fba7c3f8ff7a0e395bc7",
+    "successors/nist-room-drift-v1.0.1/results/study.json": "8e5d49dee48f09ac1b2a6ebea822935941b61df7fbde8a10b3cad786d91be99d",
+    "successors/nist-room-drift-v1.0.1/results/audit.json": "0dcb8cd0d0f0f1481965377531d2c9fd5beedf50349e129ad35366dae5c01a27",
+    "successors/nist-room-drift-v1/run.py": "b11a015da8f0e352f6318b14b28adf214b204db5a40a85b0d6a3704504b202fe",
+    "successors/nist-room-drift-v1/acquisition.json": "1ab06e4a16cca2497941c49c46d0512d29c3756a483c7d1ce69162c703b60718",
+    "docs/results/2026/11-25/nist-room-drift-verification.json": "ae8a9a970fad8c2e43c710c05f6537e99d4901ce730e4db13abd6bf098973621"
+  },
+  "air_columns": ["HVAC_HVACTempReturnAir", "HVAC_HVACTempSupplyAir"],
+  "air_screen_degC": [-40, 130],
+  "power_normalization_W_per_kW": 1000,
+  "features": {
+    "persistence": [],
+    "gradient": ["external_gradient_K"],
+    "electric": ["external_gradient_K", "power_kW"],
+    "air_difference": ["external_gradient_K", "supply_minus_return_K"],
+    "both": ["external_gradient_K", "power_kW", "supply_minus_return_K"]
+  },
+  "admission": "Keep the earlier exact UTC join, July–December 2013 training / January–June 2014 test split, adjacency and indoor/outdoor screens. Require both HVAC electrical channels finite and nonnegative at both labels, together with two finite screened origin duct temperatures. Keep all four electrical-power strata on the same per-room cohort. Never interpret low power as every minute off. No imputation.",
+  "fitting": "Estimate each room separately on the entire matched training set. Persistence predicts zero change. Other arms predict an intercept plus the registered features observed at the origin. The outdoor-gradient slope lies in [0,1], other slopes are free. Choose the constrained least-squares fit with exact rational arithmetic and require full rank. Test on held-out time with no re-fitting. The next power report contributes a retrospective stratum, without entering any estimate.",
+  "metrics": "For each room report error in kelvin, MAE, signed mean error, maximum absolute error and paired wins and losses versus the re-fitted gradient baseline. Keep pooled holdout, month and four origin-to-ending power-regime summaries at the inherited 200 W threshold. Primary endpoints compare MAE for the two models using the duct temperature difference versus the gradient and electrical-only models within each room, leaving every stratum result visible.",
+  "limits": "Supply-minus-return is the sign of an observed duct temperature difference. Without corresponding air mass flow, it is a predictive covariate with no thermal power unit. Hourly averages, mode, prior control action and seasons can covary. No HVAC efficiency, dispatchability, comfort guarantee or change under curtailment is inferred."
+}

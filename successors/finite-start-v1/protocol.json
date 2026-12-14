@@ -1,0 +1,19 @@
+{
+  "version": "en04/finite-start/1.0.0",
+  "question": "Which inherited minimum-period cycles keep the first48h inside comfort for every fixed weather phase and every declared initial temperature?",
+  "registration": "Locally frozen source,inputs,theory,code and authored controls before the first complete matrix. Earlier steady-state outcomes are exposed;no empirical holdout or external preregistration.",
+  "cases": 324,
+  "source_weather_cases": 108,
+  "initial_half_widths": 3,
+  "maximum_cover_depth": 12,
+  "maximum_scheduled_holds": 4096,
+  "maximum_report_bytes": 4194304,
+  "phase_wall_seconds": 240,
+  "certificate": "Use continuous hold-wise monotone nominal temperature ranges plus a rational enclosure of the exact finite-start sinusoidal norm. A complete prefix-tree partition of every hold certifies all times;one strictly violating point norm proves existence of a fixed phase and initial endpoint violating comfort. Failed subdivision without either proof stays UNRESOLVED.",
+  "arithmetic": "Primary exact rational positive degree20exp sum at x/16,geometric tail and four outward squarings;Machin pi,degree46cos with Lagrange remainder,integer-square-root bounds. Functions round outward at64bits;phase-envelope certificates at40bits. Audit uses even/odd degree40/41negative exp at x/8 and three squarings,another pi identity,sin-half-angle expansion and independent hold maps.",
+  "failure_policy": "All324cases remain. CERTIFIED_ALL_PHASES applies only to the fixed Lmin schedule and finite48h horizon;VIOLATION_WITNESS means some initial endpoint/phase fails,not that every phase fails. UNRESOLVED is not physical refusal. Preserve first outputs and prior freezes;scientific changes after outcomes require a successor/deviation.",
+  "limits": "No all-time steady initialization,period optimization,irregular feedback,sensor/noise calibration,measured warm-up,time-varying COP,electrical savings,terminal-inventory matching,downstream offer admission or physical operating authority. Initial bands are authored stress sets,not measured distributions or confidence bounds.",
+  "physical_validation": false,
+  "new_measurements": 0,
+  "operating_authority": "none"
+}

@@ -1,0 +1,26 @@
+{
+  "version": "en04/varying-parameters/1.0.0",
+  "question": "Do the old constant-box comfort verdicts extend to measurable H(t) and time-varying C(t) with a bounded rate of decrease?",
+  "cohort": {"source_cases": 324, "box_roles": 5832},
+  "equation": "C(t) T'(t) = H(t) (Tout(t)-T(t)) + F(t)",
+  "conductance_class": "Any measurable H in the closed source H interval",
+  "capacitance_class": "Right-continuous C in the closed source C interval with exp(Hlo*t/Clo)*(C(t)-Clo) nondecreasing",
+  "control": {
+    "capacitance_kwh_K": ["1", "2"],
+    "conductance_kw_K": "1",
+    "outdoor_c": "0",
+    "equilibrium_c": ["2", "0"],
+    "hold_h": "ln(2)",
+    "initial_c": "2/3",
+    "comfort_c": ["2/3", "4/3"],
+    "smoothing_duration_h": "1/100",
+    "sqrt_bracket_bits": 40
+  },
+  "units": {"temperature": "degC", "temperature_difference": "K", "time": "h", "capacitance": "kWh/K", "conductance": "kW/K", "decay_rate": "1/h"},
+  "limits": [
+    "One-zone response equation with time-varying coefficients, original useful heat and one fixed weather phase per realization.",
+    "Exact transfer needs a cold exterior and the declared bound on capacitance decreases. Conductance may vary measurably inside its box.",
+    "Source verdicts use accepted constant thresholds and finite witnesses. Numerical widths and comfort radii were not reoptimized.",
+    "An externally changing heat capacity in a stored-energy law requires an energy balance of its own. There are no new measurements or physical qualification."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "study": "en04/nist-room-radiant-topup/1.0.0",
+  "risk_receipt_sha256": "1d4c56e91e944bbd2a94950380d71ee068afa182be186137802b3a8fb5a1c67c",
+  "validation_start": "2013-12-21T00:00:00+00:00",
+  "budget_fractions_per_two_hour_block": ["1/40", "1/20", "1/10", "1/5"],
+  "score_thresholds_mK": [0, 25, 50, 100, 200, 400],
+  "hindsight_mae_weights": [[1, 0], [0, 1], [1, 1], [3, 1], [1, 3]],
+  "hindsight_tail_weights_uK": [0, 10000, 50000, 250000, 1000000, 10000000],
+  "primary": "Over additions only to the frozen December tree, bound or solve exactly the minimum number of extra shared requests needed to meet both rooms' original 10 mK MAE and 20 mK p95 allowances. Retain four calendars, exact coordinate lower bounds and archived witness issue timestamps. All original test issues and error arms remain fixed.",
+  "causal": "Compare earliest available-driver additions with absolute room air change and inherited driver-versus-carried-radiant risk. At each missed issue the budget floor uses its current block index. Thresholds use only observable values and previously acquired valid radiant readings. Actual requests, including those yielding no valid sample, count toward the budget. The frozen tree decisions stay unchanged by additions.",
+  "selection": "Choose a score and threshold per budget on the inherited late December validation calendars. Rank by worst signed normalized penalty across both metrics and rooms and alignments, then summed room-alignment MAE, then total extra requests, then first card. Use uniform available-driver priority as the first candidate. Persist selection before tests.",
+  "scope": "Exploratory reuse after the frozen tree's negative result and an initial read-only comparison of single-coordinate improvement bounds. All tests are retrospective challenge cohorts in one NIST house. No unobserved release timing or closed-loop savings inferred."
+}

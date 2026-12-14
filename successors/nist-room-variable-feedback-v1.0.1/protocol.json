@@ -1,0 +1,5 @@
+{
+  "study": "en04/nist-room-variable-feedback/1.0.1",
+  "first_failure_sha256": "4a8bad744f7daf04fd0c230dcf51c1f074061a65a70669ffd7dbb16db287f6a8",
+  "deviation": "Preserve the exact cohort, delay domains, monthly state limit, policy definitions and extrema from 1.0.0. Replace speculative assignment of future receipt indices with branching when each equal-issue-hour group can first observe a report. Discard reports whose release can no longer change admission. Keep the failed first capture."
+}

@@ -1,0 +1,13 @@
+amplitude_K,initial_half_width_K,roles,independent_rectangle_terminal_sign__ALL_NEGATIVE,independent_rectangle_terminal_sign__ALL_POSITIVE,independent_rectangle_terminal_sign__BOTH_SIGNS,independent_rectangle_terminal_sign__BOUNDARY_UNRESOLVED,closing_initial_band_support__ALL_PHASE_INITIALS_IN_BAND,closing_initial_band_support__NO_PHASE_INITIAL_IN_BAND,closing_initial_band_support__SOME_PHASES_ONLY,closing_initial_band_support__BOUNDARY_UNRESOLVED,closing_family_comfort__CERTIFIED_ALL_PHASES,closing_family_comfort__VIOLATION_WITNESS,closing_family_comfort__BOUNDARY_UNRESOLVED,joint_all_phase_family_certified
+0,0,27,19,8,0,0,0,27,0,0,14,13,0,0
+0,1/10,27,15,8,4,0,4,23,0,0,14,13,0,4
+0,1/4,27,8,8,11,0,11,16,0,0,14,13,0,6
+1,0,27,11,8,8,0,0,19,8,0,10,17,0,0
+1,1/10,27,8,8,11,0,0,16,11,0,10,17,0,0
+1,1/4,27,0,5,22,0,4,5,18,0,10,17,0,4
+3,0,27,0,5,22,0,0,5,22,0,0,27,0,0
+3,1/10,27,0,5,22,0,0,5,22,0,0,27,0,0
+3,1/4,27,0,2,25,0,0,2,25,0,0,27,0,0
+5,0,27,0,2,25,0,0,2,25,0,0,27,0,0
+5,1/10,27,0,0,27,0,0,0,27,0,0,27,0,0
+5,1/4,27,0,0,27,0,0,0,27,0,0,27,0,0

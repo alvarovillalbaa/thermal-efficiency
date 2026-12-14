@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "version": "en04/nist-room-latency/1.0.0",
+  "sources": {
+    "archive": "NIST NZERTF Year 1",
+    "url": "https://pages.nist.gov/netzero/data.html",
+    "forcing_freeze_sha256": "b94b056a99d2a21a8471ca8991b4f8ad7c4c7848a31071b29c2ac7aa1dbbd31b",
+    "forcing_result_sha256": "f1b29fb47330e5dbe15884a415c1d5da53a713467523b9c2ee5800b7548e1012",
+    "higher_horizon_receipt_sha256": "6c12001d803d2183fc3ececeec35a1cf3767ef0c684f10794893e38fd771af6a",
+    "minute_parity_findings_sha256": "3fd9dd6042021d46f0447fa4133be24cc23b928e2c86e64353fe8f915c8930e1",
+    "additional_dwelling_candidate": {
+      "doi": "10.24432/C5RS3S",
+      "archive_url": "https://archive.ics.uci.edu/static/public/274/sml2010.zip",
+      "transfer": "Command-line DNS failure before HTTP. Elevated shell request rejected by approval policy. Browser access host unavailable.",
+      "body_received": false
+    }
+  },
+  "freeze": {
+    "path": "successors/nist-room-latency-v1/freeze.json",
+    "sha256": "afa958aaff70a100ed479456496efb552e8b4e39149f6bb6f1da83a262ddec06"
+  },
+  "first_attempt": {
+    "path": "successors/nist-room-latency-v1/results/first-attempt.json",
+    "sha256": "ebeb5e7dcf87b247e6e6f446351381d462418f565576b9970018b299fc407f70"
+  },
+  "result": {
+    "path": "successors/nist-room-latency-v1/results/study.json",
+    "sha256": "b1063a6d84acbb91912e9b23277c5a45326f943e57d198dbb84e37a6821b0500",
+    "joined_hour_labels": 8761,
+    "independently_compared_room_edges": 17176,
+    "matched_test_windows_across_rooms_and_horizons": 34012,
+    "registered_endpoint_scores": 408144,
+    "constrained_fits_verified_by_exact_residual_conditions": 40
+  },
+  "checks": {
+    "focused_unit_tests_passed": 5,
+    "owner_unit_tests_passed": 22,
+    "workspace_unit_tests_passed": 18,
+    "owner_native_verifier": {
+      "simulation_rows": 1296,
+      "verified_intervals": 31104,
+      "maximum_normalized_decimal_residual": 9.85e-16,
+      "exact_trace_replay": true,
+      "feasibility_envelopes": 3,
+      "historical_receipt_preserved_by_read_only_invocation": true
+    },
+    "git_diff_check": "PASS",
+    "gitless_source_export": {
+      "files": 53,
+      "bytes": 15053015,
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical_result": true,
+      "wrong_external_pin_and_changed_parent_reader_rejected": true
+    }
+  },
+  "scope": "Retrospective conditional timing sensitivity on one dwelling. The origin and endpoint are interval means under an assumed start-label convention. Actual release times, physical control response and independent dwelling transfer remain open."
+}

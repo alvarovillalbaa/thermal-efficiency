@@ -1,0 +1,40 @@
+{
+  "denial_probes_per_process": 6,
+  "exact_replay": true,
+  "files_sha256": {
+    "successors/nrel-field-cop-boundary-v1/README.md": "6a1c6f6a460715db18f62e5e067defa3230f34bb0fbc24ae06ca8ed282a88fa3",
+    "successors/nrel-field-cop-boundary-v1/audit.py": "8f32a510e00ade3004283c8b5c2bcb750203f1bb8c7bf456f6cc203f0fbbeb1c",
+    "successors/nrel-field-cop-boundary-v1/freeze.json": "5a42df26331a0f1aadcbad9e61b18a818d307c2954ead8d776db23493ce1b3b9",
+    "successors/nrel-field-cop-boundary-v1/ledger.py": "433d80fb1bdcb1076fee2b47ad533d78f19a08027d6a5416e88d4f4427923423",
+    "successors/nrel-field-cop-boundary-v1/metric-rows.csv": "07487424b6af5ac318cfa79631035031a8245474299407fb6e8cc8eba54e832d",
+    "successors/nrel-field-cop-boundary-v1/protocol.json": "79e46e845da0b4e0c5d8208ca53b7952f420c2c016dbbdad0c2377c23e61be8f",
+    "successors/nrel-field-cop-boundary-v1/results/first-attempt.json": "900afd36e7337b86df86e1d9e0893b418f5c84547e1b13ee89f4e1ee40019e74",
+    "successors/nrel-field-cop-boundary-v1/results/study.json": "fa62d7d5a3f17d1fc06f43c767f90a2b89436b64f4012e7348c876114e12e6b8",
+    "successors/nrel-field-cop-boundary-v1/run.py": "ed15d4156dcb0fb5db17a014a19197db79b7afb8b6e0db3f7d3dffe610950c4b",
+    "successors/nrel-field-cop-boundary-v1/site-rows.csv": "29a8e1d8967466cb4ccca8c5448dbe85d860f21ab6d0779c0160fc33a5775ae9"
+  },
+  "freeze_sha256": "5a42df26331a0f1aadcbad9e61b18a818d307c2954ead8d776db23493ce1b3b9",
+  "gitless": true,
+  "independent_audit": {
+    "compatible_ledgers": 8,
+    "excluded_ledgers": 3,
+    "independent_boundary_corners": 352,
+    "missing_fuel_records": 1,
+    "status": "PASS",
+    "study_sha256": "fa62d7d5a3f17d1fc06f43c767f90a2b89436b64f4012e7348c876114e12e6b8"
+  },
+  "logical_bytes": 25899,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 10,
+  "status": "PASS",
+  "study_sha256": "fa62d7d5a3f17d1fc06f43c767f90a2b89436b64f4012e7348c876114e12e6b8",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

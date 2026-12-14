@@ -1,0 +1,40 @@
+{
+  "completed_artifacts_preserved": [
+    {
+      "path": "docs/results/2026/11-19/nist-hvac-analysis.artifact.json",
+      "sha256": "7d26ce2a7c7eb74bf0fd3b2078288b861cec159009074c051937df34bf30eddf"
+    },
+    {
+      "path": "docs/results/2026/11-19/nist-hvac-audit.artifact.json",
+      "sha256": "8af5618f13d1bd373d0ba0865fe1ece9b40f8c009c285dc5a2ef0ac8b1e8c54b"
+    },
+    {
+      "path": "docs/results/2026/11-19/nist-hvac-freeze.artifact.json",
+      "sha256": "6c11a793aba83f9d493f26ef56e4163887cedafd3703dfcb82789b237e1d2758"
+    },
+    {
+      "path": "docs/results/2026/11-19/nist-hvac-source-binding.artifact.json",
+      "sha256": "566bc5aa451392b81baa9f73a1909fdc55a84126de580dd9131a809c8b5b9607"
+    },
+    {
+      "path": "docs/results/2026/11-19/nist-hvac-study.artifact.json",
+      "sha256": "905f7aced5e58e7f50ff9ea3b76714746a41f96ee9255149cb95f3aaccc44b38"
+    },
+    {
+      "path": "docs/results/2026/11-19/nist-hvac-table.artifact.json",
+      "sha256": "3d440f73a8a82913c8a7e5044df286e7dd65510c92c88f4367b28fc1b2b31735"
+    }
+  ],
+  "correction": "Remove asserted allowed uses;rights remain unresolved and redistribution requires review. Reuse byte-identical six existing artifacts;do not overwrite first outputs.",
+  "dataset_or_final_fnd_receipt_written": false,
+  "error": [
+    {
+      "code": "rights.unresolved_use",
+      "message": "Unresolved rights cannot grant permitted uses",
+      "path": "/rights/allowed_uses"
+    }
+  ],
+  "initial_checker_path": "docs/results/2026/11-19/nist-hvac-fnd-initial-checker.txt",
+  "initial_checker_sha256": "5c6ab56319a8c06e53836dc0c4fa8883fd51ad57749e06c8d7b0816151c2fc11",
+  "status": "FAILED_PRESERVED"
+}

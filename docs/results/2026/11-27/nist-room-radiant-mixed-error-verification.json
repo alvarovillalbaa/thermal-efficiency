@@ -1,0 +1,122 @@
+{
+  "study": "en04/nist-room-radiant-mixed-error/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "8638db33244ed028c7260a951152d93e10296a7f8f124565431abaa1d353ed16",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "calendar": "year2/0",
+    "scored_issues": 3232,
+    "issue_sha256": "fdc0361550dbf327b8a61f0d2526bef7d02ebb83e2bdd92847a630b510fb4098",
+    "parent_receipt": "docs/results/2026/11-27/nist-room-radiant-bias-verification.json",
+    "parent_receipt_sha256": "8f044222e0222057ec0e3cc8482e1c439fd8a25dfa91b9fb3a9b5aebb916ca3b",
+    "parent_study_sha256": "d2a568d32a2831536496bd64ddc7ffe9d50e25979b61a4e6a71b06d94d507b64"
+  },
+  "primary": {
+    "archived_18h": {
+      "added_reads": 146,
+      "minimum_spacing_h": 18,
+      "constant_bias_uK_at_zero_independent_error": 1201,
+      "constant_bias_uK_at_5_uK_independent_error": 1196,
+      "bias_uK_at_maximum_independent_error": 150,
+      "maximum_independent_error_uK": 77,
+      "first_strict_loss_against_pure_bias_radius_minus_jitter_uK": 64
+    },
+    "archived_19h": {
+      "added_reads": 140,
+      "minimum_spacing_h": 19,
+      "constant_bias_uK_at_zero_independent_error": 3,
+      "constant_bias_uK_at_5_uK_independent_error": null,
+      "bias_uK_at_maximum_independent_error": 3,
+      "maximum_independent_error_uK": 0,
+      "first_strict_loss_against_pure_bias_radius_minus_jitter_uK": null
+    },
+    "radius5_138_reads": {
+      "added_reads": 138,
+      "minimum_spacing_h": 19,
+      "constant_bias_uK_at_zero_independent_error": 358,
+      "constant_bias_uK_at_5_uK_independent_error": 27,
+      "bias_uK_at_maximum_independent_error": 27,
+      "maximum_independent_error_uK": 5,
+      "first_strict_loss_against_pure_bias_radius_minus_jitter_uK": 1
+    },
+    "radius5_139_reads": {
+      "added_reads": 139,
+      "minimum_spacing_h": 19,
+      "constant_bias_uK_at_zero_independent_error": 381,
+      "constant_bias_uK_at_5_uK_independent_error": 48,
+      "bias_uK_at_maximum_independent_error": 48,
+      "maximum_independent_error_uK": 5,
+      "first_strict_loss_against_pure_bias_radius_minus_jitter_uK": 1
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_unit_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "independent_audit": {
+      "failing_points_checked": 106,
+      "jitter_levels_checked": 95,
+      "literal_limit_points_checked": 40,
+      "literal_offset_panels": 52,
+      "passing_segments_checked": 3069,
+      "schedules_checked": 4,
+      "scored_issues": 3232,
+      "signed_room_covers_checked": 380,
+      "status": "PASS",
+      "study_sha256": "9c6fd041c4fa18a7b873c77cab4cfb3b69616a0e1af1799ef047702c2a4de61a"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 269,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 25235489,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "missing passing mixed-error interval"
+      ]
+    },
+    "native_unit_tests": 22,
+    "native_verification": {
+      "verified_rows": 1296,
+      "verified_intervals": 31104,
+      "maximum_normalized_decimal_residual": 9.85e-16,
+      "exact_replay": true,
+      "feasibility_envelopes": 3,
+      "read_only": true
+    },
+    "native_fnd01": {
+      "envelopes": 26,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3,
+      "domain_schemas": 2,
+      "read_only": true
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Retrospective one-hour forecast accuracy on fixed NIST schedules. Exact integer mixed-error bounds apply after screening and quantization at this issue set. Actual metrology, new schedule optimization, building transfer and prospective comfort control remain unresolved.",
+  "files_sha256": {
+    "successors/nist-room-radiant-mixed-error-v1/results/study.json": "9c6fd041c4fa18a7b873c77cab4cfb3b69616a0e1af1799ef047702c2a4de61a",
+    "successors/nist-room-radiant-mixed-error-v1/freeze.json": "8638db33244ed028c7260a951152d93e10296a7f8f124565431abaa1d353ed16",
+    "successors/nist-room-radiant-mixed-error-v1/results/audit.json": "1f0e7c42f1ae24840a1c8d18c0e3ec4ccf34ec6f51e84bf50587028fe1d804ee",
+    "successors/nist-room-radiant-mixed-error-v1/results/export-manifest.json": "3822d782d5a1450171059944df95dc856c95f7d6ba517a152a6e1da688825a97",
+    "successors/nist-room-radiant-mixed-error-v1/results/first-attempt.json": "552750a1c3055d6c0aa8460db5772e88c81513700204685f5a7ea68072adc400",
+    "docs/results/2026/11-27/nist-room-radiant-mixed-error-findings.md": "aa135adb92350d3fa604209ef2b0469382fb05d85a8e82dab65a6ad43a207be1"
+  }
+}

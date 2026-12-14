@@ -1,0 +1,74 @@
+{
+  "study": "en04/nist-room-radiant/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "parent_receipt_sha256": "b5644ce9c11e69a5a608c7f3aaf9167dbd986a62ce746c9e3c6fab452287e5c3",
+    "radiant_columns": ["IndEnv_RadiantTempLR", "IndEnv_RadiantTempMBR"],
+    "units": "degrees C, average",
+    "year1_common_training_pairs": 4147,
+    "radiant_screen_refusals_on_parent_warm_origins": 0,
+    "unchanged_matched_issues": {
+      "year1": {"1h": 3441, "6h": 3425},
+      "year2": {"1h": 3237, "6h": 3212}
+    }
+  },
+  "primary": {
+    "criterion_met": true,
+    "one_hour_radiant_beats_both_base_and_proxy_room_year_comparisons": 4,
+    "one_hour_base_minus_radiant_MAE_mK_rounded": {
+      "year1": {"living_room": 20.07, "master_bedroom": 15.63},
+      "year2": {"living_room": 17.85, "master_bedroom": 8.64}
+    },
+    "one_hour_radiant_beats_persistence_room_year_comparisons": 4
+  },
+  "secondary": {
+    "six_hour_radiant_beats_persistence_MAE_room_year_comparisons": 4,
+    "six_hour_radiant_p95_worsens_relative_to_persistence": [
+      {"year": "year1", "room": "living_room"},
+      {"year": "year2", "room": "master_bedroom"}
+    ],
+    "absolute_radiant_air_gap_at_least_half_K_per_horizon": {
+      "year1": {"living_room": 8, "master_bedroom": 5},
+      "year2": {"living_room": 0, "master_bedroom": 0}
+    }
+  },
+  "checks": {
+    "new_exact_fit_certificates": 3,
+    "independent_endpoint_errors": 133150,
+    "independent_room_horizon_subgroup_scores": 16,
+    "successor_unit_tests_per_interpreter": 3,
+    "parent_targeted_tests": 3,
+    "parent_fit_certificates_reaudited": 7,
+    "parent_endpoint_errors_reaudited": 133150,
+    "owner_unit_tests": 22,
+    "owner_native_verification": {
+      "rows": 1296,
+      "intervals": 31104,
+      "exact_replay": true,
+      "feasibility_envelopes": 3,
+      "preserved_historical_receipt_sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"
+    },
+    "git_diff_check": "PASS",
+    "gitless_source_replay": {
+      "python": "3.11.16",
+      "verified_files": 96,
+      "read_only_linked_bytes": 24029495,
+      "socket_and_dns_denial_probes_per_command": 2,
+      "write_denial_probes_per_command": 1,
+      "commands": 8,
+      "exact_replay": true,
+      "independent_audit": true,
+      "expected_refusals": ["wrong pin", "changed method", "changed parent result", "changed indoor body", "changed attempt marker"],
+      "original_file_digests_verified_after_replay": true,
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-v1/freeze.json": "1d7f4e61ccdef4d8146e647dcb46bba4719ed9479fddd6fe5cfa6872849240c3",
+    "successors/nist-room-radiant-v1/results/first-attempt.json": "f9c330217668ab1ab4021914db49a194c7f0e50bd018644adb10d2a45ba6c147",
+    "successors/nist-room-radiant-v1/results/study.json": "01642d0bbd06d3f28484325908cae77face4e7b11bd36dfbe91cfb705a0972cb",
+    "docs/results/2026/11-26/nist-room-radiant-findings.md": "16d0b5768e31338e2e1edd14cc2da52cd90a7d1f58382936d14ef62ec267fac6"
+  },
+  "scope": "Retrospective room-air predictions in one NIST house. The sensor dry bulb is a predictive feature. Six-hour weather and HVAC inputs are held. Measured heat transfer, live forecast release delays, closed-loop decisions and energy savings remain unverified."
+}

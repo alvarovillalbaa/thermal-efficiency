@@ -1,0 +1,60 @@
+{
+  "study": "en04/nist-room-radiant-drivers/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "parent_receipt_sha256": "1cf05436bdb01a4a548bcf0ff8b496653cd1b1a24c2ccf619df3917c3cf13814",
+    "common_training_origins": 4123,
+    "matched_test_origins": {
+      "year1": {"1h": 3417, "6h": 3401},
+      "year2": {"1h": 3207, "6h": 3182}
+    },
+    "test_years": 2,
+    "independent_buildings": 1,
+    "forecast_leads_hours": [1, 6],
+    "radiant_delays_hours": [1, 2, 4, 6]
+  },
+  "primary": {
+    "criterion_met": false,
+    "combined_beats_both_at_one_hour": 1,
+    "matched_room_years": 4,
+    "year2_living_room_combined_minus_aged_MAE_mK_rounded": 25.452,
+    "year2_living_room_combined_worse_days": 137,
+    "year2_living_room_matched_days": 137,
+    "six_hour_driver_only_vs_persistence": {"all_four_MAE_improve": true, "all_four_p95_improve": true,
+      "MAE_reduction_mK_rounded_range": [5.70, 8.89], "p95_reduction_mK_rounded_range": [11.58, 25.44]},
+    "driver_only_radiant_reconstruction_worse_than_mean_gap_room_years": 4,
+    "clipped_proxy_values": 0
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "parent_comparator_score_parity": true,
+    "independent_audit": {"status": "PASS", "exact_regression_certificates": 10,
+      "air_endpoint_errors": 316968, "radiant_reconstruction_errors": 264140, "paired_day_signs_reproduced": true},
+    "owner_unit_tests": 22,
+    "focused_method_tests_per_interpreter": 4,
+    "owner_native_verification": {"rows": 1296, "intervals": 31104, "exact_replay": true, "feasibility_envelopes": 3,
+      "normalized_decimal_residual": 9.85e-16,
+      "preserved_historical_receipt_sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"},
+    "git_diff_check": "PASS",
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_source_files": 118,
+      "logical_source_bytes": 24153618,
+      "source_manifest_sha256": "f34eb1051e7f222e193d08505f9f7e19105f86a490f3e4c0fdc01144999c5563",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_cases_rejected": ["wrong pin", "changed method", "changed parent study", "changed sensor CSV", "changed first-attempt marker", "changed calibration intercept"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-drivers-v1/freeze.json": "e0b68fd8ebac57019e8c3dc3f19033c47554baf4dfe84d44fd0ea376f67ce6a3",
+    "successors/nist-room-radiant-drivers-v1/results/first-attempt.json": "f663b05c1f1825984558d4f477006e3d1eebe1b016f4e27d07b028e1c37d3423",
+    "successors/nist-room-radiant-drivers-v1/results/study.json": "e8f328e10f794b37c79a51e8cb23abb13b100a9f454e42d98ebcfe51af4a3208",
+    "docs/results/2026/11-26/nist-room-radiant-drivers-findings.md": "28d168bc35a85141db5ef9dac6b479c7b9474a14e4c4c7f574d4025f74ec146c"
+  },
+  "scope": "Historical withheld-channel forecast evaluation on complete windows in the same occupied-load-emulating test house. Actual missingness, independent sites, changing future HVAC, and closed-loop comfort or energy effects remain unverified."
+}

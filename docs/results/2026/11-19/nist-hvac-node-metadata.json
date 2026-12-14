@@ -1,0 +1,13 @@
+{
+  "url": "https://s3.amazonaws.com/nist-netzero/2014-data-files/Metadata-hour.csv",
+  "transport": "node_global_fetch",
+  "automatic_retries": 0,
+  "redirects": "error",
+  "maximum_bytes": 131072,
+  "timeout_ms": 15000,
+  "earlier_curl_outcome_preserved": true,
+  "scientific_freeze_exists": false,
+  "status": "FAILED",
+  "error": "TypeError: fetch failed",
+  "cause_code": "ENOTFOUND"
+}

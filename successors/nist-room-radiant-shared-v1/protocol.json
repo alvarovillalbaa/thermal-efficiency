@@ -1,0 +1,12 @@
+{
+  "study": "en04/nist-room-radiant-shared/1.0.0",
+  "trigger_receipt_sha256": "08ba6063ac10b0f12e6f0efd52400fa572b4ddf218959fb52e77901721817668",
+  "margin_factors": ["0", "1/4", "1/2", "3/4", "1"],
+  "mae_room_weights": [[1, 1], [2, 1], [1, 2], [4, 1], [1, 4]],
+  "tail_exceedance_weights_uK": [0, 50000, 150000, 500000],
+  "basis": "Use the pinned trigger study's test roles, held one-hour model, two UTC block parities and hourly reference. In each block choose first or second as the one common request for both rooms. Where no request is made, use the driver's radiant proxy. Preserve unscored slots and blocks. Solve separate calendar schedules for each year-parity pair.",
+  "budgets": "For each factor f, per room constrain summed absolute error to hourly sum plus n times f times 10000 microkelvins. Set the p95 cutoff to the hourly p95 plus f times 20000 microkelvins. At most n minus ceil(0.95*n) scores may strictly exceed that cutoff. Equality meets both caps. There are exactly four additive constraints, two per room.",
+  "proof_search": "Try the four individual coordinate weights first in room order and then each registered MAE pair crossed with both rooms' registered tail weights in ascending nested order. Give each block the action of lesser weighted error and exceedances, preferring the first at a tie. If the weighted minimum is strictly above the weighted budget, save the weight, bound and cap as a proof of impossibility. If the same minimizing schedule meets each separate budget, save its exact block choices, four totals, absolute scores and read count. Stop at the first certificate. Otherwise retain indeterminate, without extrapolating.",
+  "primary": "On the original factor 1, determine whether a common schedule simultaneously satisfies both margins in both rooms for every calendar. Across the grid, report the smallest factor witnessed in all four calendars and the largest factor refuted in any calendar. The bounds apply to the registered choice of predictors, measured errors and calendar only.",
+  "limits": "Selection here uses future errors. The calendars are hindsight feasibility certificates. This does not demonstrate a live request rule, changed device duty, independent building validation, thermal savings or closed-loop performance."
+}

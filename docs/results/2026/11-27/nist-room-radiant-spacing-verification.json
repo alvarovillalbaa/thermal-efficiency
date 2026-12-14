@@ -1,0 +1,118 @@
+{
+  "study": "en04/nist-room-radiant-spacing/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "8ba2551cb041e8c6f52e573d8f242105e6a458b9bac3e215b08194bca8927545",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "parent_receipt": "docs/results/2026/11-27/nist-room-radiant-topup-verification.json",
+    "parent_receipt_sha256": "a0edb506f9468fe7181debe63fbb9723e676b37fbd45a5c88aba451d62a14fff",
+    "rooms": [
+      "living_room",
+      "master_bedroom"
+    ],
+    "one_hour_forecast_margins_mK": {
+      "MAE": 10,
+      "p95": 20
+    }
+  },
+  "primary": {
+    "greatest_common_feasible_spacing_h": 13,
+    "excluded_common_spacing_h": 14,
+    "integer_endpoints_feasible_and_excluded_by_calendar": {
+      "year1/0": null,
+      "year1/1": [
+        128,
+        129
+      ],
+      "year2/0": [
+        17,
+        20
+      ],
+      "year2/1": [
+        13,
+        14
+      ]
+    },
+    "unbounded_when_baseline_already_passes": "year1/0",
+    "reference_spacing_status_by_calendar": {
+      "year1/0": {
+        "20": "feasible",
+        "48": "feasible"
+      },
+      "year1/1": {
+        "20": "feasible",
+        "48": "feasible"
+      },
+      "year2/0": {
+        "20": "excluded",
+        "48": "excluded"
+      },
+      "year2/1": {
+        "20": "excluded",
+        "48": "excluded"
+      }
+    },
+    "year2_alignment1_living_p95_net_reductions_at_14h": {
+      "required": 52,
+      "highest_possible": 50
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "audit_trials": {
+      "excluded": 16,
+      "feasible": 18,
+      "unresolved": 2
+    },
+    "exact_finite_calendar_count": 2,
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 189,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 24673085,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false weighted maximum",
+        "missing required additions"
+      ]
+    },
+    "native_unit_tests": 22,
+    "native_exact_main_replay": true,
+    "native_verified_rows": 1296,
+    "native_decimal_intervals": 31104,
+    "native_feasibility_envelopes": 3,
+    "storage_guard_free_GiB_rounded": 4.1,
+    "storage_guard_reserve_GiB": 30,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-spacing-v1/freeze.json": "8ba2551cb041e8c6f52e573d8f242105e6a458b9bac3e215b08194bca8927545",
+    "successors/nist-room-radiant-spacing-v1/results/first-attempt.json": "3fcbb37428b6f0c20d8aec2a2638ab3b5ddc3c2cfdbb9ecf078a7c92dc058354",
+    "successors/nist-room-radiant-spacing-v1/results/study.json": "e92e9b5732e27c30d6a04c70e340a42173de65e63ffbf049cc6c5ad98c02adeb",
+    "successors/nist-room-radiant-spacing-v1/results/audit.json": "9a063d2a3beecc192cad0168206825ab5e9558d3abeb1fd678ec1e8d48d69c8e",
+    "successors/nist-room-radiant-spacing-v1/results/export-manifest.json": "615596968a12c93a00d1c481ba1888964a03236ec1b31b430c752cb886e17460",
+    "docs/results/2026/11-27/nist-room-radiant-spacing-findings.md": "803c65e6ca062dc4129b2e6e7559a52d7b0116378366b9287c33602c179c9376"
+  },
+  "evidence_boundary": "Hindsight spacing of additional requests only, with all baseline requests retained and the original fixed forecast errors. The Year 2 alignment 0 threshold is unresolved at 18 and 19 hours. Prospective forecasting, causal policy and polling metrology require separate evidence."
+}

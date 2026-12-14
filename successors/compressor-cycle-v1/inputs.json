@@ -1,0 +1,20 @@
+{
+  "C_kwh_K": "5",
+  "H_kw_K": "0.2",
+  "hp_on_heat_kw": "16",
+  "target_c": "20",
+  "comfort_c": ["19.5", "20.5"],
+  "internal_gain_kw": "0.5",
+  "air_c": [-10, 0, 10],
+  "control_kw": "0.02",
+  "active_aux_kw": "0.20",
+  "supply_c": "35",
+  "cop_source_c": ["-10", "10", "30", "65"],
+  "cop_at_supply": ["2.4", "3.4", "4.2", "4.5"],
+  "minimum_on_h": ["1/20", "1/4", "1"],
+  "minimum_off_h": ["1/20", "1/2", "2"],
+  "startup_energy_kwh": ["0", "1/100", "1/10", "1/2"],
+  "startup_duration_h": "1/60",
+  "startup_boundary": "Authored additional electrical loss once per cycle,uniform over the first minute of the on phase;all dissipated outside the useful zone. Full useful heat is assumed immediately available. These stress cards are not measured startup behavior or manufacturer dwell limits.",
+  "arithmetic": "Exact rational interpretation of the source decimal card. No binary64 trajectory or measured module is replayed. No backup,thermal store,cooling,defrost or weather variation is introduced."
+}

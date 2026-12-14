@@ -1,0 +1,22 @@
+{
+  "after_native_identical_byte_write": {
+    "bytes": 678,
+    "mtime_ns": "1795068827431619464",
+    "sha256": "0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd"
+  },
+  "after_own_metadata_repair": {
+    "bytes": 678,
+    "mtime_ns": "1793748824771674027",
+    "sha256": "0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd"
+  },
+  "before_task": {
+    "bytes": 678,
+    "mtime_ns": "1793748824771674027",
+    "sha256": "0d24d3c58146baaa2635e2dbb46a0e9ea24956e43d937ba211ef10b3e0f9edcd"
+  },
+  "bytes_changed": false,
+  "cause": "Legacy scripts/check_contracts.py CLI writes dated receipt even when byte-identical; inspected after this invocation. Do not invoke this CLI again in this workstream.",
+  "own_task_action_only": true,
+  "path": "docs/results/2026/11-04/contracts.json",
+  "status": "PASS"
+}

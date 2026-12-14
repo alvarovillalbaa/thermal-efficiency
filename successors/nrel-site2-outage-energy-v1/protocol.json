@@ -1,0 +1,25 @@
+{
+  "study": "en04/nrel-site2-outage-energy/1.0.0",
+  "parent_verification_sha256": "ef4069bb80dbf360cbd59d71aa98972bd850d9b5129e2d1a9c35b40dc88bd69f",
+  "report_sha256": "f7510152d7f8597e38ccdccf86a58f410d8fb6a8012ede8116b1ffc5186c3ff5",
+  "pdf_page_one_based": 67,
+  "pdf_plot_object": [406, 0],
+  "image_dimensions": [1180, 585],
+  "grid_rgb_hex": "d9d9d9",
+  "tick_scan_row": 420,
+  "horizontal_grid_interior": [125, 1025],
+  "month_ticks": [
+    "2021-10-01", "2021-11-01", "2021-12-01", "2022-01-01",
+    "2022-02-01", "2022-03-01", "2022-04-01", "2022-05-01"
+  ],
+  "max_tick_registration_residual_px": 1,
+  "max_energy_kWh": 160,
+  "vertical_allowance_px": 2,
+  "horizontal_radii_px": [1, 2, 3],
+  "reference_horizontal_radius_px": 2,
+  "rgb_hex": {"auxiliary": "d62728", "odu": "fe7600"},
+  "fault": ["2022-02-16", "2022-04-12"],
+  "fault_interior": ["2022-02-17", "2022-04-11"],
+  "winter_end_exclusive": {"written": "2022-03-31", "hours_sensitivity": "2022-04-01"},
+  "no_visible_colour": "full_axis_interval"
+}

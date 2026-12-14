@@ -1,0 +1,68 @@
+{
+  "card_sha256": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+  "cases": [
+    {
+      "case_id": "heating-mild-nominal",
+      "copied_quarter_rows": 192,
+      "forcing_tokens_exact": true,
+      "source_hourly_rows": 48,
+      "source_scenario_id": "heating-mild",
+      "within_COP_map": true
+    },
+    {
+      "case_id": "heating-mild-box",
+      "copied_quarter_rows": 192,
+      "forcing_tokens_exact": true,
+      "source_hourly_rows": 48,
+      "source_scenario_id": "heating-mild",
+      "within_COP_map": true
+    },
+    {
+      "case_id": "heating-cold-nominal",
+      "copied_quarter_rows": 192,
+      "forcing_tokens_exact": true,
+      "source_hourly_rows": 48,
+      "source_scenario_id": "heating-cold",
+      "within_COP_map": true
+    },
+    {
+      "case_id": "heating-cold-box",
+      "copied_quarter_rows": 192,
+      "forcing_tokens_exact": true,
+      "source_hourly_rows": 48,
+      "source_scenario_id": "heating-cold",
+      "within_COP_map": true
+    },
+    {
+      "case_id": "heating-warm-nominal",
+      "copied_quarter_rows": 192,
+      "forcing_tokens_exact": true,
+      "source_hourly_rows": 48,
+      "source_scenario_id": "heating-warm",
+      "within_COP_map": true
+    },
+    {
+      "case_id": "heating-warm-box",
+      "copied_quarter_rows": 192,
+      "forcing_tokens_exact": true,
+      "source_hourly_rows": 48,
+      "source_scenario_id": "heating-warm",
+      "within_COP_map": true
+    }
+  ],
+  "cop_map_comparisons": 12,
+  "dedicated_store_change": {
+    "both_initial_and_terminal_stocks_kwh": "0",
+    "explicit_counterfactual": true,
+    "new_capacity_kwh": "0",
+    "source_capacity_kwh": "6"
+  },
+  "matrix_sha256": "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+  "model_imports_or_runs": false,
+  "native_numeric_field_comparisons": 72,
+  "new_independent_confirmation": false,
+  "physical_measurements": 0,
+  "schema": "en04-causal-zone-source-equality/1.0.0",
+  "source_producer_sha256": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0",
+  "status": "PASS_INPUT_ONLY"
+}

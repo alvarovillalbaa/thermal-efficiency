@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "network_denial_probes": 3,
+  "copied_source_export": false,
+  "records": [
+    {
+      "argv": [
+        "successors/continuous-comfort-v1.0.1/study.py",
+        "replay",
+        "--freeze-sha256",
+        "27f91c19a52078cd0c4dfd6219bbc042425b7aa1098841fcc4a2f9dfa81c80b1",
+        "--study-sha256",
+        "6548efd120ca9fed9be6eedfc918560e8eec5428bb053f2edb798fbf9c08f49a",
+        "--audit-sha256",
+        "05dd37ce6da79077f1f5599453dbab9842a95413fc2391fab8e15a1758ed0323"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"6548efd120ca9fed9be6eedfc918560e8eec5428bb053f2edb798fbf9c08f49a\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "successors/continuous-comfort-v1.0.1/study.py",
+        "audit-replay",
+        "--freeze-sha256",
+        "27f91c19a52078cd0c4dfd6219bbc042425b7aa1098841fcc4a2f9dfa81c80b1",
+        "--study-sha256",
+        "6548efd120ca9fed9be6eedfc918560e8eec5428bb053f2edb798fbf9c08f49a",
+        "--audit-sha256",
+        "05dd37ce6da79077f1f5599453dbab9842a95413fc2391fab8e15a1758ed0323"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"05dd37ce6da79077f1f5599453dbab9842a95413fc2391fab8e15a1758ed0323\"}\n",
+      "stderr": ""
+    }
+  ]
+}

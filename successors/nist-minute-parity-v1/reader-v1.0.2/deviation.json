@@ -1,0 +1,15 @@
+{
+  "version":"en04/nist-minute-parity/clock-reader-deviation/1.0.2",
+  "parent_freeze_sha256":"f5ea6df4c80b3b3df8c506bd7a0dd54c2c2dca95c71fbf19d3008160bf136e2c",
+  "auxiliary_reader_freeze_sha256":"2eadc8e8c8f0d9bc7d15c2eefaf347c12a0fbfae0a930b6d16be3e28e0ecd3dc",
+  "preserved_failures":["../../../docs/results/2026/11-21/nist-minute-parity-first.json","../../../docs/results/2026/11-21/nist-minute-parity-corrected-first.json"],
+  "second_failure":"The auxiliary reader then stopped on the zero-seconds timestamp assertion before producing a comparison matrix. Source timestamps have nonzero seconds and slight inter-record cadence changes;the first source labels end in14seconds(Y1)and50seconds(Y2).",
+  "change":"Preserve literal whole seconds without rounding or shifting. Require strict chronology rather than exact60second cadence. Select the unchanged hourly windows using literal instants. Count occupied/empty clock-minute bins separately from actual source records;retain all records even if a bin has multiple records. The legacy present_minute_ticks and absent_expected_minute_ticks fields explicitly mean record count and unoccupied bins,not measured acquisition instants. Subsecond timestamps remain outside this whole-second reader rather than being truncated.",
+  "source_only_intake":"After the second refusal,the two complete prefix schemas,timestamp-only first/last labels,auxiliary samples and nonnumeric token sets were inspected. No complete comparison matrix or fitted threshold was exposed before this successor freeze.",
+  "original_auxiliary_columns_and_lexemes_retained":true,
+  "source_values_or_hourly_targets_changed":false,
+  "temperature_maps_numeric_envelopes_or_missing_policy_changed":false,
+  "source_clock_calibrated_or_authenticated":false,
+  "new_independent_confirmation":false,
+  "physical_admission":"HOLD"
+}

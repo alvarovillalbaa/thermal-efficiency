@@ -1,0 +1,24 @@
+{
+  "version": "en04/joint-thermal-disturbance/1.0.0",
+  "question": "What maximum arbitrary net-heat error is compatible with all future comfort when the admitted capacitance and conductance histories can vary at the same time?",
+  "registration": "Exploratory successor frozen after exposure to the prior nominal and parameter-variation outcomes and before computing the joint radii.",
+  "source_files_sha256": {
+    "successors/varying-parameters-v1/freeze.json": "4f0b00ab274a9058e341885325dc88c04aef24dbb8237de47e9b668f1286c34b",
+    "successors/varying-parameters-v1/protocol.json": "0e954e19839cca53584c89644a29a783b90eeebaaaef6cc756178b7aa0d0be05",
+    "successors/varying-parameters-v1/results/study.json": "68b2ea44987a68dd8e9a1ff0d1f57adc66d0900e958a7ed263b36d4858bdfe55",
+    "successors/varying-parameters-v1/results/audit.json": "716216f93ef60a114e8d3bf2af2a9fda2ef9579f9305f41937f7f5baa32a6608",
+    "successors/corner-comfort-v1/record.py": "bc06cf24204f63f845f1a3dd06b92c1e3a950404c3ee5a0ca4d022dd622b7581",
+    "successors/corner-comfort-v1/kernel.py": "d9e9009eac3f954605d9be0af9f117e2b5a7998dd27588ef16abf41baf01a90d",
+    "successors/corner-comfort-v1/independent.py": "db8826589f70ff711e301ee0d248940336805e704fae19c189cdb5608090155f",
+    "successors/heat-disturbance-v1/results/study.json": "973680626dc4437f52218b221aca212b7d1871447e0c6262da6d006159e5a711",
+    "successors/heat-disturbance-v1/results/audit.json": "7ee99212259bd2e76ec6908b81152209a03fcbb78db284b09a79eda2d9bb3dcd"
+  },
+  "counts": {"source_cases": 324, "box_roles": 5832, "eligible_boxes": 301, "old_refutations": 5531, "directional_jobs": 514},
+  "radius_width_target_kw": "1/2000",
+  "outward_audit_slack_kw": "1/100000000",
+  "maximum_cover_depth": 24,
+  "maximum_cover_leaves_per_job": 8192,
+  "disturbance_budgets_kw": ["1/1000", "1/100", "1/25", "1/10"],
+  "model": "Retained one-zone RC equation, independent initial band, one fixed phase, and same indefinitely repeating tape. Measurable signed net heat with pointwise magnitude no larger than D, with the same admitted measurable H and bounded-decrease C histories.",
+  "scope": "Synthetic thermal comfort under the stated response law. No physical storage balance for changing capacity, measured disturbance, equipment qualification, electrical saving or operating authority."
+}

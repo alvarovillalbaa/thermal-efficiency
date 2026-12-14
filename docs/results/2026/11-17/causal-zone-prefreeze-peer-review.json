@@ -1,0 +1,148 @@
+{
+  "schema": "en04-causal-zone-prefreeze-peer-review/1.0.0",
+  "status": "PREFREEZE_FINDINGS_RESOLVED_TARGETED_PROBES_PASS",
+  "recorded_at_utc": "2026-11-17T04:19:52.463184+00:00",
+  "scope": {
+    "reviewer_role": "Peer integration review; primary core author; neither driver nor checker owner",
+    "core_source_edits": false,
+    "driver_source_edits": false,
+    "checker_source_edits": false,
+    "receipt_only_write": true,
+    "registered_matrix_read": false,
+    "registered_case_solves": 0,
+    "broad_native_checks_rerun": false,
+    "installs_exports_or_physical_tests": false
+  },
+  "source_bindings": {
+    "primary_core": {
+      "path": "successors/causal-zone-envelope-v1/causal_zone.py",
+      "sha256": "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16"
+    },
+    "driver": {
+      "path": "successors/causal-zone-envelope-v1/study.py",
+      "sha256": "e8084a4fee282a5d97674f5b770d192e118e285e78d6bade6fcacfe9bbfaa7fd"
+    },
+    "corrected_checker": {
+      "path": "successors/causal-zone-envelope-v1/independent_check.py",
+      "sha256": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12"
+    },
+    "old_checker_sha256": "b54b20d61cf24bc84fb09bf68e6c3af56764cd20cffb39d89553e51d1afbae26",
+    "old_checkpoint_binding_basis": "Checker owner confirmed no edits between announcement of this SHA and both old peer probes; the first inline harness did not itself print the checker SHA.",
+    "owner_authored_harness": {
+      "path": "docs/results/2026/11-17/causal-zone-independent-authored-checks.py",
+      "sha256": "cb210e98db8b16c776fc5292f9c95e62dd53b8d943b0182a04beb7613f33e684",
+      "execution_by_peer": false
+    }
+  },
+  "authored_fixture": {
+    "classification": "One-quarter component arithmetic fixture; not a registered case or minimum-cap solve",
+    "card": "In-memory DEFAULT_CARD with checkpoint_indices=[1]",
+    "index": 0,
+    "temperature_before_c": "19.8",
+    "outdoor_c": "14.8",
+    "internal_kw": "1",
+    "uncertainty_halfwidths": [
+      "0",
+      "0"
+    ],
+    "cap_kw": "13",
+    "passive_equilibrium_c": "19.8",
+    "preferred_target_c": "20",
+    "wide_next_inner": [
+      "19.5",
+      "19.800000000000000000000000000000000000000000000000000000000001"
+    ],
+    "narrow_next_inner": [
+      "19.5",
+      "19.8"
+    ],
+    "command_generation": "primary._command with the wide_next_inner, exact Fraction inputs and primary exp_multiplier_bounds",
+    "positive_heat_kw": "2.0100166666388889550262896829572166226045504251520408917721428473115951856628258E-59",
+    "auxiliary_kw": "0.22",
+    "forgery_mutations": [
+      "Keep desired/admissible heat metadata and physical energy fields from the wide-target command, but audit against narrow_next_inner.",
+      "Add exact Fraction(1,10**100) to recorded next-temperature upper endpoint, then serialize using Decimal80 ROUND_CEILING; this advances the representable outward endpoint.",
+      "Set exact_next_inner_membership=false.",
+      "Set temperature_residual_c to the rounded-up difference between recorded upper endpoint and 19.8."
+    ]
+  },
+  "findings": [
+    {
+      "id": "PEER-01",
+      "component": "independent checker endpoint enclosure arithmetic",
+      "core_defect": false,
+      "exact_first_observation": {
+        "checker_accepted": false,
+        "error_type": "AssertionError",
+        "reason": "independent endpoint enclosure",
+        "target_used": "narrow_next_inner; deliberately adversarial policy metadata",
+        "important_limit": "This first rejection was observed on the narrowed/adversarial fixture. The narrowed policy was supposed to be rejected; this observation alone does not establish an observed false rejection of a valid command."
+      },
+      "numerical_evidence": {
+        "primary_endpoint_interval": [
+          "19.800000000000000000000000000000000000000000000000000000000000999999999999999999",
+          "19.800000000000000000000000000000000000000000000000000000000001"
+        ],
+        "old_generic_independent_endpoint_interval": [
+          "19.800000000000000000000000000000000000000000000000000000000000999999999999999999999999999999999999999999999999",
+          "19.800000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000001"
+        ]
+      },
+      "inferred_issue": "Generic directed intermediate interval operations can over-enclose beyond a tighter sound primary endpoint bound when cancellation lands on an exact target boundary. Rejection of the unmodified valid-wide command by the old checker was inferred, not separately executed or claimed observed.",
+      "resolution": "Checker owner evaluates endpoint/envelope extrema with exact Fraction inputs at independent Decimal110 exponential endpoints, then rounds once.",
+      "final_valid_wide_probe": {
+        "accepted": true,
+        "auxiliary_kw": "0.22",
+        "comparisons": 35,
+        "heat_kw": "2.0100166666388889550262896829572166226045504251520408917721428473115951856628258E-59",
+        "next_temperature_interval_c": [
+          "19.800000000000000000000000000000000000000000000000000000000000999999999999999999",
+          "19.800000000000000000000000000000000000000000000000000000000001"
+        ],
+        "primary_status": "finite_supported"
+      }
+    },
+    {
+      "id": "PEER-02",
+      "component": "independent checker admissible-command and exact-off policy validation",
+      "core_defect": false,
+      "exact_old_observation": {
+        "checker_accepted": true,
+        "comparisons": 33,
+        "heat_kw": "2.0100166666388889550262896829572166226045504251520408917721428473115951856628258E-59",
+        "auxiliary_kw": "0.22",
+        "decision": "inward_admissible_projection",
+        "correct_policy": "For a point state equal to passive equilibrium and narrow_next_inner upper bound 19.8, projection toward 20 permits exactly zero heat.",
+        "consequence": "The checker accepted a point-policy mismatch with a material 0.20 kW active auxiliary charge, despite the tiny thermal command. This is distinct from the declared nonpoint numerical-enclosure buffering extension."
+      },
+      "cause": "The old checker checked declared heat intervals only for nesting and command membership, while approximate projection permitted a tiny positive command; its exact-off guard omitted a point passive endpoint equal to next-kernel upper bound below 20.",
+      "resolution": "Independent inward/outward admissible-heat containment and the general point passive-upper-bound off condition are now checked.",
+      "final_negative_probe": {
+        "auxiliary_kw": "0.22",
+        "comparisons": 19,
+        "error_type": "AssertionError",
+        "heat_kw": "2.0100166666388889550262896829572166226045504251520408917721428473115951856628258E-59",
+        "reason": "independent inward admissible heat containment",
+        "rejected": true
+      }
+    }
+  ],
+  "integration_review": {
+    "six_case_and_48_slot_retention": "No additional substantive defect established by static review.",
+    "partial_failures": "Driver retains typed errors and finite-unresolved prefixes; checker preserves these as unresolved rather than successful full executions.",
+    "source_boundary": "Driver verifies the externally supplied raw freeze and exact nine-file inventory before executing sealed core bytes.",
+    "interval_certificate_limit": "Checker independently reconstructs narrower inner/outer sets and checks containment and exact membership; illustrative finite paths are not the robust proof.",
+    "finite_execution_limit": "Cumulative numerical enclosures, strict physical comfort/caps and exact zero-versus-positive auxiliaries remain distinct from 1e-40 finite checkpoint/energy evaluation support.",
+    "no_main_evidence_claim": "These component probes do not establish outcomes for the six registered cases or 48 registered rollout slots."
+  },
+  "final_probe_execution": {
+    "runtime": "Python 3.12",
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -B - (inline one-quarter peer fixture; imports source modules, never matrix.json)",
+    "result": "PASS_TARGETED_CHECKER_CORRECTION",
+    "valid_wide_acceptance_comparisons": 35,
+    "narrowed_forgery_rejection_comparisons": 19,
+    "full_model_or_study_runs": 0,
+    "registered_matrix_read": false
+  },
+  "remaining_blocking_findings": []
+}

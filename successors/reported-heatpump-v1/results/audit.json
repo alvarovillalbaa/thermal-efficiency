@@ -1,0 +1,26 @@
+{
+  "formal_proof_checker": false,
+  "freeze_sha256": "30d11943638ff990b7aa6ad3dd6d1690eb14b0bc5adb00c94e1e78aaecf21233",
+  "independent_human_review": "PENDING",
+  "integer_reconstructed_cards": 48,
+  "integer_reconstructed_groups": 4,
+  "lexemes_checked": 168,
+  "physical_validation": false,
+  "shared_source_assessors": 1,
+  "status": "PASS",
+  "study_sha256": "635c921ac3de4ff394237aaa2b7c5beca5d5476ec09bd9f02694935d888d9e69",
+  "summary": {
+    "groups": 4,
+    "heating_boundary_cards": 24,
+    "monthly_mode_cards": 48,
+    "new_measurements": 0,
+    "positive_input_cards": 32,
+    "rounding_compatible_cards": 32,
+    "rounding_incompatible_cards": 0,
+    "source_cells": 168,
+    "source_facility_months": 24,
+    "undefined_zero_input_cards": 16,
+    "zero_output_positive_input_cards": 1
+  },
+  "version": "en04/reported-heatpump/1.0.0"
+}

@@ -1,0 +1,30 @@
+{
+  "new_measurements": 0,
+  "owner_files": {
+    "AGENTS.md": "5b90547c1c593930014924ddcc3100e52ee0667ff25438b023e1b1becccba5f1",
+    "data/manifests/catalog.json": "5b4fbbd744fff0ecc931c86376fbcf08657cc8148c82d5c9af12b643be3017a4",
+    "docs/references/model.md": "2f8b79dbd8ddf331192c7cf0a87f36573d4d167405563dd1aa69249b8a5eb469",
+    "docs/results/2026/11-18/continuous-comfort-findings.md": "11e2ba0187e38788d3ee3002deae799e1b62be7a9cd084d44eb6eca38bb2c6bf",
+    "docs/results/2026/11-18/continuous-comfort-native-pilot-refusal.json": "de9b626961cbb4f475049dba7ac85ddfd53f3fb18ae2dcb84b1f09f8af7771e5",
+    "docs/sources/EN-04-thermal-efficiency.md": "a6ea7c80460fba3b3e73044c802eb5bfaa6a5db1a8ed66ed9e73e5e1b4924a96",
+    "experiments/main-freeze.json": "9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2",
+    "experiments/main-protocol.json": "448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51",
+    "results/calibration.json": "6d4f6e6f86f30f86bb99ae983cda6351f97d9f53f8c00ebb0ae02e71a2e3e509",
+    "scripts/study.py": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2",
+    "scripts/verify.py": "be9c05d78823617e689db912ca358437ff898f83fbcbaacda6fd5270bb66f2f3",
+    "src/thermal_efficiency/fixtures.py": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20",
+    "src/thermal_efficiency/model.py": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43",
+    "src/thermal_efficiency/surrogate.py": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20",
+    "successors/causal-zone-envelope-v1/card.json": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+    "successors/causal-zone-envelope-v1/freeze.json": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "successors/causal-zone-envelope-v1/protocol.json": "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656",
+    "successors/causal-zone-envelope-v1/reference.md": "03475e1bcf984c779b12bf9f435d4eace85d03ce09597d5b6ba930a6952f4ea2",
+    "successors/continuous-comfort-v1.0.1/freeze.json": "27f91c19a52078cd0c4dfd6219bbc042425b7aa1098841fcc4a2f9dfa81c80b1",
+    "successors/continuous-comfort-v1.0.1/protocol.json": "3b3eb63191f1e6aef58f6de18d42175bb67301d6f8df2d9c8a10c92964b2fb37",
+    "successors/continuous-comfort-v1.0.1/results/independent.json": "05dd37ce6da79077f1f5599453dbab9842a95413fc2391fab8e15a1758ed0323",
+    "successors/continuous-comfort-v1.0.1/results/study.json": "6548efd120ca9fed9be6eedfc918560e8eec5428bb053f2edb798fbf9c08f49a"
+  },
+  "scope": "Read-only native RC/equipment/auxiliary lineage and source failures. New constant-forcing periodic controls are authored mathematical cases,not old trajectory replays or empirical confirmation.",
+  "source_card_values_checked": true,
+  "version": "en04/compressor-cycle/1.0.0"
+}

@@ -1,0 +1,190 @@
+{
+  "CSV_rows": {
+    "nist-hvac-groups.csv": 4,
+    "nist-hvac-monthly.csv": 48,
+    "nist-hvac-resistance.csv": 26,
+    "nist-hvac-source-cells.csv": 168
+  },
+  "CSV_sha256": {
+    "nist-hvac-groups.csv": "62f0c458df817ef6965a17bb4a0e896daaf6e7ebd291440722be96182d5cba69",
+    "nist-hvac-monthly.csv": "68f7d76816026a8deecd91a8a11ba21e06ee45c6a5bfbdf7199b4fdc1b29a5a2",
+    "nist-hvac-resistance.csv": "bd0587eb6e9d99f406138473699fcdaae87f3e7aaee3dc5fc9b34b451394bd17",
+    "nist-hvac-source-cells.csv": "0aa347e7cb5faa8909780fd4d5721beaaf34cfbee2eeeada774ea99b0e0c649f"
+  },
+  "audit_sha256": "549b7a96ad5cb837fbca083d291815c1a3a7a09df97453a7a508f41bb0ce1323",
+  "freeze_sha256": "30d11943638ff990b7aa6ad3dd6d1690eb14b0bc5adb00c94e1e78aaecf21233",
+  "groups": [
+    {
+      "id": "Y1:heat",
+      "naive_all12_printed_COP_mean_display": [
+        "1.200833",
+        "1.200834"
+      ],
+      "naive_all12_printed_COP_mean_exact": "1441/1200",
+      "pooled_ratio_display": [
+        "2.037351",
+        "2.037352"
+      ],
+      "pooled_ratio_exact": "25691/12610",
+      "positive_input_months": 7,
+      "resistance": {
+        "asymmetric_Q_over_E_minus_R": {
+          "display": [
+            "2.935219",
+            "2.935220"
+          ],
+          "exact": "77073/26258"
+        },
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": {
+          "display": [
+            "2.494515",
+            "2.494516"
+          ],
+          "exact": "65501/26258"
+        }
+      },
+      "resistance_fraction_display": [
+        "0.305894",
+        "0.305895"
+      ],
+      "resistance_fraction_exact": "5786/18915",
+      "unweighted_positive_input_ratio_display": [
+        "2.058792",
+        "2.058793"
+      ],
+      "unweighted_positive_input_ratio_exact": "1685291104039658597239/818582260723331916056",
+      "unweighted_relative_difference_percent_display": [
+        "1.052410",
+        "1.052411"
+      ],
+      "unweighted_relative_difference_percent_exact": "2766549521212183197363675/2628774607530390031924337"
+    },
+    {
+      "id": "Y1:cool",
+      "naive_all12_printed_COP_mean_display": [
+        "1.852500",
+        "1.852500"
+      ],
+      "naive_all12_printed_COP_mean_exact": "741/400",
+      "pooled_ratio_display": [
+        "2.927174",
+        "2.927175"
+      ],
+      "pooled_ratio_exact": "69898/23879",
+      "positive_input_months": 8,
+      "unweighted_positive_input_ratio_display": [
+        "2.781635",
+        "2.781636"
+      ],
+      "unweighted_positive_input_ratio_exact": "1788644791799992981321709/643019137113137077033728",
+      "unweighted_relative_difference_percent_display": [
+        "-4.972000",
+        "-4.971999"
+      ],
+      "unweighted_relative_difference_percent_exact": "-55867566563550575238060763325/11236437911483513852625879936"
+    },
+    {
+      "id": "Y2:heat",
+      "naive_all12_printed_COP_mean_display": [
+        "1.265833",
+        "1.265834"
+      ],
+      "naive_all12_printed_COP_mean_exact": "1519/1200",
+      "pooled_ratio_display": [
+        "2.261659",
+        "2.261660"
+      ],
+      "pooled_ratio_exact": "52518/23221",
+      "positive_input_months": 8,
+      "resistance": {
+        "asymmetric_Q_over_E_minus_R": {
+          "display": [
+            "2.432289",
+            "2.432290"
+          ],
+          "exact": "26259/10796"
+        },
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": {
+          "display": [
+            "2.356845",
+            "2.356846"
+          ],
+          "exact": "50889/21592"
+        }
+      },
+      "resistance_fraction_display": [
+        "0.070152",
+        "0.070153"
+      ],
+      "resistance_fraction_exact": "1629/23221",
+      "unweighted_positive_input_ratio_display": [
+        "1.900167",
+        "1.900168"
+      ],
+      "unweighted_positive_input_ratio_exact": "20867800483452307777/10982086188599371968",
+      "unweighted_relative_difference_percent_display": [
+        "-15.983504",
+        "-15.983503"
+      ],
+      "unweighted_relative_difference_percent_exact": "-2304650185665394453142675/144189300613215454253856"
+    },
+    {
+      "id": "Y2:cool",
+      "naive_all12_printed_COP_mean_display": [
+        "3.010000",
+        "3.010000"
+      ],
+      "naive_all12_printed_COP_mean_exact": "301/100",
+      "pooled_ratio_display": [
+        "4.344829",
+        "4.344830"
+      ],
+      "pooled_ratio_exact": "94991/21863",
+      "positive_input_months": 9,
+      "unweighted_positive_input_ratio_display": [
+        "4.011381",
+        "4.011382"
+      ],
+      "unweighted_positive_input_ratio_exact": "9313886159661337067279/2321865122254203926400",
+      "unweighted_relative_difference_percent_display": [
+        "-7.674593",
+        "-7.674592"
+      ],
+      "unweighted_relative_difference_percent_exact": "-16926796719373272870741623/2205562898280490851726624"
+    }
+  ],
+  "hourly_data_acquired": false,
+  "independent_source_review": "PENDING",
+  "limits": {
+    "causal_cross_year_savings": false,
+    "hourly_data_acquired": false,
+    "independent_human_source_review": "PENDING",
+    "measurement_uncertainty_or_covariance": false,
+    "native_model_calibration": false,
+    "normalized_transcriptions_only": true,
+    "operating_authority": "none",
+    "original_publisher_body_bytes_preserved": false,
+    "physical_validation": false,
+    "rights_redistribution_review": "PENDING",
+    "source_assessors": 1,
+    "whole_building_or_complete_year_SPF": false
+  },
+  "new_measurements": 0,
+  "physical_validation": false,
+  "status": "PASS",
+  "study_sha256": "635c921ac3de4ff394237aaa2b7c5beca5d5476ec09bd9f02694935d888d9e69",
+  "summary": {
+    "groups": 4,
+    "heating_boundary_cards": 24,
+    "monthly_mode_cards": 48,
+    "new_measurements": 0,
+    "positive_input_cards": 32,
+    "rounding_compatible_cards": 32,
+    "rounding_incompatible_cards": 0,
+    "source_cells": 168,
+    "source_facility_months": 24,
+    "undefined_zero_input_cards": 16,
+    "zero_output_positive_input_cards": 1
+  },
+  "version": "en04/reported-heatpump/1.0.0"
+}

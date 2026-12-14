@@ -1,0 +1,13 @@
+amplitude_K,initial_half_width_K,cases,CERTIFIED_ALL_PHASES,VIOLATION_WITNESS,UNRESOLVED,steady_feasible_but_start_violates,steady_infeasible_but_finite_start_certified
+0,0,27,5,22,0,9,0
+0,1/10,27,5,22,0,9,0
+0,1/4,27,4,23,0,10,0
+1,0,27,4,23,0,7,0
+1,1/10,27,4,23,0,7,0
+1,1/4,27,0,27,0,11,0
+3,0,27,0,27,0,0,0
+3,1/10,27,0,27,0,0,0
+3,1/4,27,0,27,0,0,0
+5,0,27,0,27,0,0,0
+5,1/10,27,0,27,0,0,0
+5,1/4,27,0,27,0,0,0

@@ -1,0 +1,74 @@
+{
+  "schema_version": "en04/nist-room-day-bands-verification/v1",
+  "study": "en04/nist-room-day-bands/1.0.0",
+  "status": "PASS",
+  "sources": {
+    "facility": "NIST NZERTF, archived Years 1 and 2",
+    "parent_transfer_receipt_sha256": "1a364012cf474026667c13af962b3820c199d9325dfd768f25f940e1f86f543a",
+    "frozen_parent_metric_groups_reconciled": 32,
+    "independently_decoded_year2_channel_rows": 26280
+  },
+  "complete_day_admission": {
+    "calibration": {
+      "partial_days": 7,
+      "excluded_endpoints": 368,
+      "calendar_days": 150,
+      "complete_days": 143
+    },
+    "matched_transfer": {
+      "partial_days": 9,
+      "excluded_endpoints": 624,
+      "calendar_days": 150,
+      "complete_days": 132,
+      "days_without_endpoints": 9
+    },
+    "full_transfer": {
+      "partial_days": 17,
+      "excluded_endpoints": 982,
+      "calendar_days": 365,
+      "complete_days": 337,
+      "days_without_endpoints": 11
+    }
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "46795d2e26c74ea44b442f1e91d981a576795e198f828737131df3b7543d86ed",
+    "frozen_files": 5
+  },
+  "independent_audit": {
+    "status": "PASS",
+    "calibration_ranks": 28,
+    "per_day_group_maxima": 7680,
+    "endpoint_classifications": 705024,
+    "period_method_arm_rows": 36
+  },
+  "replay": {
+    "python": "3.11.16",
+    "gitless_files": 81,
+    "gitless_bytes": 25532731,
+    "socket_and_dns_probes_denied": 2,
+    "focused_tests_per_interpreter": 4,
+    "byte_identical": true
+  },
+  "native": {
+    "unit_tests": 22,
+    "main_v2_rows": 1296,
+    "accounted_intervals": 31104,
+    "exact_trace_replay": true,
+    "feasibility_envelopes": 3,
+    "fnd_envelopes": 26,
+    "linked_bundle": "PASS",
+    "fnd_tamper_rejections": 3
+  },
+  "integrity": {
+    "wrong_pin_and_duplicate_capture_rejections": 2,
+    "git_diff_check": "PASS"
+  },
+  "scope": "Whole-target-day descriptive transfer among two periods of a single test house with modeled observation age. Thermal comfort, real occupancy, HVAC interventions and different-building performance remain unevaluated.",
+  "sha256": {
+    "successors/nist-room-day-bands-v1/freeze.json": "46795d2e26c74ea44b442f1e91d981a576795e198f828737131df3b7543d86ed",
+    "successors/nist-room-day-bands-v1/results/first-attempt.json": "7cd8d2c6072e2b729137da44bef94b4dab6f0671185606a493abfef6179c3b18",
+    "successors/nist-room-day-bands-v1/results/study.json": "ea22ff3a0d594103c17ff0faa9739ce628d72a1a9d1e78b2d27b5980be168116",
+    "docs/results/2026/11-25/nist-room-day-bands-findings.md": "50935b98acda5781e6f13ce51b46b562cc2d49483537ff92840f73e440327b0d"
+  }
+}

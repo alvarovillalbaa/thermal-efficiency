@@ -1,0 +1,9 @@
+{
+  "study": "nist-room-radiant-bias-v1",
+  "parent_receipt_sha256": "68372bbc8ade9c56d7f2bb09c286586743e67aac8a583c2c6928bce78b92d0d7",
+  "calendar": "year2/0",
+  "maximum_bias_uK": 100000,
+  "schedules": ["archived_18h", "archived_19h", "radius5_139_reads", "radius5_138_reads"],
+  "analysis": "Exact first failing bias of each sign and each room on fixed schedules. Certify every lower integer with disjoint interval coverage. Independent room biases remain constant across time and apply only to admitted requested radiant inputs.",
+  "scope": "Same 3232 issues, nominal hourly comparison, forecast budgets, screening decisions, and already evaluated schedules. No schedule fitting or equipment calibration."
+}

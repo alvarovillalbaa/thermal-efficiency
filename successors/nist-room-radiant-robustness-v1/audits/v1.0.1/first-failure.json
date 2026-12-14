@@ -1,0 +1,14 @@
+{
+  "status": "ERROR",
+  "audit": "v1.0.0 standalone invocation in the first isolated stage",
+  "runtime": "Python 3.12",
+  "freeze_sha256": "e573425506137eeb337292f7d6c7ad7752775e292df494920a8838f0cac188fe",
+  "study_sha256": "bb8df4264b530c1e232227fd322d87cbc371e42e28070e2a6d8bdbfae9e055e3",
+  "trace": [
+    "audit_robust.py:148: audit(*bound, study, args.freeze_sha256)",
+    "audit_robust.py:125: check_exclusion(proof, candidates, gains, needed, hours, accepted[\"weights\"])",
+    "audit_19h.py:53: if weight not in tables:",
+    "TypeError: unhashable type: 'list'"
+  ],
+  "revision": "Convert the pinned weight arrays to tuples at the audit boundary."
+}

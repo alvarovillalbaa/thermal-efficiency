@@ -1,0 +1,128 @@
+{
+  "denial_probes_per_process": 6,
+  "exact_replay": true,
+  "figure_intake": {
+    "hourly_csv_availability": {
+      "catalog_link_open": "unreadable",
+      "site_11_http_status": 400,
+      "site_12_http_status": 400
+    },
+    "native_panel_titles_visually_checked": true,
+    "native_panels_extracted": 11,
+    "pdf_page_one_based": 72,
+    "pdf_sha256": "f7510152d7f8597e38ccdccf86a58f410d8fb6a8012ede8116b1ffc5186c3ff5",
+    "printed_page": 57,
+    "public_pdf_url": "https://www.osti.gov/servlets/purl/1973090",
+    "raster_tool": "pdfimages version 26.04.0"
+  },
+  "files_sha256": {
+    "docs/results/2026/12-02/nrel-field-cop-boundary-verification.json": "087a044e31b3c45089c0f993933823d9cd89e8a17f0d8ad3e400860ad6dce9f5",
+    "docs/results/2026/12-03/nrel-auxiliary-energy-share-verification.json": "53a42bc1d6e66e7d36072d8cbe7dbd95ed9a985d3824e46ac5d17f430d4717d2",
+    "successors/nrel-auxiliary-energy-share-v1/README.md": "e218d44a2564deddc629f39f7a2e50918829be80f3e9ec83eae86a67a6900a52",
+    "successors/nrel-auxiliary-energy-share-v1/audit_energy_share.py": "42282e76ec24a1746ac580f1b4d49ce45c25d7fcdc639316ed28e4847f478fed",
+    "successors/nrel-auxiliary-energy-share-v1/freeze.json": "482cc67ec356cded3d45d71a9c97a91289d2f5fbfee0b0917e438c88e7a6414e",
+    "successors/nrel-auxiliary-energy-share-v1/protocol.json": "1b3eac2eef1d16556c65996f962db742ac6ff8ca143c4303369366a130f615b0",
+    "successors/nrel-auxiliary-energy-share-v1/results/first-attempt.json": "3178595b6f88a654201a04c69fbd8a76268fc28726a59059e47e3767d9c0c538",
+    "successors/nrel-auxiliary-energy-share-v1/results/study.json": "4b798f61cc262462dcdf7a4820a99d295f76e82e18df2619c47ffa70a2f1dd32",
+    "successors/nrel-auxiliary-energy-share-v1/run_energy_share.py": "36086bb6a424d3617ba596059b1815a5098980ba52bc3326ced5139a76d05750",
+    "successors/nrel-auxiliary-energy-share-v1/source-ratings-runtime.csv": "853bf6648d12d91ca880243826048e444438d837cd1e50eb7c6f8ca12b82d86d",
+    "successors/nrel-field-cop-boundary-v1/README.md": "6a1c6f6a460715db18f62e5e067defa3230f34bb0fbc24ae06ca8ed282a88fa3",
+    "successors/nrel-field-cop-boundary-v1/audit.py": "8f32a510e00ade3004283c8b5c2bcb750203f1bb8c7bf456f6cc203f0fbbeb1c",
+    "successors/nrel-field-cop-boundary-v1/freeze.json": "5a42df26331a0f1aadcbad9e61b18a818d307c2954ead8d776db23493ce1b3b9",
+    "successors/nrel-field-cop-boundary-v1/ledger.py": "433d80fb1bdcb1076fee2b47ad533d78f19a08027d6a5416e88d4f4427923423",
+    "successors/nrel-field-cop-boundary-v1/metric-rows.csv": "07487424b6af5ac318cfa79631035031a8245474299407fb6e8cc8eba54e832d",
+    "successors/nrel-field-cop-boundary-v1/protocol.json": "79e46e845da0b4e0c5d8208ca53b7952f420c2c016dbbdad0c2377c23e61be8f",
+    "successors/nrel-field-cop-boundary-v1/results/first-attempt.json": "900afd36e7337b86df86e1d9e0893b418f5c84547e1b13ee89f4e1ee40019e74",
+    "successors/nrel-field-cop-boundary-v1/results/study.json": "fa62d7d5a3f17d1fc06f43c767f90a2b89436b64f4012e7348c876114e12e6b8",
+    "successors/nrel-field-cop-boundary-v1/run.py": "ed15d4156dcb0fb5db17a014a19197db79b7afb8b6e0db3f7d3dffe610950c4b",
+    "successors/nrel-field-cop-boundary-v1/site-rows.csv": "29a8e1d8967466cb4ccca8c5448dbe85d860f21ab6d0779c0160fc33a5775ae9",
+    "successors/nrel-figure41-resistance-v1/README.md": "9ff3b3b19226a912add920fd22b2720d8baa1d9fdcb35b582b28e5cb6b725aad",
+    "successors/nrel-figure41-resistance-v1/audit_figure41.py": "dcad5a19160e6fed6fd52fec344d36f75dfaf8b11aec2f3cbec3f4e032d07657",
+    "successors/nrel-figure41-resistance-v1/figure41-panels.ppm.gz": "94459a7d55d54d70212108d30f9873e286b3d9c6a52c294c6146819258a911bc",
+    "successors/nrel-figure41-resistance-v1/freeze.json": "7d63c519788bab59fb8023857743bbceffaf655543da954a424bfa9ba97baa2a",
+    "successors/nrel-figure41-resistance-v1/protocol.json": "60bef1faf974c8276f0e406fcf94b2ee525f909080d92d9583d6e3a6e1397e51",
+    "successors/nrel-figure41-resistance-v1/results/first-attempt.json": "c2aacf95756b4e04261c9f782af93ee1e77870d90ce9df861d5fa2b69b609260",
+    "successors/nrel-figure41-resistance-v1/results/study.json": "91e21737eb9a32ed356077ab3e339b6c054dadf9c60df14f64e2f4924d8339f6",
+    "successors/nrel-figure41-resistance-v1/run_figure41.py": "454e772349fc927863d452953b8bbf9b12b6af7aa66a3ab31492477330248be0",
+    "tools/verify_nist_room_hour_export.py": "2b3824a0fa3e4f782c22e060e851054070e097a0b85c8266c8b0194aaf2ee04f",
+    "tools/verify_nrel_auxiliary_energy_share.py": "82af72978b70a7aab0bdd9e575e7335ff5911e17e52ed3d27a42e4da7f9b91a1",
+    "tools/verify_nrel_figure41.py": "662382a24b1d63b396d54d015db2f1c0d9f71e00290a1d50fed9ed24e2b5dd85"
+  },
+  "findings_sha256": "078ccc2d8535cb10cbfe43957a13319169262f4bc80b9eaebb05bf0af96c37bd",
+  "freeze_sha256": "7d63c519788bab59fb8023857743bbceffaf655543da954a424bfa9ba97baa2a",
+  "gitless": true,
+  "independent_audit": {
+    "allocation_intervals": 33,
+    "bin_censuses": 132,
+    "native_panels": 11,
+    "pairs": 55,
+    "status": "PASS",
+    "study_sha256": "91e21737eb9a32ed356077ab3e339b6c054dadf9c60df14f64e2f4924d8339f6"
+  },
+  "logical_bytes": 404369,
+  "native_EN04": {
+    "empirical_validation": false,
+    "exact_replay": true,
+    "feasibility_envelopes": 3,
+    "fresh_installation": false,
+    "head": "102200d2c6fb01c21a57c883143d78aa6dcbea13",
+    "higher_order_step_size_max_error_c": 0.00030661927232245034,
+    "hosted_ci": false,
+    "maximum_normalized_decimal_residual": 9.85e-16,
+    "provider_calls": 0,
+    "purchased_spend_eur": 0,
+    "status_counts": {
+      "feasible": 862,
+      "infeasible": 434
+    },
+    "timing_diagnostic_s": {
+      "predictive": {
+        "count": 648,
+        "maximum": 0.010513082961551845,
+        "median": 0.0021777295623905957,
+        "minimum": 0.0003361250273883343,
+        "sum": 2.073632041574456
+      },
+      "rule": {
+        "count": 648,
+        "maximum": 0.0011377079645171762,
+        "median": 0.00048575003165751696,
+        "minimum": 0.00033145793713629246,
+        "sum": 0.3276417151791975
+      }
+    },
+    "unit_tests": 22,
+    "verification_cpu_s": 6.97023,
+    "verification_wall_s": 7.055531834019348,
+    "verified_intervals": 31104,
+    "verified_rows": 1296
+  },
+  "native_FND01": {
+    "contracts_source_hashes": {
+      "src/research_contracts/__init__.py": "bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a",
+      "src/research_contracts/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "src/research_contracts/cli.py": "dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07",
+      "src/research_contracts/validator.py": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be"
+    },
+    "dependency_use": "Existing read-only JSON Schema dependencies; no install or environment mutation",
+    "domain_schemas": 2,
+    "fnd01_envelopes": 26,
+    "linked_bundle": "PASS",
+    "repository_receipt_write_intercepted": true,
+    "tamper_rejections": 3
+  },
+  "parent_verification_sha256": "53a42bc1d6e66e7d36072d8cbe7dbd95ed9a985d3824e46ac5d17f430d4717d2",
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 31,
+  "status": "PASS",
+  "study_sha256": "91e21737eb9a32ed356077ab3e339b6c054dadf9c60df14f64e2f4924d8339f6",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

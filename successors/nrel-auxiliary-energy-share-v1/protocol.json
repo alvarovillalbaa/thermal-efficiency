@@ -1,0 +1,13 @@
+{
+  "study": "en04/nrel-auxiliary-energy-share/1.0.0",
+  "field_cop_receipt_sha256": "087a044e31b3c45089c0f993933823d9cd89e8a17f0d8ad3e400860ad6dce9f5",
+  "site_roster": [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13],
+  "gas_site": 3,
+  "hours_print_halfwidth": "1/2",
+  "percentage_print_halfwidth_points": "1/20",
+  "energy_print_halfwidth_kWh": "1/2",
+  "post_defrost_power_print_halfwidth_kW": "1/20",
+  "boundaries": ["energy_only", "rated_separate_runtime", "rated_shared_runtime"],
+  "source": "Winkler and Ramaraj (2023), NREL/TP-5500-84745, Tables 5, 11 and 13, winter 2021-2022",
+  "expected_electric_pairs": 55
+}

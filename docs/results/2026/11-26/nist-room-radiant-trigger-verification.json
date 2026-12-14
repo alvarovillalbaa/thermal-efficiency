@@ -1,0 +1,67 @@
+{
+  "study": "en04/nist-room-radiant-trigger/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "2ea0eb1f627afa4711162b0e216609bc1ac604696069dc1a4113981a43860c34",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "cadence_receipt_sha256": "9939a5837ae01147e69dc57a06a9939cf510cdd2ac18da94e737b5212a1c9304",
+    "building_count": 1,
+    "rooms": 2,
+    "training_issues": 748,
+    "test_issues": {"year1": 3437, "year2": 3232},
+    "year2_tail_utc_issues_preserved": 5,
+    "block_parities": [0, 1]
+  },
+  "primary": {
+    "criterion_met": false,
+    "selected_threshold_mK": 160,
+    "training_threshold_candidates": 6,
+    "test_blocks_passing_both_margins": 1,
+    "test_blocks_total": 8,
+    "registered_limits_mK": {"MAE": 10, "absolute_p95": 20},
+    "worst_trigger_penalty_mK_rounded": {"MAE": 15.157, "absolute_p95": 38.338},
+    "worst_fixed_two_hour_penalty_mK_rounded": {"MAE": 15.720, "absolute_p95": 48.963},
+    "worst_hindsight_marginal_penalty_mK_rounded": {"MAE": 4.942, "absolute_p95": 12.371},
+    "requests_on_scored_issues": {"year1": {"0": 1719, "1": 1718}, "year2": {"0": 1616, "1": 1616}}
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "calibration_saved_before_test_scoring": true,
+    "exact_hourly_driver_and_both_fixed_cadence_controls": true,
+    "independently_scored_thermal_errors": 126152,
+    "independent_request_tapes": 24,
+    "independent_hindsight_room_phase_year_blocks": 8,
+    "gitless_replay_python": "3.11.16",
+    "gitless_audit_python": "3.12.14",
+    "read_set_files": 141,
+    "read_set_logical_bytes": 24289277,
+    "read_set_manifest_sha256": "598069d5c7b17ab31f1778d8fd18319ef370fc2a794d87faf651383dcbbaa9ed",
+    "original_and_staged_hashes_match": true,
+    "denial_probes": ["socket creation", "DNS", "original workspace read", "file write", "directory creation"],
+    "byte_exact_replay_of_three_capture_files": true,
+    "isolated_tamper_refusals": ["wrong freeze pin", "changed trigger method", "changed cadence comparison", "changed first attempt", "false hindsight error"],
+    "focused_tests_per_python": 5,
+    "owner_unit_tests": 22,
+    "workspace_tests": 18,
+    "git_diff_check": "PASS",
+    "owner_baseline": {
+      "verified_rows": 1296,
+      "independently_accounted_intervals": 31104,
+      "exact_replay": true,
+      "trajectory_envelopes": 3,
+      "maximum_normalized_decimal_residual": 9.85e-16,
+      "historical_verification_receipt_sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"
+    }
+  },
+  "registration_checks": [
+    {"check": "Pre-freeze roster-only dry run", "first": "A contiguous February–June slice omitted the five UTC February roles at the end of the Year 2 archive. The declared calibration end was later than the frozen training block.", "resolved": "Preserved the exact parent issue digest for each test, including the five tail roles. Pinned the actual training boundary and purged its final target. The dry run formed no new forecast or schedule scores."}
+  ],
+  "files_sha256": {
+    "successors/nist-room-radiant-trigger-v1/freeze.json": "2ea0eb1f627afa4711162b0e216609bc1ac604696069dc1a4113981a43860c34",
+    "successors/nist-room-radiant-trigger-v1/results/first-attempt.json": "e5c3be4ad3e01dd4fc9c4a6ffbd14e502020dda91ed65dce34fbb96f73a4210e",
+    "successors/nist-room-radiant-trigger-v1/results/calibration.json": "3df1ff2099f1656b816540a4615dd9583b5cf1c45823ad17bb829a5b547cad23",
+    "successors/nist-room-radiant-trigger-v1/results/study.json": "294554ea801757bc8f138fcb580f86fec585f65299bbeda6ae462f4c1c0b85b3",
+    "docs/results/2026/11-26/nist-room-radiant-trigger-findings.md": "dc3d3adc0cf101a2706f21e31a914f9c54c35ce01fc702a1b3b35f2437ee18ac"
+  },
+  "scope": "A deterministic replay of recorded hourly sensor channels from two periods in one NIST house. Hindsight MAE and p95 minima are exact independently and can use different request schedules. Prospective metrology, sensor duty costs, closed-loop effects, building transfer and fresh installation remain open."
+}

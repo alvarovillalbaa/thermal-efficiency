@@ -1,0 +1,12 @@
+{
+  "source_inputs": "successors/compressor-cycle-v1/inputs.json",
+  "source_weather_study": "successors/weather-phase-v1/results/study.json",
+  "horizon_h": "48",
+  "weather_period_h": "24",
+  "outdoor_amplitude_K": ["0", "1", "3", "5"],
+  "initial_temperature_center_c": "20",
+  "initial_half_width_K": ["0", "1/10", "1/4"],
+  "initialization": "Actual T(0) lies in the declared center +/- half-width, independently of the unknown weather phase. Full heating on begins at t=0. Same inherited Lmin,duty,dwell and mean forcing; weather response starts from zero at t=0.",
+  "weather": "Mean air+A*cos(2*pi*t/24+phi), with one unknown fixed phase per realization. These are authored sensitivities, not measured weather.",
+  "electricity": "Not evaluated. Useful heat is immediately available; COP,startup electricity,auxiliary energy and plant calibration remain outside this thermal test."
+}

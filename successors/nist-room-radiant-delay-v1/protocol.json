@@ -1,0 +1,17 @@
+{
+  "study": "en04/nist-room-radiant-delay/1.0.0",
+  "question": "When the radiant reading is delayed, does transporting the earlier radiant-minus-air gap to the current air state retain its forecast value?",
+  "parent_receipt_sha256": "9fe40539302bd939947fa35002180d1a74fefece3a1e4c0238e0cef26abb142b",
+  "dataset": "https://pages.nist.gov/netzero/data.html",
+  "registration": "The source tape and zero-delay forecasts are exposed from the parent. Freeze the additional lags, estimators, match rules, metrics and audit before analysis.",
+  "extra_delay_hours": [1, 2, 4, 6],
+  "horizons_hours": [1, 6],
+  "utc_months": [2, 3, 4, 5, 6],
+  "roster": "Start from the parent's screened paired radiant origins and warmed hourly tape. Require every preceding parent issue through the maximum six-hour delay, and screened sensors at the issue and each registered earlier lag. Require every admitted parent hour up to the forecast target. Do not require future radiant records. Share the same complete cohort across all ages and arms. Fit only on chronological Year 1 training origins.",
+  "gap_estimation": "Write g=R−T_air on the micro-degree integer grid. At each age and room fit g_now=b+a*g_stale by least squares with 0≤a≤1 and a free intercept, independently of room target errors. Use the intercept-only training mean of g_now as a no-radiant baseline, the raw stale R as the unadjusted baseline, and T_air_now+g_stale as the unfitted re-anchoring baseline. The adapted input is T_air_now+round(b+a*g_stale). Round ties to even.",
+  "common_arms": ["persistence", "base", "timely_radiant", "mean_gap"],
+  "delay_arms": ["stale_radiant", "stale_gap", "adapted_gap"],
+  "rollout": "Use the frozen base and radiant forecast cards from the parent with no re-fitting. Hold issue weather, HVAC and the supplied radiant input for every recursive arm. Timely air and HVAC remain available in all artificial delay cases. The timely radiant observation is only a zero-delay comparator and the reconstruction target.",
+  "primary": "At one extra hour of delay and one-hour forecast lead, require adapted_gap to lower room temperature MAE versus both stale_radiant and mean_gap in each room in each test year. Retain exceptions and compare against unfitted stale_gap, base and persistence. At each delay compare six-hour MAE and p95. Also score error in reconstructing issue radiant temperature before any propagation.",
+  "limits": "Artificial additional release delays on one archived dwelling with a screened prior air and radiant pair. These are matched complete-window scores and leave dropout, timing jitter, closed-loop effects and transfer to other buildings unverified."
+}

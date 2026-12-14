@@ -1,0 +1,856 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "b04415dcdd000087def988323e5d7da79809508b",
+  "local_parent": "102200d2c6fb01c21a57c883143d78aa6dcbea13",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-04/verification.json": {
+      "sha256": "efeef3d5c4928f3c9eefd74280b3b26079cfd58ac728ef9e19cc99bbca9dad35",
+      "reason": "preserve original committed receipt, separately filed rerun"
+    },
+    "docs/results/2026/11-17/causal-zone-independent-authored-checks.json": {
+      "sha256": "389242d6714d38ef7acfa509978cdf327a88c920c07f169b019ee08e51510683",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/causal-zone-independent-execution.json": {
+      "sha256": "2039e8ec229f7cd214929dcfd59f7fd377ee907f990f190c411d50b0c8024482",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/causal-zone-independent-first-command.json": {
+      "sha256": "654541a7873aece6411d43e7725d25b405247ce87c2f9cb905ea666035c89809",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-comfort-closure-checks.json": {
+      "sha256": "0adc7d63b858211fa216797e58623b387bc4cc2bba2492f35033167748a82954",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-comfort-development-checks.json": {
+      "sha256": "8e2a09d9a99fd305661251bd82aa46ec66541a99634cc6d51279482f5d8f03f4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-comfort-first-audit-command.json": {
+      "sha256": "56b7b8c6e787cf2a1faf3d51499e2b2807ed12d8012dee1c82406072b1de2126",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-comfort-first-capture-command.json": {
+      "sha256": "1ab4aed0a6af515d34b1749b6320734f39cb72a9f2ba6dc1eca28f1c0fffa25b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-comfort-native-checks.json": {
+      "sha256": "823e5e90332b7c82fb98902af79b813a0b626380e84aed877838a49072a306b3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-comfort-v1.0.1-development-checks.json": {
+      "sha256": "418d110c53a732a70e462a7f561c050c5dec8b7a11b9fc00e7329b236172ba9c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-comfort-v1.0.1-first-audit-command.json": {
+      "sha256": "478fc5f46759de5bca1b84c116a8e5529ee1acdc15ef9d0bd56147771ef3d960",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-comfort-v1.0.1-first-capture-command.json": {
+      "sha256": "ef729374655dab12c764c6322a76dea8a2b3d041d9fe34f60e104d8d02a14509",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/compressor-cycle-development-controls.json": {
+      "sha256": "d0801e42a5037e057792de158543706204526cee6937841c06192168430e9c60",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/compressor-cycle-first-phases.json": {
+      "sha256": "3d197646208b59c0cd0d8fd9067b1516fb135739b8b9a1a3e68fc0d8229d3304",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/compressor-cycle-native-baseline.json": {
+      "sha256": "fe8d18f170a7b4116347af99e53a673736b5428e23286564503d6ea03e89ff8c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/compressor-cycle-replay-python311.json": {
+      "sha256": "578d3ae6ba27145e528807881cdbd09e520d34aef6557bce54f3268b4c0eb7b4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/compressor-cycle-replay-python312.json": {
+      "sha256": "65d6c8cbeef292f4f7fe6dd94274f3aac590855991b04a23a12c4edc78ae4e42",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/compressor-cycle-runtime-readbacks.json": {
+      "sha256": "36d848cb6a77cba01b04e4d66d14abc5b8482b3b5650b3eecd6d657dc461b1e4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/finite-start-development-controls.json": {
+      "sha256": "b4adae5491ac7bee9bf9b16f68c57cc32670ad03b54fa22f0eba78fda560ed60",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/finite-start-first-phases.json": {
+      "sha256": "f3003be64e4339486ef64016fe2b41626bce78e1e222885b65458b7fbd8930dd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/finite-start-native.json": {
+      "sha256": "52d6e301b356b57f3d71538332026d15f60059b517a0371662ae6a145ce35de1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/finite-start-replay-python311.json": {
+      "sha256": "4370562eac3934f396c73a138cfb5dec096c4744962989812b81a7ee68efaff2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/finite-start-replay-python312.json": {
+      "sha256": "40272589730acbf6d6104d7408a7f48e62f0d33e20c48d4c90e623da561ad234",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/finite-start-runtime-readbacks.json": {
+      "sha256": "e24d455a78e714dd6f05bd44d301c0b50e301fa35da7e30cd2dd354b6bcd7470",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/finite-start-verification.json": {
+      "sha256": "ed38a3bf0ecac0453a8f794345e898ca90996089ac6bb4c0c76b28f3e836c5fe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-development.json": {
+      "sha256": "481c765235233d7c5a7a336ec3ba929b9bd47ff192908a96df964fbe787ca4b2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-first.json": {
+      "sha256": "5f317913f348e9d0a80ae2267495cdf0b00850da5ac1470005c424493d739815",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-native-checks.json": {
+      "sha256": "c4c5b92b55c6dc48232f24e195cc3ea0ab58c73758e9f73f2ee306a4a88135be",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-preparation-dictionary.json": {
+      "sha256": "c545a03dbd132c316b414973c63c1616a1919c1b3f8abb1c12f71b30c00ff983",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-preparation-hashes.json": {
+      "sha256": "f5437ab548e667baa7fdb2bd5313c943ec20553effdd228e4e35d7b67391f8f4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-preparation-index.json": {
+      "sha256": "4bd4acb54f7518cc2680f8e569f2d2866ff2ecb252a95585a6610d05e8e6e3c4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-preparation-issues.json": {
+      "sha256": "37a090acf1d9ec818eb7880a2603f4ad57819fe511398e60c0c20390c5ebefea",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-preparation-metadata.json": {
+      "sha256": "e02c115f9de249a5e57286c79267454516f449015034e53a31dddbc6b400ad8a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-preparation.json": {
+      "sha256": "e527d843896083d5feaf95942a58a51107a9b1f4bb1d2f74e9606b92139b0d5e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-python311.json": {
+      "sha256": "850276fef47a9542f9fa503e85cd75465bbc27612b11d5ab3d05b588d348b52b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-python312.json": {
+      "sha256": "962614992e0f7171030a98ccdbf1ef39bcc82c9c2130cca10ce9c4bc61488838",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-readbacks.json": {
+      "sha256": "c3753edbf13792062dbdbed665b1e38d59363fe310b84c8afe17c0809b02b6e5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/nist-hvac-verification.json": {
+      "sha256": "329e50f489ea7e73c7670f0de5b50b321330f72579a44dae20ffc5c83cf1bcac",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/weather-phase-development-controls.json": {
+      "sha256": "bf773553b9f623f0c5e2ebba33bdc2ab623b2e7b1a763026e70c433ba468cd5f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/weather-phase-first-phases.json": {
+      "sha256": "bde0d3a290b9b19403b0cb42f210e1d297dd1c4f34e03bc974aa43eb21840bed",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/weather-phase-native.json": {
+      "sha256": "6242d5811a6b60db2740a4c58d4472d935bb994a43b8d54c1657533bf7e10b4c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/weather-phase-post-first-refusal.json": {
+      "sha256": "7ac7b8f1995119fdea42aee7a77bbd0cfae2534b9e11d3bf4deba06b5fc3e8a7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/weather-phase-postchecks.json": {
+      "sha256": "cc4ac19ffd0922760bfcd754f9b0c7814dc56ce31948c0b95b65fa834a822ac6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/weather-phase-replay-python311.json": {
+      "sha256": "dba3623a9c48d685ebbf0378c4641e017c8252c4bce5badf9e5823adc7fb5877",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/weather-phase-replay-python312.json": {
+      "sha256": "8c625080487ca102f56c0a7e929e824032e258d3cf3987237d9fda9870dd8580",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/weather-phase-verification.json": {
+      "sha256": "caa5f25e4edb84d1ece7fc81453e67506c19f786844da7846facd5286804f4f2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/nist-boundary-parity-development-corrected.json": {
+      "sha256": "d2855695230fa83439d36519b9346dd966079d18ca24633c08d5202e0216c702",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/nist-boundary-parity-development.json": {
+      "sha256": "ceaffb874026fc5e12948d36b29965df49cc8d2f54cf6ffc548f2229e62757a3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/nist-boundary-parity-first.json": {
+      "sha256": "e6e1ffc5824bba7a621f9479981be7b7e7df1744d84630d8a7b30bf93c8431c9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/nist-boundary-parity-native.json": {
+      "sha256": "01ee3eb91757a52c6d10fed3c7d5643411168bab9562bcbe86cca9e38199a3f5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/nist-boundary-parity-python311.json": {
+      "sha256": "12201c05b031d84e8b3c600ae7a61a6d994436ac821332bb8c78b780643eecf4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/nist-boundary-parity-python312.json": {
+      "sha256": "6f7e6f555f1d7b2e2a7338977e0643c2d2d34ddcdffa2b2a9e6ac0c91093e0fb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/nist-boundary-parity-readbacks.json": {
+      "sha256": "02db2502fc40bd480f643aabe9974a3f8b6dbb61fe39b26d1110eaf0c3c69607",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/nist-boundary-parity-verification.json": {
+      "sha256": "694e455954657066819b7efd4a706921e7fafc476a017bf2b7738e1c69592865",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-clock-development.json": {
+      "sha256": "eb191a906d572c09585852c012d9e53083e7c756b0980be2eb5e605331211ff4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-clock-first.json": {
+      "sha256": "09a3938cad6226ba9479e2ba1c89f1bff7a83c116500eb8eb5b1f759ae397eed",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-corrected-first.json": {
+      "sha256": "279a336b14885094bd80008806bc6460f76355d32ad6bcfb834f73fdee2b5d1e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-correction-development.json": {
+      "sha256": "a28a26961f0c77a8ebe84bc83d29152da66ccb3ed2e0163d453a89c1624834dd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-development.json": {
+      "sha256": "41cb666d5eec3b2a63ae9d356bcb40021e23334ec21844644080df2493e76639",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-exact-readback.json": {
+      "sha256": "f69fb20d6ffbc9b1db7487d9aefad492ba4a6e4a22f6769c9b11f774254cc40c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-first.json": {
+      "sha256": "183f711ed56f02c0f175148683605f33d180e82fa697dbe867d589239d69ae8b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-native.json": {
+      "sha256": "c8f6740aaa4d6bf006ffd209cd6c68f4457e8ef62911429bc85fe9f1aa495070",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-python311.json": {
+      "sha256": "015245b5ea321906c8695a5d6f5a276ef6a8b5cf0ed1e6f979137e56ae8256ef",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-python312.json": {
+      "sha256": "c9e21b83b83ebe7190854e0ad4237b9a67d33d9f0db258fac359879f91907257",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-readbacks.json": {
+      "sha256": "3aed0e5c7fb9f5c085b2ef7832ef87b9e120b6845113d0b11f1e9ecf20cb724f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-minute-parity-verification.json": {
+      "sha256": "2740ea81717c685edd21d0302edb11e2b66dba99e687d2df320ff6891fb5b83e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-source-body-correction-development.json": {
+      "sha256": "4ff1a421da1325cfa17d6c0ed2f640f70ef787b7355930a2f14fabfbcb47c2c0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-source-body-development.json": {
+      "sha256": "6e496caa466107fc3b936c55ebc38c3fc402d05fa9e1690dd4d3be54e214026d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-source-body-native.json": {
+      "sha256": "bfe69fabd70baba4ecc6c87213676066f2c5cc73e7d6c76fe03dc2b109514987",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-source-body-replays.json": {
+      "sha256": "66b40292da76553c23ab8445ea3b872547a11e93ef57fb802ad7f1cc09cd03a3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/nist-source-body-verification.json": {
+      "sha256": "fde1359ee2eede17851ac9a0c424e50b38b0d8c1e9e2d2eff74ffb787e58e640",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-development-01.json": {
+      "sha256": "d872bffe56c3ac5e4319688a6166c9c5a04a4cfff4da9dba3e69cc9437327232",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-exact-readback.json": {
+      "sha256": "491b0ec87fa3f727d018dd4c96c72f073f49827737ee95becb691abd86e55181",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-first.json": {
+      "sha256": "27e6390186f67a7e5fcb91d9a28f9ff6b66326438932f710e1958826acb1bb1f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-native.json": {
+      "sha256": "61ce9e7f4bfc976c354837dbbafb3872157df8d80307aabcf6b4a341e7cd5788",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-python311.json": {
+      "sha256": "bf85acd8a167b691d5e2d64ab3c921cc372c6c0a682c2f549d5f3dc256e00083",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-python312.json": {
+      "sha256": "77505d3fd2673d9872e6844467b6cc9c9ddfcb44e2690859050b8eebdf2607d0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-readbacks.json": {
+      "sha256": "3102ce00c2421c334e5f85c24347f7a7b5cd496140b76ff9ebaecb686a13f0ed",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-supporting.json": {
+      "sha256": "b4ece706c41ff28936a606a5ea4438d994c2124ce29b960bf7efd188ac6255c9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/repeated-horizon-verification.json": {
+      "sha256": "7e8add3d6905f94ad64eb29f51e9932e16a60234750658cef391c3a7140b57e8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-development.json": {
+      "sha256": "bbe87fb381f8b90b325b7a2cf85747c1f624297486c39c7cb8a1b74ec30899cf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-exact-readback.json": {
+      "sha256": "d26e22b0e48f28f78c7fe566a1657643e4b336e7bdb8e7f831db50ffab58acc2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-first.json": {
+      "sha256": "cfa09f6bb9e4cd9c94fa9f69bef7cc1b1eb86aff1102e19398a3c2e5d4dff607",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-native.json": {
+      "sha256": "a5c97bf5bac97707febc14061dc755adb35234eeeb884ad711f0fd97b3a3cfb5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-python311.json": {
+      "sha256": "a73b0afac77ec98c2fac811ed85ddefacc478af3cc7debc5c377635ed8e42e7d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-python312.json": {
+      "sha256": "41b4f37868ab0ba0d1d40c5b92f98896a849fe755e3985a25cd49d28544d2995",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-readbacks.json": {
+      "sha256": "b1618e488e7eb47328d50f6bf7b1a91ea41cf65efafe552a97dd2174d1ee5159",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-supporting.json": {
+      "sha256": "c9093ea6c93603eb2541b030739329b14e6f0b2b0dfe4a5d998d098fce99e545",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/terminal-inventory-verification.json": {
+      "sha256": "264e2a487ef0d87a4339dc6ffbf3ffe9db7aa49e8aa365f90be4e6867c09b00c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-development-01.json": {
+      "sha256": "aa7b0257345294b8dda9e1fcbea4670cfe063869d2f924c518e5bff7893670f0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-development-02.json": {
+      "sha256": "6483faade31447dcd2ee982a5df146af92b5a2a3896251145d9c3fafa21b6dd5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-exact-readback.json": {
+      "sha256": "914f2b5055fe6d04cdeb647fad3cba94471e9802b4a390352a9d262d4b7d1d71",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-first.json": {
+      "sha256": "66cd046b1396422d69a919ed7b5952401d1374b52e4ce991c2b8a561fb9b3a5b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-native.json": {
+      "sha256": "cedd65212ed6978df67fb9e8651121186ad97e1663a99c4b0517e037d5c3ac84",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-python311.json": {
+      "sha256": "69c13594ecf9052284ba028fed07ebfc878291e5a0504670c38adedd5f66b89d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-python312.json": {
+      "sha256": "bdc8564f266dbe6a22e05a70d89298fb5793b76071ff3cbb85ea685210100ca1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-readbacks.json": {
+      "sha256": "c703e5d2387a271762ef8955f9a8c8430225629c2fae71ada062272b0b133a35",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-supporting.json": {
+      "sha256": "86f0fa4a57702cd4a2657c496b126276bbb72eef235a5d418a0f8863ac0475bb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/heat-disturbance-verification.json": {
+      "sha256": "572bb03210105300a5e9f71ff8ef6f3b6306be1d210bc960e2e9d1fab748d5dc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-development-01.json": {
+      "sha256": "00e99693e412d8230820340bcc0630a920e40b27d650aa383438af4ac14b00f4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-exact-readback.json": {
+      "sha256": "97a8615c22ff85ff2edd519aabe09a0d8d26a621c21551cb69814746295b1c8f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-first.json": {
+      "sha256": "28ff58602fa6121504c6d09ebfc986e9a68d62851d16be43550da71fad3e8fef",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-native.json": {
+      "sha256": "07939e22f6151b8561b1ecc94fb841bb9e93dc51657d1ee6daff4d77fd9cda32",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-python311.json": {
+      "sha256": "53de738159f42013c962afad03f5cd268b45ca3407e8dfdefee6434fcda8149f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-python312.json": {
+      "sha256": "ee7711b324ec3d2b41b1a6d4d1b89c1c837f6ebf345f2c07150c966c72a0ead8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-readbacks.json": {
+      "sha256": "e6d1b0f0a0e901f6a1872dbfa680f3eaed00d09e34618ef51ae3cb6eae933fd4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-supporting.json": {
+      "sha256": "a63cf9dabfa0d11d863702835f6ceeaff06d6cce7aa78a9ac2f37fb1ee0dfe21",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/parameter-box-verification.json": {
+      "sha256": "b3b33072f1f7ae16aa5a64ebbf5edb18a458c30e2bf7b755bc45b45bc5a9f919",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-development-02.json": {
+      "sha256": "450c16878b7062925b779b744980376d536b517fd0c010544ea50f933a33b0ed",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-exact-readback.json": {
+      "sha256": "c83a50ae17759772805f78460f25101aeb8f809c2e6a35982fda599f4cb91800",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-first.json": {
+      "sha256": "a2cc20fc9d60c32f9e81196214ac59c55165b19754313435ccaac023899173c3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-native.json": {
+      "sha256": "9a571043544c3252858fa696199dc15bb2de0937f1c9ee8b103d582698eaf3e6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-python311.json": {
+      "sha256": "c77714979eeb9808698e6a6dfb82a01d41aaa7c43449b4ac451cef2ac3c7c8b3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-python312.json": {
+      "sha256": "d54ced21062cbee451228dd3f6dc12ec2929c94d8542165ca672b456d223749d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-readbacks.json": {
+      "sha256": "f4369398176c31d508250c777bd3c31e812359344f17902675a3ef47aa5184dd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-supporting.json": {
+      "sha256": "fdbbe64554a2f53bcf223e6657147919f1bac82b1ae644187de1676b16feff9a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/corner-comfort-verification.json": {
+      "sha256": "74a115118ff9cf14188432c43ec0c0a317cfcebb8c0193f06cf1c589084f5329",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/varying-parameters-development-02.json": {
+      "sha256": "502d9c8bdceeb00efa9a466e5647917b942685714d4ad69b0e514cfbd8caf9d7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/varying-parameters-development.json": {
+      "sha256": "d74768823d75618353be90b9ddc7e69628bc4ab0a0e81c3be146dd5cd64e31a4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/varying-parameters-first.json": {
+      "sha256": "8abae19f596a21adbf0bb0a1b87da08a80d64c19e198e308406f36e415a365a2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/varying-parameters-native.json": {
+      "sha256": "a7a62530484da32ad09ce99b7bdd71f70f50687bcb820c182f0c24d57b39fd54",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/varying-parameters-parent-audit.json": {
+      "sha256": "901224c24e1b286e9b9e3c8b16c0f31debafb7f7190c2b666768051089775ba3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/varying-parameters-python311.json": {
+      "sha256": "75df19a66fb6f7a6d0c230f4e7fe022f88ab4b169977995fc4e30c2c1770ac99",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/varying-parameters-python312.json": {
+      "sha256": "f591f117b9dcec703be8befc6e995772ef019e82820a56a6fb0749a958489d1a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/varying-parameters-verification.json": {
+      "sha256": "87756d095a19fabd2f2707f8275bff2db23bcbf2f5c03f2eaae97646a9ad9fdf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-exchange-development-retry.json": {
+      "sha256": "2f1af0a5de68169af6690b7c8c2ebb7602ff473de13a37d8274280860ec7d817",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-exchange-development.json": {
+      "sha256": "d4f20c6883a6cbecb9cba7229544513b8a5726c8c965135fc9ba86feea9b6f94",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-exchange-first.json": {
+      "sha256": "a767571de1ed360c191860b5dc5b0357d85bf352601864b2dea193e9397acf52",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-exchange-native.json": {
+      "sha256": "6b12d3a3a83b7a90301d936c4cf50749686ab6166a7386faea2f482d2b8f8026",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-exchange-python311.json": {
+      "sha256": "62ef2a64432c3649c5a9c7d8e668c7e947fd0406f47bf1a828fecb6bea1cd9c7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-exchange-python312.json": {
+      "sha256": "73394b9dee2eb8f59d02abd0bd312017259ec824e2ed1d5f7d3a1d3f522da183",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-exchange-workspace.json": {
+      "sha256": "cd8444234a2302a9e90e627a0b5ba889412c606be9151074a6946a099b6c7016",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-jump-development-final.json": {
+      "sha256": "81b6d128b4b8e648cad351245b3ebc85e20bce6850a27880a9715ff0dea4e366",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-jump-development.json": {
+      "sha256": "2362ef48f7442a661383ddababdd4c7d51e02f4978301ab06a17b3521fe57633",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-jump-first.json": {
+      "sha256": "56884bd66d087020c661f7f01f38d96f6546d4b0072d1d2de8f37b43a7e8ff3f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-jump-native.json": {
+      "sha256": "7f9b525771e6971c5d0aef12b42cf4e4b1c1acd3fd40c0c9d122aeff712eba98",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-jump-python311.json": {
+      "sha256": "ce7b64a4214f0234c225eaa8e9764a5ce2a99b629b4645de1747d6dc64eff8bb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-jump-python312.json": {
+      "sha256": "7c33d60c16a0bb1406f808cb1db10708ca8558efe5a09e987dbd17e0a2a1c64f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/capacity-jump-workspace.json": {
+      "sha256": "4c869860b7720e3b37a0ea7405bab349d06318d7553b8c9c3ee8982c84025030",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-thermal-disturbance-boundary.json": {
+      "sha256": "604edcd23c86a39cc47b3cd0c3f562929f1e20ba30193d0be407055038ea0f33",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-thermal-disturbance-development.json": {
+      "sha256": "b07fb8fe053736bdfaead8971f927534fc4696965d08caceceaaf8016b735610",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-thermal-disturbance-first.json": {
+      "sha256": "74b517d7db33c7606e67044efec9510281b7a43fd342fc504477fdc6cc915db1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-thermal-disturbance-native.json": {
+      "sha256": "d1e37a44896a651518cd6eea56078ccf16bb3a9b1763ea0b633460bd0c83f994",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-thermal-disturbance-python311.json": {
+      "sha256": "461edcac4744fcdd965c27b1f05536eb8425d1a0db4549402333c22da10697f2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-thermal-disturbance-python312.json": {
+      "sha256": "f6020e3f2903d3405822c1f2c7c7c2d413244f9985ec2f93b4b0a11a05fda1bf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-hvac-forecast-development.json": {
+      "sha256": "ab442cc9d31fdcd7000865ff0eb152e2b0b705d5b3068d799c03fd1f86b5a53e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-hvac-forecast-first.json": {
+      "sha256": "8d6c9b72de2e13c8bcd3ca8ef52343ccf0b2cc8d7c89d2e35d0d5738c38fd734",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-hvac-forecast-native.json": {
+      "sha256": "99efd6fd17adc093ef567631dd7bedadcd36308a0c968da24a4b78c478fa5a77",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-hvac-forecast-python311.json": {
+      "sha256": "33490f8b3710a3f4ce68372e55602125a6949f2aa4593e7baafb85dffae53db1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-hvac-forecast-python312.json": {
+      "sha256": "1771af7e04bc7e93d113f0753886b31105fbfb05163d08628647a37093ffb4ed",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-hvac-forecast-workspace.json": {
+      "sha256": "fa5863f0d18fc0a6d66c877533d169e940e134393de7b388c49904f462851a75",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-drift-development-corrected.json": {
+      "sha256": "7f6ba3cc3a58da8e82ff5a4f935fd1cad22b8607c1877fc01bfc294d0a56edae",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-drift-development.json": {
+      "sha256": "48189566de0dfd123297505e7388cea7af5aff39f8024d3c5018f7804c01b6f0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-drift-first-corrected.json": {
+      "sha256": "7a3146f35d3d7e59ae63107cdc3793dfe0c552da70d14e0bccf5ac7ad4228af6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-drift-first.json": {
+      "sha256": "84f7275f558c23e996b2347bdfe12fdce814d36767125b6489e576de752898c7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-drift-native.json": {
+      "sha256": "1ad33543e81c172840b4bde55bbe6b4369fc7e1963b4768ed514fe97da04dfad",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-drift-python311.json": {
+      "sha256": "8b901eae1f3dcf1a8eda2bbd999f0d414b652fc50997b4ceb8e098602eff473c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-drift-python312.json": {
+      "sha256": "349ecf9b09ec32bc931a6ff21fa66f077e9fb1c466aa35d43b9e0faf279a6a9c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-drift-workspace.json": {
+      "sha256": "0ef34a4695f6b07d1453def960f8a35c6719028cd61c620479ca66b73e02a5fb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-horizon-development.json": {
+      "sha256": "4b9ca413da40f752556e36305d2ab294b323d7e2ecd0fedb15a8a93321025564",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-horizon-first.json": {
+      "sha256": "5edc317741ea01c4f5ae080f85c3ead98dce04a8020e77f6c5dcbb16e8769e98",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-horizon-native.json": {
+      "sha256": "6f217e7cade7211da9f39f4f4a925d0e4840da49cbc2ba7e4ae6494c53d675a0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-horizon-python311.json": {
+      "sha256": "dc449036bc05e9d6a9c77e2d7b52d362c93e6c58380dd7c6b1c714dadc0bf69c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-horizon-python312.json": {
+      "sha256": "ec7bf44172c1bb92a7a6802891c746397a059171ba1e56e233baaa410ee5a2a2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/nist-room-horizon-workspace.json": {
+      "sha256": "415a5d6d0b1f825b9e7bc27ad57a1785e4a762b6119f5c7b7987571f2746b98f",
+      "reason": "host or secret pattern"
+    },
+    "successors/chronological-surrogate-v2/history/unbound-v2-source.tar.gz": {
+      "sha256": "eb4d7adacfd288562104a21fb1859234291453c2c0160812edffd1365db2e4ff",
+      "reason": "source material"
+    },
+    "successors/nist-boundary-parity-v1/table3-months.csv": {
+      "sha256": "ea7602ac47dd5d09b017ac9feee3738026dd65c9a4c679e357d63517f56b87f1",
+      "reason": "data review"
+    },
+    "successors/nist-boundary-parity-v1/table3-rows.tsv": {
+      "sha256": "89a78c07332717b49261976c0f894e61061526c1be9be202bbc98e3a5328da7b",
+      "reason": "data review"
+    },
+    "successors/nist-hvac-intake-v1/raw/Log_NZERTF_Year1_ForDataRelease.xlsx.headers": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "third-party source"
+    },
+    "successors/nist-hvac-intake-v1/raw/Metadata-hour.csv.headers": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "third-party source"
+    },
+    "successors/nist-hvac-intake-v1/raw/NZERTF-Data-Dictionary.docx.headers": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "third-party source"
+    },
+    "successors/nist-hvac-intake-v1/raw/nist-data-index.html.headers": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "third-party source"
+    },
+    "successors/nist-hvac-intake-v1/raw/publisher-hashes.csv.headers": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "third-party source"
+    },
+    "successors/nist-hvac-intake-v1/recover_metadata.mjs": {
+      "sha256": "9af20c55d76e9653c068439270c0c30fcb3202937e744d0225995f0d6a7b9143",
+      "reason": "data review"
+    },
+    "successors/nist-minute-parity-v1/source/acquisition.json": {
+      "sha256": "ac037208fd90ebafcc88de5d90de118feafdbd77e1cbbdca2075f1a23dd3ab37",
+      "reason": "third-party source"
+    },
+    "successors/nist-minute-parity-v1/source/direct/minute-metadata-y1.csv": {
+      "sha256": "03cf13236bdfcc9b2fd1c03d23b6a51d5c1e0bb22bc08271f6e711e565923b04",
+      "reason": "third-party source"
+    },
+    "successors/nist-minute-parity-v1/source/direct/minute-metadata-y2.csv": {
+      "sha256": "f42a9bffb541422bacf2f543d63b962c579c51ad3713104205790a5286d7a83a",
+      "reason": "third-party source"
+    },
+    "successors/nist-minute-parity-v1/source/direct/minute-y1.prefix.csv": {
+      "sha256": "336cd46e41822756be40a5e73cb38d9215b0d7446ab2d44852a28e3d8ed525e6",
+      "reason": "third-party source"
+    },
+    "successors/nist-minute-parity-v1/source/direct/minute-y2.prefix.csv": {
+      "sha256": "46ae09e34e3bdffc07d3d4e2aa2b37fc81ecc12cde44dcf8327231aa02fb525b",
+      "reason": "third-party source"
+    },
+    "successors/nist-minute-parity-v1/source/direct/transport-records.json": {
+      "sha256": "a846b9209085470ab7b940ced66d83db7a144e2cf16c6aec98dbd6422ee6a194",
+      "reason": "third-party source"
+    },
+    "successors/nist-minute-parity-v1/source/git-lineage.json": {
+      "sha256": "56bd73e5f457557e8ff6e366f6b18c0f360dd71c3101ca6d295517aea11aba95",
+      "reason": "third-party source"
+    },
+    "successors/nist-minute-parity-v1/source/manifest.json": {
+      "sha256": "05f47cb0ab2e599bdb0c48c30ca3134fbd8147895fbab282734c5ce1deb478ce",
+      "reason": "third-party source"
+    },
+    "successors/nist-minute-parity-v1/source/protocol-acquisition-v1.0.0.json": {
+      "sha256": "79893aaf333ddf5201da609c8e4546223939ca262ab4cf81046bf9cce6da7ed2",
+      "reason": "third-party source"
+    },
+    "successors/nist-room-drift-v1/raw/IndEnv-hour.csv": {
+      "sha256": "c098f189b9926bec3ef50d2695504482959008d6a54639f29f0a792980e68c0e",
+      "reason": "third-party source"
+    },
+    "successors/nist-room-drift-v1/raw/OutEnv-hour.csv": {
+      "sha256": "8fd4cc9f1140fa3830a07cf5d5cc88db2fd1c4126c3f1cff3d403e4096c9c901",
+      "reason": "third-party source"
+    },
+    "successors/nist-room-transfer-v1/raw/IndEnv-hour.csv": {
+      "sha256": "3143c0f470b12c94e71f628d72e4fad9f761e92f81f043737e0c920c09728a2e",
+      "reason": "third-party source"
+    },
+    "successors/nist-room-transfer-v1/raw/OutEnv-hour.csv": {
+      "sha256": "1177186bf4ec2a1635e812f4edaa4fa44fa40c6abf5a9d432ad209d46ede970f",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/metadata-y1-acquisition.json": {
+      "sha256": "b0457a4aa0075a859968762d344d04b03dbb2582322484d5df607cb17d64ee12",
+      "reason": "external metadata"
+    },
+    "successors/nist-source-body-v1/metadata-y2-acquisition.json": {
+      "sha256": "b7ad0690e2394ac51ab2e3b9b3afe292d924ab4e736d107b6cc91cca458ae1be",
+      "reason": "external metadata"
+    },
+    "successors/nist-source-body-v1/raw/article.pdf": {
+      "sha256": "d496fafdf6158da6c7004af66e27921c61c7d614ca83f9b30198af0c9ff20cae",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/data.html": {
+      "sha256": "c776c602066ff394e77760e25d8a1e41f178baac1d135dcd375431138514c76a",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/dictionary.docx": {
+      "sha256": "b55cf95c07e6fecdea02095b5fe2a255899e27d60fa2dbd573a0bdc1dde9b71d",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/hashes-current.csv": {
+      "sha256": "8b261dd12b4d011a9d7bd568034e4f5e9db48ad82126fee08c3058c5d7705232",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/hashes-pinned.csv": {
+      "sha256": "35fc6d7cf568cbe40f4e01f16d45908ae1fd9d901ed347c74c29d7fbd1037903",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/hvac-y1.csv": {
+      "sha256": "7d31e46a69895c195daedee1f154d855c1a7b7b48338fce336df0d60d051379e",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/hvac-y2.csv": {
+      "sha256": "cb53f339d64d4ac6698342bc563710dc0f82c2b185a0aab0b3ddd76daaf1b20c",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/issues-y1.xlsx": {
+      "sha256": "950df4f0016bd1b65164c611ddd46074358e5aae532e1c3153447158446f32de",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/issues-y2.xls": {
+      "sha256": "2b8a8a4d678605e2d646d11f5d5044ec68d83346042a77ff4a19e887d465cdaa",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/metadata-y1.csv": {
+      "sha256": "9380ed87f1187813b405259beb267aa4abb23431d090b7f2b2baf75c3cb50aec",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/raw/metadata-y2.csv": {
+      "sha256": "d960162aa5120397da4f33180066815406ffa8808fbef40bcac3bdd74f89b631",
+      "reason": "third-party source"
+    },
+    "successors/nist-source-body-v1/table3-page17.png": {
+      "sha256": "ca8010cf3abc4e1c9cc205fa362e13790bd79728581059533f05e0acf9e3da60",
+      "reason": "source material"
+    },
+    "successors/nist-source-body-v1/table6-page20.png": {
+      "sha256": "e6a0d0b660e6704645ce29fb73c3b3a19cb3965cb56caa0483794dd9bd8510a4",
+      "reason": "source material"
+    },
+    "successors/nrel-auxiliary-energy-share-v1/source-ratings-runtime.csv": {
+      "sha256": "853bf6648d12d91ca880243826048e444438d837cd1e50eb7c6f8ca12b82d86d",
+      "reason": "data review"
+    },
+    "successors/nrel-auxiliary-weather-v1/table12-doe.tsv": {
+      "sha256": "b1c74a58eac46e28b59d07e1f90de5e6b14cef52b0732019be7f57eeddf58b23",
+      "reason": "data review"
+    },
+    "successors/nrel-auxiliary-weather-v1/table12-nrel.csv": {
+      "sha256": "4df119c6573cb03be52c2c7fc93ecc16c5fd69fedddc3d3146ec3dea7ec89a5b",
+      "reason": "data review"
+    },
+    "successors/nrel-field-cop-boundary-v1/metric-rows.csv": {
+      "sha256": "07487424b6af5ac318cfa79631035031a8245474299407fb6e8cc8eba54e832d",
+      "reason": "data review"
+    },
+    "successors/nrel-field-cop-boundary-v1/site-rows.csv": {
+      "sha256": "29a8e1d8967466cb4ccca8c5448dbe85d860f21ab6d0779c0160fc33a5775ae9",
+      "reason": "data review"
+    },
+    "successors/nrel-figure41-resistance-v1/figure41-panels.ppm.gz": {
+      "sha256": "94459a7d55d54d70212108d30f9873e286b3d9c6a52c294c6146819258a911bc",
+      "reason": "source material"
+    },
+    "successors/nrel-site2-outage-energy-v1/figure37-trace.ppm.gz": {
+      "sha256": "8ef101accd422dbd7983257ed1c6b54bf5f72be22c4d4beec4b0fc213d1932da",
+      "reason": "source material"
+    },
+    "successors/nrel-warm-bin-residual-v1/figure38-panels.ppm.gz": {
+      "sha256": "c735e69ca0662a2b3070a1a3e2086b885888ce34dd7c97fbecaf9e9367ff0244",
+      "reason": "source material"
+    },
+    "successors/reported-heatpump-v1/table6-pdf.csv": {
+      "sha256": "2010df74e6558ecd2bfb751a75cf79606ed3fa54e88291fd1780b8de0270795f",
+      "reason": "data review"
+    },
+    "successors/reported-heatpump-v1/table6-pmc.tsv": {
+      "sha256": "d6a07fdc50b31cafa6f572e9801114d1449ea480f7a2c1aecec920fef3fa6eff",
+      "reason": "data review"
+    }
+  }
+}

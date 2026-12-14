@@ -1,0 +1,39 @@
+{
+  "version": "en04/corner-comfort/1.0.0",
+  "question": "Can all-future comfort over each constant C/H box be reduced exactly to its two minimum-C extreme-H plants, and which of the 90 old unresolved roles do their complete continuous proofs settle?",
+  "registration": "Exploratory extension before the first complete new point-plant matrix. All old residual-frontier, finite-start and repeated-horizon outcomes exposed. Metadata-only enumeration identified 114 jobs. No untouched confirmation set, external preregistration or novelty claim.",
+  "cohort": {
+    "source_cases": 324,
+    "parameter_box_roles": 5832,
+    "old_unresolved_roles_reassessed": 90,
+    "critical_plant_jobs": 114,
+    "critical_corner_links": 180
+  },
+  "model": "Same positive scalar constant-C/H RC equation, repeated 48h useful-heat tape, 24h fixed-phase outdoor sinusoid and independent initial band. Actual C/H vary only within the old boxes. All source outdoor uppers are <=15C, below comfort lower19.5C. No retuned period,duty,heat command,heat map or controller.",
+  "exact_reduction": "For fixed H, a larger constant C produces T2=a*T1+(1-a)*S, a=C1/C2, where tau2*Sprime+S=T1 with S0=T0. The positive causal filter preserves a closed comfort interval. At minimum C, the two extreme-H comfortable trajectories are comparison barriers because Tout<=comfort lower. Thus the whole box is comfortable iff its two minimum-C extreme-H plants are; identical H endpoints share one job.",
+  "numerics": "Reassess only old unresolved roles; keep every old closed proof. Each new job checks both first48h and the unique periodic limit. A positive scalar contraction makes all later values convex combinations of these. First trajectories use zero-initial weather response and the original independent initial interval. Monotone held-heat base and rigorous phase-radius cells cover all real times.",
+  "primary": "Reuse accepted positive-series exp, Machin pi and cosine primitives. Extend exp argument0..2 to0..4 by halving and outward squaring. Fixed dyadic covers use40bit outer temperature reports and64bit carried heat/exp arithmetic. Periodic nodes come from nominal trajectory plus the exact fixed-point offset. Memoize pure scalar and nominal heat paths only.",
+  "audit": "No new primary kernel,source or study import. Rebuild all point plans and role joins separately. Use accepted alternating exp, independent128bit pi, half-angle sine-square arithmetic and96bit heat paths, directly propagating a periodic state found from a zero-initial map. Check every carried cover leaf, every periodic endpoint and strict finite witness. Do not rerun adaptive discovery or old source covers. Fraction, I/O, source data, older primitives and written theory shared.",
+  "maximum_cover_depth": 12,
+  "maximum_cover_leaves_per_job": 16384,
+  "maximum_witness_cycles": 1048576,
+  "failure_policy": "Exclusive first attempts/outcomes. Preserve every job and role, including numerical unresolveds. Any frozen science/input correction requires a successor and deviation record.",
+  "units": {
+    "temperature": "degC",
+    "temperature_difference": "K",
+    "capacitance": "kWh/K",
+    "conductance": "kW/K",
+    "heat": "kW",
+    "time": "h",
+    "relative_parameter_half_width": "1"
+  },
+  "limits": [
+    "Authored one-zone plant, constant C/H, fixed useful-heat tape and initial bands; no measured parameter uncertainty or physical validation.",
+    "Two-critical-plant equivalence requires the checked cold-outdoor hypothesis. Capacity range preservation is not pointwise temperature monotonicity or a physical added filter/controller.",
+    "New numeric proofs cover only the 90 inherited unresolved box roles; all old closed decisions retain their original proof source. Numerical caps/ambiguities are not physical failures.",
+    "All-future comfort concerns first and periodic trajectories with one fixed weather phase per realization, not a phase reset, new thermostat, electrical/COP saving or retuned equipment.",
+    "Finite counterexamples have legal point parameters and a mathematically specified fixed phase; earliest/minimal/physical violation time is not identified.",
+    "Source arithmetic primitives, Fraction, I/O, source data and theory remain shared. No formal proof assistant or independent human proof review.",
+    "No time-varying capacity energy law, humidity, defrost, physical commissioning, native/consumer offer admission, new measurement, empirical source body, environment, source-tree copy, publication, hardware authority or recovered-laptop merge. Fresh export/install remains storage-gated."
+  ]
+}

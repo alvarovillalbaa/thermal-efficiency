@@ -1,0 +1,196 @@
+{
+  "checks": {
+    "isolated_verification": {
+      "audit_runtime": "Python 3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket",
+        "DNS",
+        "original workspace read",
+        "write",
+        "mkdir"
+      ],
+      "first_export_attempt": "Stopped at a repository-qualified input path. The corrected stage preserves the canonical owner directory name.",
+      "focused_tests_per_runtime": 4,
+      "fresh_installation": false,
+      "gitless": true,
+      "independent_audit": {
+        "eligible_decisions_checked": 12540,
+        "freeze_sha256": "9ed5727be96d91a027935b3b85ddd9ad2fb75bcae86ab834c80a65f6d05bf709",
+        "guarded_replays": 72,
+        "literal_path_hours_checked": 76032,
+        "literal_room_hours_checked": 6336,
+        "status": "PASS",
+        "study_sha256": "3f3559d4860baef417790363c7070c5861976f610fe4fdaf217c19b8c916524b",
+        "unrestricted_replays": 6
+      },
+      "logical_bytes": 26301559,
+      "payload_bytes_copied": 0,
+      "replay_runtime": "Python 3.11.16",
+      "source_and_stage_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin"
+      ],
+      "temporary_tree_removed": true
+    },
+    "legacy_native_timing_restored": {
+      "detail": "The native verifier refreshes timing diagnostics. The pre-existing report was restored byte for byte and checked against the prior artifact receipt.",
+      "path": "docs/results/2026/11-04/verification.json",
+      "sha256": "9bdc375e424793810e4f62573cb3a2e1294f8ad21e8f6c5374e919c887332947"
+    },
+    "native_numerical_verification": {
+      "exact_replay": true,
+      "feasibility_envelopes": 3,
+      "maximum_normalized_decimal_residual": 9.85e-16,
+      "verified_intervals": 31104,
+      "verified_rows": 1296
+    },
+    "native_unit_tests": 22,
+    "staged_file_count": 144
+  },
+  "date": "2026-11-28",
+  "evidence_boundary": "Same one-house retrospective hourly forecasts as the parent. The reservation proof bounds affected target dates for issued declarations under the declared label availability, with no new building, subhourly comfort, live delivery timing or energy savings evidence.",
+  "files_sha256": {
+    "docs/results/2026/11-28/nist-room-causal-budget-findings.md": "bfc79cbf6b5455bb65dc3176dad9fca6755fa53ee252341cdc875f77217512ef",
+    "successors/nist-room-causal-budget-v1/README.md": "8e79a42ccf3fbd6241d77f2632e116aef103ca037e3027f6cb317363d498e929",
+    "successors/nist-room-causal-budget-v1/audit_budget.py": "398132fdd024126f45f857b066873421274276443f793892853f8e062a43ca35",
+    "successors/nist-room-causal-budget-v1/budget.py": "c88d2398017da965ddd248b2a66e7816c33dd678c839272f622ac0c7472f1ae1",
+    "successors/nist-room-causal-budget-v1/freeze.json": "9ed5727be96d91a027935b3b85ddd9ad2fb75bcae86ab834c80a65f6d05bf709",
+    "successors/nist-room-causal-budget-v1/protocol.json": "3417d435c821c9e41b551281fd7fe30d05e60e568d9936e377c797f200a193e0",
+    "successors/nist-room-causal-budget-v1/results/export-manifest.json": "fe1cf220c707ff7240b157a9092fbc1b54d1caaa5f35cfc7587ff4b9fd58892c",
+    "successors/nist-room-causal-budget-v1/results/first-attempt.json": "77ac5c1b96eb0547c0ddeaf7ec61d7fcaa2b2d6233c7ebb40a3665591630bd3a",
+    "successors/nist-room-causal-budget-v1/results/study.json": "3f3559d4860baef417790363c7070c5861976f610fe4fdaf217c19b8c916524b",
+    "successors/nist-room-causal-budget-v1/run_budget.py": "1344aef3e1f60eebd7205ad1346a73ca3c2e9d050c5fbd5c05e37ebc1320f5b9",
+    "successors/nist-room-causal-budget-v1/tests/test_budget.py": "950cc269cd484d77b065e8592fc2c366a3a11d106cee7ceab0313b3c591dc123"
+  },
+  "parent_receipt": {
+    "path": "docs/results/2026/11-28/nist-room-calendar-budget-verification.json",
+    "sha256": "ece3765f8271a06c486f588f0dd55eb855216f571a0681ddc5bbbfb1457f38c9"
+  },
+  "primary": {
+    "cap_false_days_per_utc_month": 2,
+    "direct_peak_separate_month_reservation_timing": {
+      "endpoint:0": {
+        "budget": 264,
+        "confirmed_false_day": 1,
+        "correct_inside": 64,
+        "days_with_declarations": 10,
+        "days_with_false_declarations": 6,
+        "declare": 112,
+        "false_inside": 48
+      },
+      "endpoint:24": {
+        "budget": 284,
+        "confirmed_false_day": 0,
+        "correct_inside": 44,
+        "days_with_declarations": 8,
+        "days_with_false_declarations": 6,
+        "declare": 93,
+        "false_inside": 49
+      },
+      "endpoint:6": {
+        "budget": 275,
+        "confirmed_false_day": 0,
+        "correct_inside": 53,
+        "days_with_declarations": 12,
+        "days_with_false_declarations": 6,
+        "declare": 102,
+        "false_inside": 49
+      },
+      "first_breach:0": {
+        "budget": 264,
+        "confirmed_false_day": 41,
+        "correct_inside": 55,
+        "days_with_declarations": 10,
+        "days_with_false_declarations": 6,
+        "declare": 72,
+        "false_inside": 17
+      }
+    },
+    "endpoint_label_primary_matrix": {
+      "direct_peak:separate_month_room": [
+        [
+          222,
+          155,
+          22
+        ],
+        [
+          65,
+          48,
+          2
+        ],
+        [
+          64,
+          48,
+          2
+        ]
+      ],
+      "endpoint:separate_month_room": [
+        [
+          27,
+          10,
+          4
+        ],
+        [
+          21,
+          7,
+          2
+        ],
+        [
+          21,
+          7,
+          2
+        ]
+      ],
+      "multi_lead:separate_month_room": [
+        [
+          9,
+          25,
+          8
+        ],
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          10,
+          2
+        ]
+      ]
+    },
+    "observed_only_over_cap": 11,
+    "observed_only_variants": 36,
+    "primary_metric_order": [
+      "correct_inside",
+      "false_inside",
+      "max_monthly_false_days"
+    ],
+    "primary_policy_order": [
+      "unrestricted",
+      "observed_only",
+      "reserved"
+    ],
+    "reservation_over_cap": 0,
+    "reservation_variants": 36,
+    "roster": {
+      "first_issue_utc": "2015-02-01T12:00:00+00:00",
+      "last_issue_utc": "2015-06-30T11:00:00+00:00",
+      "months": [
+        "2015-02",
+        "2015-03",
+        "2015-04",
+        "2015-05",
+        "2015-06"
+      ],
+      "room_hours": 6336,
+      "target_days": 132
+    }
+  },
+  "source": "https://pages.nist.gov/netzero/data.html",
+  "status": "PASS",
+  "study": "en04/nist-room-causal-budget/1.0.0"
+}

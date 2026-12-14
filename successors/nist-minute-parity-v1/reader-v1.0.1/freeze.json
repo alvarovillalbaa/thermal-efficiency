@@ -1,0 +1,18 @@
+{
+  "before_first_complete_corrected_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "60f5c906fb015482e97c31e6e0fe99a71dad1f6adf34392264b1dd7e0396d20f",
+    "audit.py": "9f93a48755d20f9081ea2cfb6cfc5102b20458f7a066307294a284b0e0b25f39",
+    "deviation.json": "6ab977b46279af4bc1eabd92c553cb22c7441906afb63fbe7db4539c4186e15f",
+    "kernel.py": "39da3f0ae7ac3f564504a4696caf19395f9423667430e56a3e15547af8ebd418",
+    "record.py": "3df1da32a067386a0796202b6ddddb09b2474b07e879c4fd14bb8fee2353c9ed",
+    "study.py": "274b427979db2410ab8876967e46236f0e39dee9f204a2473f94171a63ac71e5",
+    "tests/test_reader.py": "2cd22fe6ce934e35a511cd01cabf200a82c9a0b7c4f90e8b4c935cb5d5ef0e9a"
+  },
+  "original_failure_receipt_sha256": "183f711ed56f02c0f175148683605f33d180e82fa697dbe867d589239d69ae8b",
+  "parent_freeze_sha256": "f5ea6df4c80b3b3df8c506bd7a0dd54c2c2dca95c71fbf19d3008160bf136e2c",
+  "recorded_at": "2026-11-21T09:25:06.919720+00:00",
+  "source_headers_and_old_outcomes_exposed": true,
+  "version": "en04/nist-minute-parity/1.0.1"
+}

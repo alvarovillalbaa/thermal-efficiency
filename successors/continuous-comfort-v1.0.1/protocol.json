@@ -1,0 +1,45 @@
+{
+  "version": "en04/continuous-comfort/1.0.1",
+  "question": "How does continuous occupied-zone thermal discomfort differ from the legacy endpoint rectangle on the same frozen main-v2 held thermal commands?",
+  "registration": "Successor after v1 outcomes exposed. Correct only context-sensitive absolute-value rounding in endpoint-gap metadata;integrator,reference,physics,matrix,gates and all first results unchanged. Freeze before new capture.",
+  "source_ledger": "results/main/ledger.json.gz",
+  "source_protocol": "en04-main-v2",
+  "scheduled_source_rows": 1296,
+  "admitted_building_rows": 864,
+  "process_not_applicable_rows": 432,
+  "expected_building_intervals": 20736,
+  "input_integrity": "Reconstruct source plant/scenario dataclass records from pinned native fixtures and verify every original input_sha256; use recorded actual useful heating/cooling,internal gains,outdoor forcing and occupancy from those source inputs. Preserve source statuses and comfort metrics.",
+  "trajectory": "Exact-real RC equation with exact executed binary64 source coefficients and held recorded useful heat/cooling. Start from original initial state;carry a full outward state enclosure across all intervals;do not reset to source rounded endpoints or rerun feedback/control.",
+  "metric": "Integral over occupied hours of max(lower-T,0)+max(T-upper,0),in K*h. Also integrate positive-violation duration and enclose maximum occupied deviation. No duration,floor-area or weather normalization;not a BOPTEST KPI reproduction.",
+  "process_policy": "Explicit NOT_APPLICABLE without zone metrics;process heat shortfall and product quality are distinct and source outcomes remain retained.",
+  "primary_arithmetic": "Directed Decimal60 operations;exp(-x) bounds from32 positive Taylor terms for exp(x) plus geometric tail after scaling to x<=1/4,reciprocal and squaring. Exact Fraction exponents and coefficients.",
+  "integration": "Exploit held-input monotone RC paths. Full positive subintervals use analytic exponential primitive;negative ones contribute zero. Bisect sign-uncertain cells up to depth44 and511nodes per side,or stop conservatively if input enclosure width dominates temporal variation. Uncertain terminal cells retain whole-cell rectangular bounds,never samples.",
+  "independent_check": "Separate Decimal80 nearest arithmetic,exp and analytic log threshold roots;own trajectory carry and primitive implementation,no primary numeric imports. Compare every phase and aggregate to primary boxes. This numerical reference is not a formal interval certificate or physical validation.",
+  "numerical_gates": {
+    "run_comfort_width_Kh": "1e-10",
+    "run_violation_duration_width_h": "1e-10",
+    "run_peak_deviation_width_K": "1e-10",
+    "source_endpoint_gap_K": "1e-9",
+    "reference_thermal_residual_kWh": "1e-60"
+  },
+  "legacy_comparison_guard_Kh": "1e-12",
+  "comfort_diagnostic_threshold_Kh": "1e-6",
+  "status_policy": "Report comfort-only comparisons separately;never overwrite native feasible/infeasible status,energy ranking,shortfall,terminal stock or any failed surrogate/old-study result.",
+  "resource_caps": {
+    "decompressed_source_bytes": 268435456,
+    "capture_wall_seconds": 240,
+    "provider_calls": 0,
+    "spend_EUR": 0
+  },
+  "failure_policy": "Retain all scheduled rows,errors,not-applicable and unresolved diagnostics. Numerical acceptance requires all864 admitted rows pass frozen gates. No replacement or outcome-selected mesh/tolerance change.",
+  "new_measurements": 0,
+  "new_holdout": false,
+  "physical_validation": false,
+  "operating_authority": "none",
+  "resource_policy": "Existing standard-library runtimes only;no install,copied source export,publication or physical operation.",
+  "supersedes": {
+    "version": "en04/continuous-comfort/1.0.0",
+    "reason": "Default-context abs(Decimal) could round the endpoint-gap upper bound inward. Use copy_abs without arithmetic;keep original capture and passed integral audit,plus exact readback refusal."
+  }
+}
+

@@ -1,0 +1,121 @@
+{
+  "files": {
+    "data/manifests/catalog.json": {
+      "bytes": 1770,
+      "sha256": "5b4fbbd744fff0ecc931c86376fbcf08657cc8148c82d5c9af12b643be3017a4"
+    },
+    "docs/references/model.md": {
+      "bytes": 5261,
+      "sha256": "2f8b79dbd8ddf331192c7cf0a87f36573d4d167405563dd1aa69249b8a5eb469"
+    },
+    "docs/sources/EN-04-thermal-efficiency.md": {
+      "bytes": 13737,
+      "sha256": "a6ea7c80460fba3b3e73044c802eb5bfaa6a5db1a8ed66ed9e73e5e1b4924a96"
+    },
+    "experiments/main-freeze.json": {
+      "bytes": 1288,
+      "sha256": "9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2"
+    },
+    "experiments/main-protocol.json": {
+      "bytes": 3404,
+      "sha256": "448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51"
+    },
+    "results/main/execution.json": {
+      "bytes": 1098,
+      "sha256": "fb11b33d48a36c0038d60b137b57f6b8f5d9c6070413cca3ff5bec46ef969144"
+    },
+    "results/main/ledger.json.gz": {
+      "bytes": 3128322,
+      "sha256": "21df7bf58996e19da8a0655be88ee8be1a17b6de5887ffb0cadb285146198e33"
+    },
+    "scripts/study.py": {
+      "bytes": 4707,
+      "sha256": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2"
+    },
+    "src/thermal_efficiency/__init__.py": {
+      "bytes": 389,
+      "sha256": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805"
+    },
+    "src/thermal_efficiency/__main__.py": {
+      "bytes": 1530,
+      "sha256": "241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946"
+    },
+    "src/thermal_efficiency/envelope.py": {
+      "bytes": 4256,
+      "sha256": "476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a"
+    },
+    "src/thermal_efficiency/fixtures.py": {
+      "bytes": 3113,
+      "sha256": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20"
+    },
+    "src/thermal_efficiency/model.py": {
+      "bytes": 23523,
+      "sha256": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43"
+    },
+    "src/thermal_efficiency/surrogate.py": {
+      "bytes": 4744,
+      "sha256": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20"
+    },
+    "successors/continuous-comfort-v1/README.md": {
+      "bytes": 1488,
+      "sha256": "5fb83fdb07d8cbada31f02f9c850e73637adab178578e00cd0a95ce1fc726855"
+    },
+    "successors/continuous-comfort-v1/comfort.py": {
+      "bytes": 6331,
+      "sha256": "b6ae54493c301a09d37274b3665bb87dc69577533771bf5f2df7b5b095f3c3c1"
+    },
+    "successors/continuous-comfort-v1/development.json": {
+      "bytes": 860,
+      "sha256": "9525f27fcfbd52cf4d40f03c3b8f67c14da39e88f90dd3d9e2ca3d1b3099d371"
+    },
+    "successors/continuous-comfort-v1/freeze.json": {
+      "bytes": 895,
+      "sha256": "0a9d46c3ba8ac564f92bc0a3f60aec06378507b06e45118310d89f4a0f6c47dc"
+    },
+    "successors/continuous-comfort-v1/protocol.json": {
+      "bytes": 3649,
+      "sha256": "470df82fa9217dff7694c55e7cc97ac5470149627b658eb2a120b1136932b988"
+    },
+    "successors/continuous-comfort-v1/reference.md": {
+      "bytes": 5050,
+      "sha256": "e161addd0ebda5ec3b19a0f7f301e87fedd1a8c41d374df090df6f7260ce9fd6"
+    },
+    "successors/continuous-comfort-v1/reference.py": {
+      "bytes": 2231,
+      "sha256": "f7e15ad5ffb2d884b5d49791b83da97f8ac59a660c99c73d8e32bdce92017c55"
+    },
+    "successors/continuous-comfort-v1/results/first-audit-attempt.json": {
+      "bytes": 204,
+      "sha256": "53a2ea498f029bf6b7ee2bf8b39eb8d6cc482301787d0f05938ed85f7b0c88da"
+    },
+    "successors/continuous-comfort-v1/results/first-capture-attempt.json": {
+      "bytes": 144,
+      "sha256": "5b0edbb8f6b1a58dd89eea66c882c6e17a9e9ea1117dc71138b940336e8e4e95"
+    },
+    "successors/continuous-comfort-v1/results/independent.json": {
+      "bytes": 766,
+      "sha256": "90f670213f516e7eea859e8784d477591f5b0250048f0343e56c15ca0fb33043"
+    },
+    "successors/continuous-comfort-v1/results/study.json": {
+      "bytes": 1401443,
+      "sha256": "1ee5b9f73d2241a49722096559ca7adc28a8b9d1285368ba5bb9624471b3862c"
+    },
+    "successors/continuous-comfort-v1/source-contract.json": {
+      "bytes": 2310,
+      "sha256": "8bf07433d71cab425948fe1dc0941a9765a922ce78504f1f89b9b5e895b98dbc"
+    },
+    "successors/continuous-comfort-v1/study.py": {
+      "bytes": 12833,
+      "sha256": "61a3dab32bc942399eb175d26eefbb043226f7bf13c2b815dfdb6cc9c205453e"
+    },
+    "successors/continuous-comfort-v1/tests/README.md": {
+      "bytes": 173,
+      "sha256": "3135e012d735ad10a940c85a8991bb4d4ecacdd0fe16fccebfcaff3c6110c700"
+    },
+    "successors/continuous-comfort-v1/tests/unit/test_comfort.py": {
+      "bytes": 4895,
+      "sha256": "f7e2415dca0f8feb08f5b908b04c4009ab7874d650703902b0ea3b47941175e5"
+    }
+  },
+  "schema_version": "en04-continuous-comfort-source-contract/1.0.1"
+}

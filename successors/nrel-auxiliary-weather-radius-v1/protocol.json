@@ -1,0 +1,9 @@
+{
+  "study": "en04/nrel-auxiliary-weather-radius/1.0.0",
+  "parent_receipt_sha256": "2f16284502b4fc0e63b1e5d75f171c1b48c5a6cfc2e28789717e63061d5756c5",
+  "reference_mixture": "Assign one sixth of shared heating-time weight to each matched temperature bin.",
+  "transport_budget_F": ["0", "1/2", "1", "2", "4", "8"],
+  "primary": "For every verified all-electric pair, find the least average absolute bin-centre displacement from the uniform mixture that reaches a tie under the favorable and adverse display-rounding endpoints. Record which pairs can reverse within each budget and which admit a single reversed mixture under every allowed rounding.",
+  "controls": "Verify each attaining mixture and its exact transport lower certificate directly, plus unreachable and limiting tie cases. Rebuild the bin differences from the second Table 12 transcription. Retain the same data-hour completeness assumptions for both auxiliary-hour display models.",
+  "limits": "Descriptive sensitivity of the published runtime fractions on the six matched outdoor-temperature bins. The direction is relative to the equal-bin comparator. The average absolute bin displacement is a modeled budget for reweighting, with no change to readings inside bins. Site electrical use, whole-season exposure and weather probabilities remain separate."
+}

@@ -1,0 +1,11 @@
+{
+  "calibration_ranks_checked": 2,
+  "indoor_source_bodies_checked": 2,
+  "inherited_12h_forecast_metric_groups": 16,
+  "literal_future_hour_values_checked": 276480,
+  "literal_origin_values_checked": 23040,
+  "period_policy_scores_checked": 6,
+  "status": "PASS",
+  "study_sha256": "7ba1f971dea780843cf4c3d29209bde2b723a8fb303c9d99fb4efab9b8cc4931",
+  "unique_room_roles_checked": 23040
+}

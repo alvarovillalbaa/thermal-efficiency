@@ -1,0 +1,16 @@
+{
+  "evidence_class": "post-capture conditional check using the report's qualitative Figure 41 interpretation",
+  "source": "https://heatpumpdata.energy.gov/system/files/files/cchp-2024-09/Winkler%20Ramaraj%20-%202023%20-%20Field%20Validation%20of%20Air-Source%20Heat%20Pumps%20for%20Cold%20Climates.pdf#page=66",
+  "source_section": "Section 5.4 discussion of Figure 41, site 4",
+  "parent_study_sha256": "4b798f61cc262462dcdf7a4820a99d295f76e82e18df2619c47ffa70a2f1dd32",
+  "added_constraint": "Interpret primarily during defrost as reverse-cycle resistance electricity at least equal to heating-mode resistance electricity at site 4",
+  "site_4_least_heating_resistance_kWh": "627/2",
+  "site_4_greatest_compressor_heating_kWh": "5803/2",
+  "site_4_greatest_reverse_cycle_electricity_kWh": "1131/2",
+  "site_4_expanded_share_lower": "1254/7561",
+  "strict_expanded_pairs_under_each_boundary": 42,
+  "robust_runtime_to_expanded_share_reversals_under_each_boundary": [[1, 4], [4, 10], [6, 10], [7, 11], [11, 12]],
+  "additional_robust_runtime_reversals": [[1, 4], [4, 10]],
+  "can_reverse_heating_share_order_under_each_boundary": 14,
+  "figure_values_digitized": false
+}

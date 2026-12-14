@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_registration": false,
+  "files_sha256": {
+    "README.md": "c58055768b5594fb4c453e3c6d7e2f6382d4d52baee5e9b06749d678a16ebae6",
+    "audit.py": "89e7b8199bdeafe9b4e565e1178391f2e7b44720fa8de151928f810e17480ff3",
+    "inputs.json": "06143fe544541392f1755a515edea99f8f600ca623daa14de0b3301de97529a2",
+    "kernel.py": "1327abb3248dd2e808405c2712832b3555d9616bfa2b9b6806d24de0964eb918",
+    "protocol.json": "135be0618180dbe862c233be1df786e0a4385e3435fd55d22a6abe6dbca77464",
+    "record.py": "fcae0848609f588826e5e9dd9f9e8cf77358859c78dca193043535a6ecc6c08c",
+    "reference.md": "b0215fc8ad55337463dfc32f57590a5d1bd4d41b57c4833e79eb7f6d563eb419",
+    "source-binding.json": "0245ec06a9f1b88abfc410d04c291dbf28f85e4c6c5e3a40477e34da6e137c0c",
+    "study.py": "7064d44f313732949dcee3fd63c64018696fd4143d6ee846c229ea6f41aa409e",
+    "tests/test_start.py": "547a760d602e620956d20359f3b1508d3541c6c3eeb310b41d607200d8538c81"
+  },
+  "recorded_at": "2026-11-19T08:56:28.372544+00:00",
+  "source_outcomes_previously_exposed": true,
+  "version": "en04/finite-start/1.0.0"
+}

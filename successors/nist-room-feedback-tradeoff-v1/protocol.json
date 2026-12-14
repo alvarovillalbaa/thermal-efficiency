@@ -1,0 +1,8 @@
+{
+  "study": "en04/nist-room-feedback-tradeoff/1.0.0",
+  "variable_feedback_receipt_sha256": "b95ddd106f8ad1acc18b133767e9dba1460fb10d8ec5f53729f57b7165aed7f1",
+  "primary": "For each inherited delivery domain and each attainable difference in false room-hours, report the exact minimum and maximum difference in correct room-hours on a single shared delivery tape. Both differences are daily reservations minus the shared monthly pool. Retain one replayable tape for each monthly endpoint.",
+  "comparison": "Find the largest correct-call advantage for either policy among shared tapes on which that policy has no more false calls overall. Also report the range conditional on equal false counts if attainable. Combine monthly endpoint records only with matching denominators.",
+  "method": "Reuse the grouped admission and receipt state machine. Track exact extrema within each attainable false-count difference. Combine independent target-month domains by addition. A separate forward reachability implementation checks monthly conditional bounds and literal chronological replay checks each attaining tape.",
+  "scope": "The same archived hourly temperature paths, 377 eligible calls, sealed Year 1 thresholds, two-false-date and four-false-room-hour monthly caps, and deterministic delay domains. No probability distribution for delays or live decision performance is inferred."
+}

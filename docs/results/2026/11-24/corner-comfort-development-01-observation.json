@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/opt/homebrew/bin/python3.11",
+    "-B",
+    "docs/results/2026/11-24/corner_comfort_workspace.py",
+    "development",
+    "01"
+  ],
+  "complete_new_matrix_executed": false,
+  "completed_control_count_claimed": null,
+  "correction": "Create destination directory before development receipts; rerun using a new exclusive label.",
+  "error": "FileNotFoundError while writing thermal-efficiency/docs/results/2026/11-24/corner-comfort-development-01.json; new date directory was absent.",
+  "individual_control_results": "NOT_OBSERVED_receipt_write_failed",
+  "observed_terminal_exit_code": 1,
+  "source_snapshots": {
+    "docs/results/2026/11-24/corner_comfort_workspace.py": {
+      "bytes": 8190,
+      "sha256": "9ec712624d0b6bf7782eb65f04037386177669fd2568dbfe62798112b1a7b8a1",
+      "snapshot": "corner-comfort-development-01-corner_comfort_workspace.py.txt"
+    },
+    "thermal-efficiency/successors/corner-comfort-v1/independent.py": {
+      "bytes": 12275,
+      "sha256": "d443a3c58e91302017060c8032ea2534313238fb5161d4dee7e85dc4d587fdb0",
+      "snapshot": "corner-comfort-development-01-independent.py.txt"
+    },
+    "thermal-efficiency/successors/corner-comfort-v1/tests/unit/test_corner_comfort.py": {
+      "bytes": 7627,
+      "sha256": "8e68eae77a82bb5433d5e73b1c5f5e493d7d3cd8dc1bf38fef59fa0cd313b85c",
+      "snapshot": "corner-comfort-development-01-test_corner_comfort.py.txt"
+    }
+  },
+  "status": "WRAPPER_OBSERVATION_FAILURE_PRESERVED"
+}
