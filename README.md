@@ -9,6 +9,9 @@ Last updated: 2026-12-04
 EN-04: offline thermal-system comparison SDK for heating, cooling and a 60°C
 process loop. Python 3.11+; execution needs only the standard library.
 
+Use the [portable export launcher](tools/README.md) to replay archived
+verification commands on systems with a different temporary directory.
+
 At 2 °F of weather transport per site, nine NREL runtime comparisons
 can reverse by 1.18333 percentage points each. Including a tenth
 lowers the best margin to 0.01667 points. With fixed site mean
