@@ -1,0 +1,4 @@
+profile_id,air_c,COP_exact,duty_exact,period_lower_h_exact,period_upper_h_exact,period_lower_h_out6,period_upper_h_out6,break_even_lower_kwh_exact,break_even_upper_kwh_exact,break_even_lower_kwh_out6,break_even_upper_kwh_out6,feasible_dwell_cases,infeasible_dwell_cases
+air_-10,-10,12/5,11/32,1448487/1048576,181061/131072,1.381384,1.381386,30418227/167772160,3802281/20971520,0.181306,0.181307,4,5
+air_0,0,29/10,7/32,238071/131072,1904569/1048576,1.816337,1.816339,1190355/4194304,9522845/33554432,0.283802,0.283803,4,5
+air_10,10,17/5,3/32,3783475/1048576,945869/262144,3.608202,3.608204,21944155/33554432,27430201/41943040,0.653986,0.653987,6,3

@@ -1,0 +1,30 @@
+{
+  "calendar": "year2/0",
+  "candidate_issues": 1615,
+  "case_summaries": {
+    "18": {
+      "extras": 146,
+      "penalty_K": {
+        "living_room": {
+          "MAE_K": "32200709/3232000000",
+          "p95_K": "3943/200000"
+        },
+        "master_bedroom": {
+          "MAE_K": "31832959/3232000000",
+          "p95_K": "711/50000"
+        }
+      },
+      "status": "feasible"
+    },
+    "19": {
+      "status": "unresolved"
+    }
+  },
+  "confirmed_conditional_maxima": 141,
+  "spacing_bracket_h": [
+    18,
+    20
+  ],
+  "status": "PASS",
+  "study_sha256": "beb36489ffb3293f95b36e3891531d7c6529dc68c594a4002a6ec4dd47a2f8ed"
+}

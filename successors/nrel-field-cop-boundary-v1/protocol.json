@@ -1,0 +1,14 @@
+{
+  "study": "en04/nrel-field-cop-boundary/1.0.0",
+  "source": "Winkler and Ramaraj 2023, NREL/TP-5500-84745, Table 11 and equations 24–27",
+  "doi": "10.2172/1973090",
+  "site_roster": [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13],
+  "missing_system_data_sites": [3],
+  "energy_print_halfwidth_kWh": "0.5",
+  "COP_print_halfwidth": "0.05",
+  "heat_fraction_print_halfwidth": "0.005",
+  "diagnostic_COP_floor": "2",
+  "defrost_heat_credit_kWh_per_electrical_kWh": ["0", "1"],
+  "question": "Can the rounded summary values be reconciled under the stated heating-mode equations, and which published heating COP decisions change under a separate defrost-accounting sensitivity?",
+  "source_intake": "Two transcriptions of nine selected metrics from the same PDF publication, compared using its NREL and DOE Heat Pump Database text renderings by one assessor. The public hourly CSV request returned HTTP 400; the raw time series and original PDF bytes are not inputs."
+}

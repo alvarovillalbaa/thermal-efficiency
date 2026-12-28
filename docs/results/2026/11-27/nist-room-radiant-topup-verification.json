@@ -1,0 +1,62 @@
+{
+  "study": "en04/nist-room-radiant-topup/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "98f6c74fbdbcbddf5dadfad895c13c5d45d5fb9538b0318f6c1bbe5afa95b28b",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "risk_receipt_sha256": "1d4c56e91e944bbd2a94950380d71ee068afa182be186137802b3a8fb5a1c67c",
+    "physical_buildings": 1,
+    "test_issues": {"year1": 3437, "year2": 3232},
+    "rooms": ["living_room", "master_bedroom"],
+    "margins_mK": {"MAE": 10, "p95": 20}
+  },
+  "primary": {
+    "certified_additions_only_minima": {"year1/0": 0, "year1/1": 18, "year2/0": 74, "year2/1": 85},
+    "hindsight_all_calendars_meet_limits": true,
+    "baseline_room_calendar_passes": 2,
+    "best_december_selected_room_calendar_passes": 5,
+    "room_calendar_comparisons": 8,
+    "best_selected_policy_by_passes": {"budget_per_two_hour_block": "1/10", "score": "gap_disagreement", "threshold_mK": 100},
+    "best_selected_policy_matched_uniform_passes": 3,
+    "best_selected_policy_worst_penalty_mK_rounded": {"MAE": 12.411, "p95": 37.279},
+    "all_causal_limits_met": false
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "byte_identical_replay_python": "3.11.16",
+    "independent_audit_python": "3.12.14",
+    "independent_lower_bounds": 16,
+    "joint_hindsight_witnesses": 4,
+    "validation_strategy_calendar_comparisons": 104,
+    "causal_test_strategy_calendar_comparisons": 32,
+    "focused_unit_tests_per_python": 5,
+    "owner_native_unit_tests": 22,
+    "owner_native_verifier": {
+      "exact_main_replay": true,
+      "verified_rows": 1296,
+      "verified_intervals": 31104,
+      "maximum_normalized_decimal_residual": 9.85e-16,
+      "feasibility_envelopes": 3
+    },
+    "read_only_gitless_stage": {
+      "accepted_input_files": 176,
+      "linked_payload_bytes": 24565452,
+      "duplicated_accepted_payload_bytes": 0,
+      "denial_probes_passed": 5,
+      "tamper_rejections_passed": 4,
+      "storage_guard_free_GiB_rounded": 3.6,
+      "storage_guard_reserve_GiB": 30,
+      "staging_method": "Temporary hard links on the same volume under a read-only Python audit hook. Original workspace paths and network operations were denied."
+    }
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-topup-v1/freeze.json": "98f6c74fbdbcbddf5dadfad895c13c5d45d5fb9538b0318f6c1bbe5afa95b28b",
+    "successors/nist-room-radiant-topup-v1/results/first-attempt.json": "0da9b512f2e5d38370d3d101bcaea650a41fbbcd0ed6267f54adf1ab677c3605",
+    "successors/nist-room-radiant-topup-v1/results/calibration.json": "167355d4592cefbc5acb05930bae3bdb07e76d654e0742cadf9cf39aae25347d",
+    "successors/nist-room-radiant-topup-v1/results/study.json": "609ea55fd112c51ddf40f4b48fa8ae8ae75d068fda07503dafbc8093a1af862a",
+    "successors/nist-room-radiant-topup-v1/results/audit.json": "7cad143b252baeb7cb98a6beb3ecc9e6d93cd42f2c335a70054c8e87ed77a282",
+    "successors/nist-room-radiant-topup-v1/results/export-read-set.json": "ca8dc355c0e2f64495ce051635e14fced70f8b1d4466cd796e98dce27e678284",
+    "docs/results/2026/11-27/nist-room-radiant-topup-findings.md": "5f7c265c343b19b2b9a3475119ad799f4d53f213bf9e2379d5ddb83e4c1f052d"
+  },
+  "limitations": "One building and reused test cohorts. The hindsight certificate uses realized errors. The causal replay assumes availability from archived issue labels. Prospective transfer, actual polling cost, independent installation and physical qualification remain unverified."
+}

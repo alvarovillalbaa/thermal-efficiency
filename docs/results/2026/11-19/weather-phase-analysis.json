@@ -1,0 +1,210 @@
+{
+  "CSV": {
+    "weather-phase-cases.csv": {
+      "bytes": 30604,
+      "rows": 108,
+      "sha256": "9e4737d41de51f9a5c93b8f2b1c0942248b705fb47f4bf2c7dbb4a759505fe07"
+    },
+    "weather-phase-legacy.csv": {
+      "bytes": 3717,
+      "rows": 14,
+      "sha256": "303ed1e11740b11c7f8ea8cf204ed6ad30a76029ab9060ec85c0830c056c4ab0"
+    },
+    "weather-phase-limits.csv": {
+      "bytes": 887,
+      "rows": 12,
+      "sha256": "7fac9580b85e7a118429a831712dcf6edd0ec0437f28e85174a0cc97ed115805"
+    },
+    "weather-phase-reserves.csv": {
+      "bytes": 5635,
+      "rows": 27,
+      "sha256": "d63ea9994f6df969573ff2a9ae4c7320c13afd7e2fd55a9fff2dd55ad9001332"
+    }
+  },
+  "counts": {
+    "by_amplitude_K": {
+      "0": {
+        "FEASIBLE": 14,
+        "INFEASIBLE": 13
+      },
+      "1": {
+        "FEASIBLE": 11,
+        "INFEASIBLE": 16
+      },
+      "3": {
+        "INFEASIBLE": 27
+      },
+      "5": {
+        "INFEASIBLE": 27
+      }
+    },
+    "cases": 108,
+    "legacy_witnesses": 14,
+    "limits": 12,
+    "period_queries": 264,
+    "reserves": 27
+  },
+  "daily_temperature_gain_exact": [
+    {
+      "$q": "23932608432602373151854493953/158456325028528675187087900672"
+    },
+    {
+      "$q": "191460867460818985214835951625/1267650600228229401496703205376"
+    }
+  ],
+  "daily_temperature_gain_out8": [
+    "0.15103599",
+    "0.15103600"
+  ],
+  "independent_audit_base_checks": 413,
+  "legacy_max_amplitude_ceiling_K_upper_exact": {
+    "$q": "13113645758146127331328/7977536144200791050618164651"
+  },
+  "legacy_max_amplitude_ceiling_K_upper_out8": "0.00000165",
+  "legacy_witnesses_not_robust_to_1K_amplitude": 14,
+  "limit_display": [
+    {
+      "air_c_exact": "-10",
+      "amplitude_K_exact": "0",
+      "excluded_dwell_pairs": 5,
+      "feasible_dwell_pairs": 4,
+      "period_lower_h_exact": "1448487/1048576",
+      "period_lower_h_out8": "1.38138484",
+      "period_upper_h_exact": "181061/131072",
+      "period_upper_h_out8": "1.38138581",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "-10",
+      "amplitude_K_exact": "1",
+      "excluded_dwell_pairs": 5,
+      "feasible_dwell_pairs": 4,
+      "period_lower_h_exact": "1011785/1048576",
+      "period_lower_h_out8": "0.96491336",
+      "period_upper_h_exact": "505893/524288",
+      "period_upper_h_out8": "0.96491433",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "-10",
+      "amplitude_K_exact": "3",
+      "excluded_dwell_pairs": 9,
+      "feasible_dwell_pairs": 0,
+      "period_lower_h_exact": "136191/1048576",
+      "period_lower_h_out8": "0.12988185",
+      "period_upper_h_exact": "133/1024",
+      "period_upper_h_out8": "0.12988282",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "-10",
+      "amplitude_K_exact": "5",
+      "excluded_dwell_pairs": 9,
+      "feasible_dwell_pairs": 0,
+      "period_lower_h_exact": "",
+      "period_lower_h_out8": "",
+      "period_upper_h_exact": "",
+      "period_upper_h_out8": "",
+      "status": "NO_POSITIVE_PERIOD"
+    },
+    {
+      "air_c_exact": "0",
+      "amplitude_K_exact": "0",
+      "excluded_dwell_pairs": 5,
+      "feasible_dwell_pairs": 4,
+      "period_lower_h_exact": "238071/131072",
+      "period_lower_h_out8": "1.81633758",
+      "period_upper_h_exact": "1904569/1048576",
+      "period_upper_h_out8": "1.81633854",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "0",
+      "amplitude_K_exact": "1",
+      "excluded_dwell_pairs": 5,
+      "feasible_dwell_pairs": 4,
+      "period_lower_h_exact": "1331909/1048576",
+      "period_lower_h_out8": "1.27020740",
+      "period_upper_h_exact": "665955/524288",
+      "period_upper_h_out8": "1.27020836",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "0",
+      "amplitude_K_exact": "3",
+      "excluded_dwell_pairs": 9,
+      "feasible_dwell_pairs": 0,
+      "period_lower_h_exact": "179705/1048576",
+      "period_lower_h_out8": "0.17138004",
+      "period_upper_h_exact": "89853/524288",
+      "period_upper_h_out8": "0.17138100",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "0",
+      "amplitude_K_exact": "5",
+      "excluded_dwell_pairs": 9,
+      "feasible_dwell_pairs": 0,
+      "period_lower_h_exact": "",
+      "period_lower_h_out8": "",
+      "period_upper_h_exact": "",
+      "period_upper_h_out8": "",
+      "status": "NO_POSITIVE_PERIOD"
+    },
+    {
+      "air_c_exact": "10",
+      "amplitude_K_exact": "0",
+      "excluded_dwell_pairs": 3,
+      "feasible_dwell_pairs": 6,
+      "period_lower_h_exact": "3783475/1048576",
+      "period_lower_h_out8": "3.60820293",
+      "period_upper_h_exact": "945869/262144",
+      "period_upper_h_out8": "3.60820389",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "10",
+      "amplitude_K_exact": "1",
+      "excluded_dwell_pairs": 6,
+      "feasible_dwell_pairs": 3,
+      "period_lower_h_exact": "1327781/524288",
+      "period_lower_h_out8": "2.53254127",
+      "period_upper_h_exact": "2655563/1048576",
+      "period_upper_h_out8": "2.53254223",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "10",
+      "amplitude_K_exact": "3",
+      "excluded_dwell_pairs": 9,
+      "feasible_dwell_pairs": 0,
+      "period_lower_h_exact": "90259/262144",
+      "period_lower_h_out8": "0.34431076",
+      "period_upper_h_exact": "361037/1048576",
+      "period_upper_h_out8": "0.34431172",
+      "status": "BRACKETED"
+    },
+    {
+      "air_c_exact": "10",
+      "amplitude_K_exact": "5",
+      "excluded_dwell_pairs": 9,
+      "feasible_dwell_pairs": 0,
+      "period_lower_h_exact": "",
+      "period_lower_h_out8": "",
+      "period_upper_h_exact": "",
+      "period_upper_h_out8": "",
+      "status": "NO_POSITIVE_PERIOD"
+    }
+  ],
+  "new_downstream_offer_admission": false,
+  "new_observations": 0,
+  "physical_validation": false,
+  "pins": {
+    "audit": "f4d03603e14aedfbc94457ca307e5d81e328d66b11765d2f502be64e4f5ce94f",
+    "freeze": "df0e94591c610be0e4979ee5872ca90af31880ecbb9a334feeaecbd9bce0ce58",
+    "study": "6e74d8af38dd3b23be73e4916cfb96de821d19c7e5582056e658506201532b2c"
+  },
+  "scope": "Universal phase in bounded steady RC response; finite initialization, varying COP, electricity and real weather remain unqualified.",
+  "status": "PASS",
+  "version": "en04/weather-phase/1.0.0"
+}

@@ -1,0 +1,8 @@
+{
+  "native_bundle_tamper_refusal": true,
+  "native_envelopes": 26,
+  "native_linked_bundle": "PASS",
+  "old_dated_contract_receipt_overwritten": false,
+  "source_export_or_fresh_installation": false,
+  "status": "PASS"
+}

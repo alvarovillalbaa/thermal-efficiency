@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "Decimal100_period_roots_inside_brackets": 3,
+    "additional_dwell_witness_queries": 41,
+    "all_period_queries": 87,
+    "available_energy_ledgers": 56,
+    "continuous_period_certificates": 3,
+    "dwell_cases_checked": 27,
+    "mean_pass_peak_fail_witnesses": 48,
+    "rational_and_Decimal100_temperature_pairs": 128,
+    "retained_unavailable_slots": 52,
+    "startup_slots_checked": 108
+  },
+  "formal_proof_assistant": false,
+  "freeze_sha256": "caa56a28f3515ba33a5a01b6f411b5cfe7ee04aef50e01b59f419d91f991bfb7",
+  "operating_authority": "none",
+  "phase_matching_is_analytic_not_emitted_commands": true,
+  "physical_validation": false,
+  "primary_physics_modules_imported": false,
+  "relative_input_counts": {
+    "HIGHER": 8,
+    "LOWER": 48
+  },
+  "shared_written_model": true,
+  "status": "PASS",
+  "study_sha256": "028673262187ee7bffd1c998d79051f0cb2a1e1db5ba7defc06cac5d4302d26a",
+  "version": "en04/compressor-cycle/1.0.0"
+}

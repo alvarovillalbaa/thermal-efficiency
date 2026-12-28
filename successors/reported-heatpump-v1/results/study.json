@@ -1,0 +1,2875 @@
+{
+  "freeze_sha256": "30d11943638ff990b7aa6ad3dd6d1690eb14b0bc5adb00c94e1e78aaecf21233",
+  "groups": [
+    {
+      "E_kWh": "3783",
+      "Q_kWh": "77073/10",
+      "R_kWh": "5786/5",
+      "electricity_weighted_ratio": "25691/12610",
+      "id": "Y1:heat",
+      "mode": "heat",
+      "months": [
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "naive_all12_printed_COP_mean": "1441/1200",
+      "pooled_printing_box": [
+        "154139/75672",
+        "154158/75653"
+      ],
+      "pooled_ratio": "25691/12610",
+      "positive_input_months": 7,
+      "positive_output_input_months": 7,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "77073/26258",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "65501/26258"
+      },
+      "resistance_fraction_of_input": "5786/18915",
+      "source_gap_months": [
+        "Aug"
+      ],
+      "unweighted_minus_pooled": "110661980848487327894547/5161161153860607730733080",
+      "unweighted_positive_input_ratio": "1685291104039658597239/818582260723331916056",
+      "unweighted_positive_output_input_ratio": "1685291104039658597239/818582260723331916056",
+      "unweighted_relative_difference_percent": "2766549521212183197363675/2628774607530390031924337",
+      "weighted_identity": true,
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "23879/10",
+      "Q_kWh": "34949/5",
+      "R_kWh": null,
+      "electricity_weighted_ratio": "69898/23879",
+      "id": "Y1:cool",
+      "mode": "cool",
+      "months": [
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "naive_all12_printed_COP_mean": "741/400",
+      "pooled_printing_box": [
+        "69894/23885",
+        "69904/23875"
+      ],
+      "pooled_ratio": "69898/23879",
+      "positive_input_months": 8,
+      "positive_output_input_months": 8,
+      "resistance_diagnostic": null,
+      "resistance_fraction_of_input": null,
+      "source_gap_months": [
+        "Aug"
+      ],
+      "unweighted_minus_pooled": "-2234702662542023009522430533/15354653975124600262488390912",
+      "unweighted_positive_input_ratio": "1788644791799992981321709/643019137113137077033728",
+      "unweighted_positive_output_input_ratio": "1788644791799992981321709/643019137113137077033728",
+      "unweighted_relative_difference_percent": "-55867566563550575238060763325/11236437911483513852625879936",
+      "weighted_identity": true,
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "23221/10",
+      "Q_kWh": "26259/5",
+      "R_kWh": "1629/10",
+      "electricity_weighted_ratio": "52518/23221",
+      "id": "Y2:heat",
+      "mode": "heat",
+      "months": [
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "naive_all12_printed_COP_mean": "1519/1200",
+      "pooled_printing_box": [
+        "105029/46454",
+        "17508/7739"
+      ],
+      "pooled_ratio": "52518/23221",
+      "positive_input_months": 8,
+      "positive_output_input_months": 7,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "26259/10796",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "50889/21592"
+      },
+      "resistance_fraction_of_input": "1629/23221",
+      "source_gap_months": [
+        "Oct",
+        "Jan"
+      ],
+      "unweighted_minus_pooled": "-92186007426615778125707/255015023385466016468928",
+      "unweighted_positive_input_ratio": "20867800483452307777/10982086188599371968",
+      "unweighted_positive_output_input_ratio": "2981114354778901111/1372760773574921496",
+      "unweighted_relative_difference_percent": "-2304650185665394453142675/144189300613215454253856",
+      "weighted_identity": true,
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "21863/10",
+      "Q_kWh": "94991/10",
+      "R_kWh": null,
+      "electricity_weighted_ratio": "94991/21863",
+      "id": "Y2:cool",
+      "mode": "cool",
+      "months": [
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "naive_all12_printed_COP_mean": "301/100",
+      "pooled_printing_box": [
+        "189973/43738",
+        "189994/43717"
+      ],
+      "pooled_ratio": "94991/21863",
+      "positive_input_months": 9,
+      "positive_output_input_months": 9,
+      "resistance_diagnostic": null,
+      "resistance_fraction_of_input": null,
+      "source_gap_months": [
+        "Oct",
+        "Jan"
+      ],
+      "unweighted_minus_pooled": "-16926796719373272870741623/50762937167843660442883200",
+      "unweighted_positive_input_ratio": "9313886159661337067279/2321865122254203926400",
+      "unweighted_positive_output_input_ratio": "9313886159661337067279/2321865122254203926400",
+      "unweighted_relative_difference_percent": "-16926796719373272870741623/2205562898280490851726624",
+      "weighted_identity": true,
+      "year": "Y2"
+    }
+  ],
+  "limits": {
+    "causal_cross_year_savings": false,
+    "hourly_data_acquired": false,
+    "independent_human_source_review": "PENDING",
+    "measurement_uncertainty_or_covariance": false,
+    "native_model_calibration": false,
+    "normalized_transcriptions_only": true,
+    "operating_authority": "none",
+    "original_publisher_body_bytes_preserved": false,
+    "physical_validation": false,
+    "rights_redistribution_review": "PENDING",
+    "source_assessors": 1,
+    "whole_building_or_complete_year_SPF": false
+  },
+  "monthly": [
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y1:Jul:heat",
+      "mode": "heat",
+      "month": "Jul",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y1:Aug:heat",
+      "mode": "heat",
+      "month": "Aug",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": "August2-6,2013",
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y1:Sep:heat",
+      "mode": "heat",
+      "month": "Sep",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "168/5",
+      "Q_kWh": "282/5",
+      "R_kWh": "68/5",
+      "id": "Y1:Oct:heat",
+      "mode": "heat",
+      "month": "Oct",
+      "ratio": "47/28",
+      "ratio_printing_box": [
+        "1127/673",
+        "1129/671"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "141/50",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "107/50"
+      },
+      "rounding_overlap": true,
+      "source_COP": "42/25",
+      "source_COP_printing_box": [
+        "67/40",
+        "337/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "1982/5",
+      "Q_kWh": "8321/10",
+      "R_kWh": "103",
+      "id": "Y1:Nov:heat",
+      "mode": "heat",
+      "month": "Nov",
+      "ratio": "8321/3964",
+      "ratio_printing_box": [
+        "1849/881",
+        "16643/7927"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "8321/2934",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "7291/2934"
+      },
+      "rounding_overlap": true,
+      "source_COP": "21/10",
+      "source_COP_printing_box": [
+        "419/200",
+        "421/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "1163/2",
+      "Q_kWh": "1351",
+      "R_kWh": "117",
+      "id": "Y1:Dec:heat",
+      "mode": "heat",
+      "month": "Dec",
+      "ratio": "2702/1163",
+      "ratio_printing_box": [
+        "27019/11631",
+        "27021/11629"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "2702/929",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "2468/929"
+      },
+      "rounding_overlap": true,
+      "source_COP": "58/25",
+      "source_COP_printing_box": [
+        "463/200",
+        "93/40"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "6274/5",
+      "Q_kWh": "21569/10",
+      "R_kWh": "2738/5",
+      "id": "Y1:Jan:heat",
+      "mode": "heat",
+      "month": "Jan",
+      "ratio": "21569/12548",
+      "ratio_printing_box": [
+        "43137/25097",
+        "43139/25095"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "21569/7072",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "16093/7072"
+      },
+      "rounding_overlap": true,
+      "source_COP": "43/25",
+      "source_COP_printing_box": [
+        "343/200",
+        "69/40"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "7531/10",
+      "Q_kWh": "16347/10",
+      "R_kWh": "982/5",
+      "id": "Y1:Feb:heat",
+      "mode": "heat",
+      "month": "Feb",
+      "ratio": "16347/7531",
+      "ratio_printing_box": [
+        "32693/15063",
+        "32695/15061"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "16347/5567",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "757/293"
+      },
+      "rounding_overlap": true,
+      "source_COP": "217/100",
+      "source_COP_printing_box": [
+        "433/200",
+        "87/40"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "3252/5",
+      "Q_kWh": "2847/2",
+      "R_kWh": "847/5",
+      "id": "Y1:Mar:heat",
+      "mode": "heat",
+      "month": "Mar",
+      "ratio": "4745/2168",
+      "ratio_printing_box": [
+        "28469/13009",
+        "28471/13007"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "219/74",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "12541/4810"
+      },
+      "rounding_overlap": true,
+      "source_COP": "219/100",
+      "source_COP_printing_box": [
+        "437/200",
+        "439/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "566/5",
+      "Q_kWh": "2527/10",
+      "R_kWh": "51/5",
+      "id": "Y1:Apr:heat",
+      "mode": "heat",
+      "month": "Apr",
+      "ratio": "2527/1132",
+      "ratio_printing_box": [
+        "5053/2265",
+        "5055/2263"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "2527/1030",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "485/206"
+      },
+      "rounding_overlap": true,
+      "source_COP": "223/100",
+      "source_COP_printing_box": [
+        "89/40",
+        "447/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y1:May:heat",
+      "mode": "heat",
+      "month": "May",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y1:Jun:heat",
+      "mode": "heat",
+      "month": "Jun",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "3504/5",
+      "Q_kWh": "21229/10",
+      "R_kWh": null,
+      "id": "Y1:Jul:cool",
+      "mode": "cool",
+      "month": "Jul",
+      "ratio": "21229/7008",
+      "ratio_printing_box": [
+        "42457/14017",
+        "42459/14015"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "303/100",
+      "source_COP_printing_box": [
+        "121/40",
+        "607/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "481",
+      "Q_kWh": "13921/10",
+      "R_kWh": null,
+      "id": "Y1:Aug:cool",
+      "mode": "cool",
+      "month": "Aug",
+      "ratio": "13921/4810",
+      "ratio_printing_box": [
+        "27841/9621",
+        "27843/9619"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "289/100",
+      "source_COP_printing_box": [
+        "577/200",
+        "579/200"
+      ],
+      "source_gap_tag": "August2-6,2013",
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "691/2",
+      "Q_kWh": "4686/5",
+      "R_kWh": null,
+      "id": "Y1:Sep:cool",
+      "mode": "cool",
+      "month": "Sep",
+      "ratio": "9372/3455",
+      "ratio_printing_box": [
+        "18743/6911",
+        "18745/6909"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "271/100",
+      "source_COP_printing_box": [
+        "541/200",
+        "543/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "1423/10",
+      "Q_kWh": "1532/5",
+      "R_kWh": null,
+      "id": "Y1:Oct:cool",
+      "mode": "cool",
+      "month": "Oct",
+      "ratio": "3064/1423",
+      "ratio_printing_box": [
+        "6127/2847",
+        "6129/2845"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "43/20",
+      "source_COP_printing_box": [
+        "429/200",
+        "431/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "157/10",
+      "Q_kWh": "17/10",
+      "R_kWh": null,
+      "id": "Y1:Nov:cool",
+      "mode": "cool",
+      "month": "Nov",
+      "ratio": "17/157",
+      "ratio_printing_box": [
+        "11/105",
+        "35/313"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "11/100",
+      "source_COP_printing_box": [
+        "21/200",
+        "23/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": null,
+      "id": "Y1:Dec:cool",
+      "mode": "cool",
+      "month": "Dec",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": null,
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": null,
+      "id": "Y1:Jan:cool",
+      "mode": "cool",
+      "month": "Jan",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": null,
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": null,
+      "id": "Y1:Feb:cool",
+      "mode": "cool",
+      "month": "Feb",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": null,
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": null,
+      "id": "Y1:Mar:cool",
+      "mode": "cool",
+      "month": "Mar",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": null,
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "68/5",
+      "Q_kWh": "334/5",
+      "R_kWh": null,
+      "id": "Y1:Apr:cool",
+      "mode": "cool",
+      "month": "Apr",
+      "ratio": "167/34",
+      "ratio_printing_box": [
+        "445/91",
+        "1337/271"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "49/10",
+      "source_COP_printing_box": [
+        "979/200",
+        "981/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "1777/10",
+      "Q_kWh": "603",
+      "R_kWh": null,
+      "id": "Y1:May:cool",
+      "mode": "cool",
+      "month": "May",
+      "ratio": "6030/1777",
+      "ratio_printing_box": [
+        "12059/3555",
+        "12061/3553"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "339/100",
+      "source_COP_printing_box": [
+        "677/200",
+        "679/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "5113/10",
+      "Q_kWh": "15597/10",
+      "R_kWh": null,
+      "id": "Y1:Jun:cool",
+      "mode": "cool",
+      "month": "Jun",
+      "ratio": "15597/5113",
+      "ratio_printing_box": [
+        "31193/10227",
+        "6239/2045"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "61/20",
+      "source_COP_printing_box": [
+        "609/200",
+        "611/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y1"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y2:Jul:heat",
+      "mode": "heat",
+      "month": "Jul",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y2:Aug:heat",
+      "mode": "heat",
+      "month": "Aug",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y2:Sep:heat",
+      "mode": "heat",
+      "month": "Sep",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "83/5",
+      "Q_kWh": "109/5",
+      "R_kWh": "7/10",
+      "id": "Y2:Oct:heat",
+      "mode": "heat",
+      "month": "Oct",
+      "ratio": "109/83",
+      "ratio_printing_box": [
+        "145/111",
+        "437/331"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "218/159",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "211/159"
+      },
+      "rounding_overlap": true,
+      "source_COP": "131/100",
+      "source_COP_printing_box": [
+        "261/200",
+        "263/200"
+      ],
+      "source_gap_tag": "October20-22,2015",
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "354/5",
+      "Q_kWh": "801/5",
+      "R_kWh": "1",
+      "id": "Y2:Nov:heat",
+      "mode": "heat",
+      "month": "Nov",
+      "ratio": "267/118",
+      "ratio_printing_box": [
+        "3203/1417",
+        "641/283"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "801/349",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "796/349"
+      },
+      "rounding_overlap": true,
+      "source_COP": "113/50",
+      "source_COP_printing_box": [
+        "451/200",
+        "453/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "1187/10",
+      "Q_kWh": "627/2",
+      "R_kWh": "27/10",
+      "id": "Y2:Dec:heat",
+      "mode": "heat",
+      "month": "Dec",
+      "ratio": "3135/1187",
+      "ratio_printing_box": [
+        "6269/2375",
+        "6271/2373"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "627/232",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "777/290"
+      },
+      "rounding_overlap": true,
+      "source_COP": "66/25",
+      "source_COP_printing_box": [
+        "527/200",
+        "529/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "696",
+      "Q_kWh": "7949/5",
+      "R_kWh": "559/10",
+      "id": "Y2:Jan:heat",
+      "mode": "heat",
+      "month": "Jan",
+      "ratio": "7949/3480",
+      "ratio_printing_box": [
+        "31795/13921",
+        "31797/13919"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "15898/6401",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "15339/6401"
+      },
+      "rounding_overlap": true,
+      "source_COP": "57/25",
+      "source_COP_printing_box": [
+        "91/40",
+        "457/200"
+      ],
+      "source_gap_tag": "January26,2016",
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "4371/5",
+      "Q_kWh": "1868",
+      "R_kWh": "753/10",
+      "id": "Y2:Feb:heat",
+      "mode": "heat",
+      "month": "Feb",
+      "ratio": "9340/4371",
+      "ratio_printing_box": [
+        "37359/17485",
+        "37361/17483"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "18680/7989",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "17927/7989"
+      },
+      "rounding_overlap": true,
+      "source_COP": "107/50",
+      "source_COP_printing_box": [
+        "427/200",
+        "429/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "4689/10",
+      "Q_kWh": "5698/5",
+      "R_kWh": "267/10",
+      "id": "Y2:Mar:heat",
+      "mode": "heat",
+      "month": "Mar",
+      "ratio": "11396/4689",
+      "ratio_printing_box": [
+        "22791/9379",
+        "22793/9377"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "518/201",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "11129/4422"
+      },
+      "rounding_overlap": true,
+      "source_COP": "243/100",
+      "source_COP_printing_box": [
+        "97/40",
+        "487/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "149/2",
+      "Q_kWh": "1589/10",
+      "R_kWh": "3/5",
+      "id": "Y2:Apr:heat",
+      "mode": "heat",
+      "month": "Apr",
+      "ratio": "1589/745",
+      "ratio_printing_box": [
+        "1059/497",
+        "3179/1489"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "1589/739",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "1583/739"
+      },
+      "rounding_overlap": true,
+      "source_COP": "213/100",
+      "source_COP_printing_box": [
+        "17/8",
+        "427/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "12/5",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y2:May:heat",
+      "mode": "heat",
+      "month": "May",
+      "ratio": "0",
+      "ratio_printing_box": [
+        "0",
+        "1/47"
+      ],
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": "0",
+        "status": "DEFINED_ACCOUNTING_DIAGNOSTIC",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": "0"
+      },
+      "rounding_overlap": true,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "ZERO_OUTPUT_POSITIVE_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": "0",
+      "id": "Y2:Jun:heat",
+      "mode": "heat",
+      "month": "Jun",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": {
+        "asymmetric_Q_over_E_minus_R": null,
+        "status": "UNDEFINED_ZERO_REMAINING_INPUT",
+        "unity_bookkeeping_Q_minus_R_over_E_minus_R": null
+      },
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "2629/5",
+      "Q_kWh": "11897/5",
+      "R_kWh": null,
+      "id": "Y2:Jul:cool",
+      "mode": "cool",
+      "month": "Jul",
+      "ratio": "11897/2629",
+      "ratio_printing_box": [
+        "47587/10517",
+        "15863/3505"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "453/100",
+      "source_COP_printing_box": [
+        "181/40",
+        "907/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "2401/5",
+      "Q_kWh": "10723/5",
+      "R_kWh": null,
+      "id": "Y2:Aug:cool",
+      "mode": "cool",
+      "month": "Aug",
+      "ratio": "10723/2401",
+      "ratio_printing_box": [
+        "2523/565",
+        "42893/9603"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "447/100",
+      "source_COP_printing_box": [
+        "893/200",
+        "179/40"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "1841/5",
+      "Q_kWh": "8258/5",
+      "R_kWh": null,
+      "id": "Y2:Sep:cool",
+      "mode": "cool",
+      "month": "Sep",
+      "ratio": "8258/1841",
+      "ratio_printing_box": [
+        "33031/7365",
+        "33033/7363"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "449/100",
+      "source_COP_printing_box": [
+        "897/200",
+        "899/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "183/5",
+      "Q_kWh": "639/5",
+      "R_kWh": null,
+      "id": "Y2:Oct:cool",
+      "mode": "cool",
+      "month": "Oct",
+      "ratio": "213/61",
+      "ratio_printing_box": [
+        "2555/733",
+        "2557/731"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "349/100",
+      "source_COP_printing_box": [
+        "697/200",
+        "699/200"
+      ],
+      "source_gap_tag": "October20-22,2015",
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "107/10",
+      "Q_kWh": "42",
+      "R_kWh": null,
+      "id": "Y2:Nov:cool",
+      "mode": "cool",
+      "month": "Nov",
+      "ratio": "420/107",
+      "ratio_printing_box": [
+        "839/215",
+        "841/213"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "393/100",
+      "source_COP_printing_box": [
+        "157/40",
+        "787/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "101/10",
+      "Q_kWh": "209/5",
+      "R_kWh": null,
+      "id": "Y2:Dec:cool",
+      "mode": "cool",
+      "month": "Dec",
+      "ratio": "418/101",
+      "ratio_printing_box": [
+        "835/203",
+        "279/67"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "207/50",
+      "source_COP_printing_box": [
+        "827/200",
+        "829/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": null,
+      "id": "Y2:Jan:cool",
+      "mode": "cool",
+      "month": "Jan",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": null,
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": "January26,2016",
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": null,
+      "id": "Y2:Feb:cool",
+      "mode": "cool",
+      "month": "Feb",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": null,
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "0",
+      "Q_kWh": "0",
+      "R_kWh": null,
+      "id": "Y2:Mar:cool",
+      "mode": "cool",
+      "month": "Mar",
+      "ratio": null,
+      "ratio_printing_box": null,
+      "resistance_diagnostic": null,
+      "rounding_overlap": null,
+      "source_COP": "0",
+      "source_COP_printing_box": [
+        "0",
+        "1/200"
+      ],
+      "source_gap_tag": null,
+      "status": "UNDEFINED_ZERO_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "91/5",
+      "Q_kWh": "519/10",
+      "R_kWh": null,
+      "id": "Y2:Apr:cool",
+      "mode": "cool",
+      "month": "Apr",
+      "ratio": "519/182",
+      "ratio_printing_box": [
+        "1037/365",
+        "1039/363"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "57/20",
+      "source_COP_printing_box": [
+        "569/200",
+        "571/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "320",
+      "Q_kWh": "12033/10",
+      "R_kWh": null,
+      "id": "Y2:May:cool",
+      "mode": "cool",
+      "month": "May",
+      "ratio": "12033/3200",
+      "ratio_printing_box": [
+        "24065/6401",
+        "24067/6399"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "94/25",
+      "source_COP_printing_box": [
+        "751/200",
+        "753/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    },
+    {
+      "E_kWh": "833/2",
+      "Q_kWh": "18567/10",
+      "R_kWh": null,
+      "id": "Y2:Jun:cool",
+      "mode": "cool",
+      "month": "Jun",
+      "ratio": "18567/4165",
+      "ratio_printing_box": [
+        "37133/8331",
+        "37135/8329"
+      ],
+      "resistance_diagnostic": null,
+      "rounding_overlap": true,
+      "source_COP": "223/50",
+      "source_COP_printing_box": [
+        "891/200",
+        "893/200"
+      ],
+      "source_gap_tag": null,
+      "status": "POSITIVE_OUTPUT_INPUT",
+      "year": "Y2"
+    }
+  ],
+  "source_cells": [
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "56.4",
+      "metric": "Q_heat_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "832.1",
+      "metric": "Q_heat_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1351.0",
+      "metric": "Q_heat_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2156.9",
+      "metric": "Q_heat_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1634.7",
+      "metric": "Q_heat_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1423.5",
+      "metric": "Q_heat_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "252.7",
+      "metric": "Q_heat_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 2,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "21.8",
+      "metric": "Q_heat_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "160.2",
+      "metric": "Q_heat_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "313.5",
+      "metric": "Q_heat_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "1589.8",
+      "metric": "Q_heat_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "1868.0",
+      "metric": "Q_heat_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "1139.6",
+      "metric": "Q_heat_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "158.9",
+      "metric": "Q_heat_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_heat_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 3,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2122.9",
+      "metric": "Q_cool_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1392.1",
+      "metric": "Q_cool_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "937.2",
+      "metric": "Q_cool_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "306.4",
+      "metric": "Q_cool_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1.7",
+      "metric": "Q_cool_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_cool_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_cool_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_cool_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_cool_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "66.8",
+      "metric": "Q_cool_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "603.0",
+      "metric": "Q_cool_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1559.7",
+      "metric": "Q_cool_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 4,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2379.4",
+      "metric": "Q_cool_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2144.6",
+      "metric": "Q_cool_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "1651.6",
+      "metric": "Q_cool_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "127.8",
+      "metric": "Q_cool_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "42.0",
+      "metric": "Q_cool_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "41.8",
+      "metric": "Q_cool_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_cool_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_cool_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "Q_cool_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "51.9",
+      "metric": "Q_cool_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "1203.3",
+      "metric": "Q_cool_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "1856.7",
+      "metric": "Q_cool_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 5,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "33.6",
+      "metric": "E_heat_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "396.4",
+      "metric": "E_heat_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "581.5",
+      "metric": "E_heat_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1254.8",
+      "metric": "E_heat_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "753.1",
+      "metric": "E_heat_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "650.4",
+      "metric": "E_heat_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "113.2",
+      "metric": "E_heat_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 6,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "16.6",
+      "metric": "E_heat_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "70.8",
+      "metric": "E_heat_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "118.7",
+      "metric": "E_heat_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "696.0",
+      "metric": "E_heat_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "874.2",
+      "metric": "E_heat_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "468.9",
+      "metric": "E_heat_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "74.5",
+      "metric": "E_heat_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.4",
+      "metric": "E_heat_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_heat_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 7,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "700.8",
+      "metric": "E_cool_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "481.0",
+      "metric": "E_cool_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "345.5",
+      "metric": "E_cool_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "142.3",
+      "metric": "E_cool_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "15.7",
+      "metric": "E_cool_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_cool_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_cool_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_cool_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_cool_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "13.6",
+      "metric": "E_cool_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "177.7",
+      "metric": "E_cool_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "511.3",
+      "metric": "E_cool_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 8,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "525.8",
+      "metric": "E_cool_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "480.2",
+      "metric": "E_cool_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "368.2",
+      "metric": "E_cool_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "36.6",
+      "metric": "E_cool_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "10.7",
+      "metric": "E_cool_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "10.1",
+      "metric": "E_cool_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_cool_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_cool_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "E_cool_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "18.2",
+      "metric": "E_cool_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "320.0",
+      "metric": "E_cool_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "416.5",
+      "metric": "E_cool_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 9,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "13.6",
+      "metric": "R_heat_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "103.0",
+      "metric": "R_heat_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "117.0",
+      "metric": "R_heat_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "547.6",
+      "metric": "R_heat_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "196.4",
+      "metric": "R_heat_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "169.4",
+      "metric": "R_heat_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "10.2",
+      "metric": "R_heat_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 10,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.7",
+      "metric": "R_heat_kWh",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "1.0",
+      "metric": "R_heat_kWh",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.7",
+      "metric": "R_heat_kWh",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "55.9",
+      "metric": "R_heat_kWh",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "75.3",
+      "metric": "R_heat_kWh",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "26.7",
+      "metric": "R_heat_kWh",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.6",
+      "metric": "R_heat_kWh",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.0",
+      "metric": "R_heat_kWh",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 11,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1.68",
+      "metric": "COP_heat",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2.10",
+      "metric": "COP_heat",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2.32",
+      "metric": "COP_heat",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "1.72",
+      "metric": "COP_heat",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2.17",
+      "metric": "COP_heat",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2.19",
+      "metric": "COP_heat",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2.23",
+      "metric": "COP_heat",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 12,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "1.31",
+      "metric": "COP_heat",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.26",
+      "metric": "COP_heat",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.64",
+      "metric": "COP_heat",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.28",
+      "metric": "COP_heat",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.14",
+      "metric": "COP_heat",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.43",
+      "metric": "COP_heat",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.13",
+      "metric": "COP_heat",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_heat",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 13,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "3.03",
+      "metric": "COP_cool",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2.89",
+      "metric": "COP_cool",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2.71",
+      "metric": "COP_cool",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "2.15",
+      "metric": "COP_cool",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.11",
+      "metric": "COP_cool",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_cool",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_cool",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_cool",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_cool",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "4.90",
+      "metric": "COP_cool",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "3.39",
+      "metric": "COP_cool",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "3.05",
+      "metric": "COP_cool",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 14,
+      "year": "Y1"
+    },
+    {
+      "lexeme": "4.53",
+      "metric": "COP_cool",
+      "month": "Jul",
+      "table": "Table6",
+      "tsv_column": 3,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "4.47",
+      "metric": "COP_cool",
+      "month": "Aug",
+      "table": "Table6",
+      "tsv_column": 4,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "4.49",
+      "metric": "COP_cool",
+      "month": "Sep",
+      "table": "Table6",
+      "tsv_column": 5,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "3.49",
+      "metric": "COP_cool",
+      "month": "Oct",
+      "table": "Table6",
+      "tsv_column": 6,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "3.93",
+      "metric": "COP_cool",
+      "month": "Nov",
+      "table": "Table6",
+      "tsv_column": 7,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "4.14",
+      "metric": "COP_cool",
+      "month": "Dec",
+      "table": "Table6",
+      "tsv_column": 8,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_cool",
+      "month": "Jan",
+      "table": "Table6",
+      "tsv_column": 9,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_cool",
+      "month": "Feb",
+      "table": "Table6",
+      "tsv_column": 10,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "0.00",
+      "metric": "COP_cool",
+      "month": "Mar",
+      "table": "Table6",
+      "tsv_column": 11,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "2.85",
+      "metric": "COP_cool",
+      "month": "Apr",
+      "table": "Table6",
+      "tsv_column": 12,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "3.76",
+      "metric": "COP_cool",
+      "month": "May",
+      "table": "Table6",
+      "tsv_column": 13,
+      "tsv_line": 15,
+      "year": "Y2"
+    },
+    {
+      "lexeme": "4.46",
+      "metric": "COP_cool",
+      "month": "Jun",
+      "table": "Table6",
+      "tsv_column": 14,
+      "tsv_line": 15,
+      "year": "Y2"
+    }
+  ],
+  "summary": {
+    "groups": 4,
+    "heating_boundary_cards": 24,
+    "monthly_mode_cards": 48,
+    "new_measurements": 0,
+    "positive_input_cards": 32,
+    "rounding_compatible_cards": 32,
+    "rounding_incompatible_cards": 0,
+    "source_cells": 168,
+    "source_facility_months": 24,
+    "undefined_zero_input_cards": 16,
+    "zero_output_positive_input_cards": 1
+  },
+  "version": "en04/reported-heatpump/1.0.0"
+}

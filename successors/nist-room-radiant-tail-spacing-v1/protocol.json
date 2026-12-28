@@ -1,0 +1,11 @@
+{
+  "study": "en04/nist-room-radiant-tail-spacing/1.0.0",
+  "parent_receipt_sha256": "ef1537cab6e57d82485aa00b99cb5c6c7d35a2cb2e761fa074eca2e79eea39e9",
+  "calendar": "year2/0",
+  "elapsed_spacings_h": [18, 19],
+  "hard_tail_axis": 1,
+  "mae_weight_pairs": [[1, 0], [0, 1], [1, 1], [3, 1], [1, 3], [2, 1], [1, 2], [4, 1], [5, 1], [5, 2], [7, 2], [9, 2], [7, 3], [8, 3], [9, 4], [6, 5]],
+  "bedroom_tail_weights_uK": [0, 10000, 50000, 250000, 1000000, 10000000],
+  "design": "Preserve the spacing successor's frozen errors, original reads and exact limits. Track the integer number of net living-room p95 exceedances removed as an exact resource in weighted interval scheduling. Among schedules that meet this exact count, maximize each registered nonnegative projection of the remaining three constraints. Save a joint witness when it meets all four requirements or a conditional maximum below its weighted target. Any intermediate result remains indeterminate.",
+  "scope": "Outcome-dependent successor for the two undecided integer gaps in Year 2 UTC alignment 0. Retain the 17 h feasible and 20 h excluded parent results as boundary evidence. Use the same archive and hindsight inputs."
+}

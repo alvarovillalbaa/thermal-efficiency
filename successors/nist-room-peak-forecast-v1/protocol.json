@@ -1,0 +1,18 @@
+{
+  "study": "en04/nist-room-peak-forecast/1.0.0",
+  "path_receipt_sha256": "8bb4723b2a4d56b919489215209df58e415b15ef205727f137415f592981d2c9",
+  "horizon_hours": 12,
+  "fixed_forecast_leads_hours": [1, 3, 6, 12],
+  "extra_delay_hours": 1,
+  "excursion_K": "1/2",
+  "daily_error_budget": "1/10",
+  "target": "Largest absolute change among the twelve future hourly room averages from the same stale observation, using the prior path-gate roster. Exactly half a kelvin counts as inside. Preserve the previously matched Year 1 and Year 2 target days and the full Year 2 target days.",
+  "scores": {
+    "endpoint": "Absolute 12-hour age-aware forecast change from the stale observation. Reuse frozen coefficients.",
+    "multi_lead": "Maximum absolute 1-, 3-, 6- and 12-hour age-aware forecast changes, using the same issue and the same stale room and driver observations for every lead. Reuse frozen coefficients.",
+    "direct_peak": "Fit peak absolute displacement by exact unconstrained affine least squares, separately per room, with the same available signed outdoor-room gradient, electric power and duct temperature difference. Fit only on the entire inherited complete 12-hour Year 1 training partition before calibration. Clip predictions below zero to zero. Coefficients are empirical ranking inputs."
+  },
+  "rule": "For each score, find the smallest score among actual path excursions on each Year 1 calibration target day across both rooms. Declare inside strictly below the order statistic at floor((n+1)/10), treating a day with no path excursion as infinite. Hold all thresholds fixed in Year 2.",
+  "primary": "Compare inside declarations, false declarations and days with at least one false declaration on the 132 previously admitted February–June Year 2 days. Judge a coverage improvement against the path-calibrated endpoint only if a score declares inside more often and keeps false path declarations on no more than 10 percent of admitted days. Report results for all scores and periods even if criterion fails.",
+  "limits": "Available input clocks and retrospective common-roster screening are inherited. Forecast fit precedes calibration; Year 2 dates, measurements and counts were available in prior studies. Overlapping hourly windows and operating periods of one house cannot establish a prospective probability, occupied comfort or control benefit."
+}

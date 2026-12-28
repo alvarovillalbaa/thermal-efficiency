@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "version": "en04/nist-room-transfer/1.0.0",
+  "source": "NIST NZERTF hourly archives, Years 1 and 2",
+  "freeze_sha256": "88939d72219e43876439d49a5ae90d6d56390677fc3c3a919584e2d43c03854d",
+  "study_sha256": "3caa5539cd4aa228ff5cf9e1431f595dab7d574aa1bea998a8d562cace44ca7e",
+  "files_sha256": {
+    "successors/nist-room-transfer-v1/acquisition.json": "87ee2fcb27d94a56ecc32b3e1edce51a33aba94a925dad0b9bafffb726975bb2",
+    "successors/nist-room-transfer-v1/freeze.json": "88939d72219e43876439d49a5ae90d6d56390677fc3c3a919584e2d43c03854d",
+    "successors/nist-room-transfer-v1/results/first-attempt.json": "305b9bf8cb5f288ad68ce14b6d8380dc8c079a880684747ef5ba07380f38a85a",
+    "successors/nist-room-transfer-v1/results/study.json": "3caa5539cd4aa228ff5cf9e1431f595dab7d574aa1bea998a8d562cace44ca7e",
+    "docs/results/2026/11-25/nist-room-transfer-findings.md": "8a482309e24f6f65281a990905497a2b7578e90fccf80b2c3e8bd08f359ba411"
+  },
+  "counts": {
+    "year1_joined_labels": 8761,
+    "year2_joined_labels": 8760,
+    "year2_channel_rows": {
+      "indoor": 8760,
+      "outdoor": 8760,
+      "hvac": 8760
+    },
+    "year1_matched_windows": 16980,
+    "year2_matched_windows": 33358,
+    "endpoint_scores": 604056,
+    "exact_year1_fit_arm_metrics_groups": 48
+  },
+  "checks": {
+    "independently_decoded_year2_channel_rows": 26280,
+    "documented_hourly_units_channels": 7,
+    "https_lengths_and_etag_md5_verified": 4,
+    "advertised_checksum_discrepancies_retained": 4,
+    "existing_year2_bodies_byte_identical_to_fresh_downloads": 2,
+    "capture_python": "3.12",
+    "replay_python": "3.11.16",
+    "byte_identical_offline_replay": true,
+    "socket_and_dns_probes_denied": 2,
+    "wrong_external_pin_rejected": true,
+    "transfer_unit_tests_per_python": 2,
+    "inherited_latency_tests": 5,
+    "owner_unit_tests": 22,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS",
+    "owner_baseline_read_only": {
+      "simulation_rows": 1296,
+      "verified_intervals": 31104,
+      "exact_trace_replay": true,
+      "feasibility_envelopes": 3
+    }
+  },
+  "scope": "Retrospective transfer of fixed forecast coefficients under assumed measurement ages across two configurations of one test dwelling. No Year 2 fitting, field latency calibration or different-house validation."
+}

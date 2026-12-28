@@ -1,0 +1,12 @@
+{
+  "study": "en04/nist-room-dual-feedback-delay/1.0.0",
+  "hour_budget_receipt_sha256": "e416694ad526f6f4150d55170cb28ed0b1b8d5666756e2b56441971b0ca7b5a4",
+  "maximum_added_delay_h": 24,
+  "date_cap": 2,
+  "per_day_slots": 2,
+  "allocations": ["shared_month", "per_day"],
+  "primary": "On the matched NIST Year 2 roles, evaluate the complete pair of added latency classes from 0 to 24 h. Vary false-alert delivery and correct-endpoint confirmation independently. Compare correct coverage and false declarations with a shared pool of four room-hours and a per-day allocation of two, retaining the two-false-date cap.",
+  "secondary": "Retain the three forecast scores, two frozen Year 1 cutoff families, and both endpoint and first-observed-breach feedback. Report the full correct-count ordering and ties across the delay pairs, along with false-count and severity results. Match both allocations on all inherited equal-delay checkpoints at 0, 6 and 24 hours.",
+  "clock": "All issue times, observed breach times and endpoints are integral UTC hours. Within each delay class, release comparisons to any issue hour are identical. Use representative endpoints 0, 1, through 24 for the singleton zero and the left-open, right-closed hour bands. Settle releases due at the issue hour before admission.",
+  "scope": "Deterministic replays on the same archived hourly temperature paths and frozen forecasts. Added delays are constant by outcome class in each replay. No telemetry latency distribution, new building, subhourly temperature, operating action or energy savings is measured."
+}

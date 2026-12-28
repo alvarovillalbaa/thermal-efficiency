@@ -1,0 +1,31 @@
+{
+  "study": "en04/nist-room-radiant/1.0.0",
+  "question": "Does the hourly radiant-sensor gradient improve room-air forecasts relative to no slow state and to the filtered-air proxy?",
+  "parent_receipt_sha256": "b5644ce9c11e69a5a608c7f3aaf9167dbd986a62ce746c9e3c6fab452287e5c3",
+  "dataset": "https://pages.nist.gov/netzero/data.html",
+  "registration": "Re-use the exposed parent room and HVAC tape, selected air-proxy retention and UTC training cut. The radiant columns and all comparisons are new. Freeze channels, screens, arms and scoring before any joined radiant fit.",
+  "radiant_columns": ["IndEnv_RadiantTempLR", "IndEnv_RadiantTempMBR"],
+  "room_order": ["living_room", "master_bedroom"],
+  "source_files": {
+    "year1": {
+      "indoor": ["successors/nist-room-drift-v1/raw/IndEnv-hour.csv", "c098f189b9926bec3ef50d2695504482959008d6a54639f29f0a792980e68c0e"],
+      "metadata": ["successors/nist-source-body-v1/raw/metadata-y1.csv", "9380ed87f1187813b405259beb267aa4abb23431d090b7f2b2baf75c3cb50aec"]
+    },
+    "year2": {
+      "indoor": ["successors/nist-room-transfer-v1/raw/IndEnv-hour.csv", "3143c0f470b12c94e71f628d72e4fad9f761e92f81f043737e0c920c09728a2e"],
+      "metadata": ["successors/nist-source-body-v1/raw/metadata-y2.csv", "d960162aa5120397da4f33180066815406ffa8808fbef40bcac3bdd74f89b631"]
+    }
+  },
+  "history_hours": 24,
+  "air_proxy_retention": "7/8",
+  "origin_radiant_label_before_issue_hours": 1,
+  "radiant_screen_degC": [10, 40],
+  "utc_months": [2, 3, 4, 5, 6],
+  "horizons_hours": [1, 6],
+  "admission": "Use the same paired parent hourly tape and warm-up. Join both radiant columns to the origin air measurement's publisher label, one hour before release. Drop an origin if either sensor is missing or out of screen; never impute. Require every parent hour through the target for longer scoring. Do not require or use later radiant readings. All arms share exactly the same fit and score dates.",
+  "fit": "Refit the base, air-proxy and measured-radiant cards on the same radiant-admitted Year 1 training origins. Each card fits one-hour increments by the parent's exact block least squares. An extra gradient is either filtered-air minus current air or radiant sensor minus current air. Nonnegative thermal weights sum to at most one per room. Retain exact active-face certificates.",
+  "arms": ["persistence", "base", "proxy_dynamic", "proxy_held", "radiant_held"],
+  "rollout": "Use issue air, proxy and radiant observations only. Hold weather and HVAC throughout. The dynamic air proxy is updated from modeled air after initialization. The held proxy is an equal-rollout comparator for the held radiant sensor. Fix all calibrated coefficients across both test years. Use the parent micro-degree rounding.",
+  "primary": "At one hour, require radiant_held to improve on both base and proxy_held in each room in each year. Report a failed primary by room and year. At six hours compare the held gradients, dynamic proxy, base and persistence. Report MAE, p95 absolute and signed bias. Report radiant-minus-base at absolute origin air-to-radiant gap at least 0.5 K as a descriptive subgroup.",
+  "limits": "Hourly dry-bulb within the radiant temperature sensor is a measured surrogate. No wall state, heat flow or gain change is identified. Forecasts use archived issue timing and hold drivers over longer windows. One test house, overlapping test origins, later years not used for fitting, no control or efficiency conclusion."
+}

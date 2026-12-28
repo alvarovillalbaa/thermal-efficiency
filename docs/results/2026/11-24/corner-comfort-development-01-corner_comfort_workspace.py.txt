@@ -1,0 +1,126 @@
+"""EN04 exact two-critical-plant reduction and continuous comfort proofs."""
+from datetime import datetime, timezone
+import importlib.util
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[4]
+HERE = Path(__file__).resolve().parent
+OWNER = ROOT/'thermal-efficiency'
+STAGE = OWNER/'successors/corner-comfort-v1'
+OUT = OWNER/'docs/results/2026/11-24'
+PRIOR = ROOT/'docs/results/2026/11-22/variable-damping-verification.json'
+PIN = '88e72766fbd41a5f4bafda545eb3305d1f259648daae7b16e6c212a49c5182d4'
+spec = importlib.util.spec_from_file_location('_corner_comfort_lifecycle', ROOT/'docs/results/2026/11-22/parameter_box_workspace.py')
+previous = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(previous)
+io, PY, command = previous.io, previous.PY, previous.command
+
+
+def start():
+    assert not STAGE.exists() and io.sha(PRIOR) == PIN
+    prior = io.load(PRIOR)
+    assert len(prior['files_sha256']) == 15699
+    for n, v in prior['files_sha256'].items():
+        assert io.sha(ROOT/n) == v, n
+    inventory = io.inventory()
+    assert inventory['consistent'] and len(inventory['repositories']) == 24
+    names = subprocess.check_output(['git', 'ls-files', '-z', '--cached', '--others', '--exclude-standard'], cwd=OWNER).decode().split('\0')
+    protected = {n: io.meta(OWNER/n) for n in sorted(set(names)) if n and (OWNER/n).is_file()}
+    storage = command([PY['python311'], Path.home()/'Library/Application Support/LocalStorageGuard/storage_guard.py', 'preflight', '--need-gib', '4'], ROOT)
+    io.write(HERE/'corner-comfort-start.json', {'recorded_at': datetime.now(timezone.utc).isoformat(),
+        'goal_status': 'active', 'current_goal_complete': False, 'previous_goal_turn_classification': 'PROGRESS',
+        'prior_receipt_path': str(PRIOR.relative_to(ROOT)), 'prior_receipt_sha256': PIN, 'prior_bindings_reopened': 15699,
+        'inventory': inventory, 'owner_protected_files': protected, 'storage': storage, 'maximum_new_evidence_bytes': 16777216,
+        'allowed_navigation_changes': ['README.md', 'research-workspace.json', 'thermal-efficiency/README.md'],
+        'question': 'Does exact all-future RC comfort over each constant C/H box reduce to its two lower-capacitance extreme-conductance plants,and which old unresolved roles do their continuous certificates resolve?',
+        'scope': 'All5832old box roles and324source cases remain. Reassess90old unresolved roles with114unique critical-point plants and180corner links. Preserve218old certificates,88mean and5436nominal refutations. Exact repeated48h tape,24h weather,initial bands and constant parameters;no controller retuning.',
+        'source_exposure': 'All old residual-frontier,finite-start and repeat outcomes exposed. Metadata-only enumeration found114point jobs before any new continuous plant solve. Exploratory registration,not independent confirmation,external preregistration or a novelty claim.',
+        'new_measurements': 0, 'new_empirical_source_bodies': 0, 'new_environments': 0, 'source_tree_copies': 0,
+        'physical_validation': False, 'storage_exception': False, 'new_branches_commits_pushes_PRs': False,
+        'operating_authority': 'none', 'recovered_laptop_data_inspected_or_merged': False})
+    print(json.dumps({'status': 'PASS', 'prior_bindings': 15699, 'protected_owner_files': len(protected), 'storage': storage['stdout']}))
+
+
+def development():
+    label = sys.argv[2]
+    checks = [command([py, '-B', '-m', 'unittest', 'discover', '-s', STAGE/'tests/unit']) for py in PY.values()]
+    ok = all(c['returncode'] == 0 for c in checks)
+    io.write(OUT/('corner-comfort-development-'+label+'.json'), {'status': 'PASS' if ok else 'FAIL', 'checks': checks,
+        'complete_new_matrix_executed': False, 'tier': 'T1 interval arithmetic and T2 authored RC comparison/filter controls'})
+    assert ok, checks
+    print(json.dumps({'status': 'PASS', 'development_only': True}))
+
+
+def freeze():
+    assert not (STAGE/'freeze.json').exists() and not (STAGE/'results').exists()
+    begin = io.load(HERE/'corner-comfort-start.json')
+    for n, v in begin['owner_protected_files'].items():
+        assert io.meta(OWNER/n) == v, n
+    io.write(STAGE/'source-binding.json', {'owner_files': {n: m['sha256'] for n, m in begin['owner_protected_files'].items() if n != 'README.md'}, 'scope': 'All source code,protocols,failures and first outcomes reused in place'})
+    files = sorted(p for p in STAGE.rglob('*') if p.is_file() and p.name != 'README.md')
+    assert not any('__pycache__' in p.parts for p in files)
+    io.write(STAGE/'freeze.json', {'version': 'en04/corner-comfort/1.0.0', 'recorded_at': datetime.now(timezone.utc).isoformat(),
+        'before_first_complete_matrix': True, 'source_outcomes_already_exposed': True, 'external_preregistration': False,
+        'files_sha256': {str(p.relative_to(STAGE)): io.sha(p) for p in files}})
+    io.write(OUT/'corner-comfort-frozen-snapshot.json', {'freeze_sha256': io.sha(STAGE/'freeze.json'), 'files': {str(p.relative_to(STAGE)): io.meta(p) for p in files+[STAGE/'freeze.json']}})
+    print(json.dumps({'status': 'PASS', 'frozen_files': len(files)+1, 'freeze_sha256': io.sha(STAGE/'freeze.json')}))
+
+
+def phases(label):
+    first = label == 'first'
+    checks = []
+    for filename in ['study.py', 'audit.py']:
+        args = [PY['python311' if first else label], '-B', STAGE/filename, 'capture' if first else 'replay', '--freeze-sha256', io.sha(STAGE/'freeze.json')]
+        if filename == 'audit.py' or not first:
+            args += ['--study-sha256', io.sha(STAGE/'results/study.json')]
+        if filename == 'audit.py' and not first:
+            args += ['--audit-sha256', io.sha(STAGE/'results/audit.json')]
+        checks.append(command(args))
+        if checks[-1]['returncode']:
+            break
+    ok = len(checks) == 2 and all(c['returncode'] == 0 for c in checks)
+    io.write(OUT/('corner-comfort-'+label+'.json'), {'status': 'PASS' if ok else 'FAIL', 'checks': checks})
+    assert ok, checks[-1]
+    print(json.dumps({'status': 'PASS', 'phase': label, 'study_sha256': io.sha(STAGE/'results/study.json'), 'audit_sha256': io.sha(STAGE/'results/audit.json')}))
+
+
+def native():
+    old = io.load(OWNER/'docs/results/2026/11-22/parameter-box-native.json')
+    checks = [command(c['command']) for c in old['checks']]
+    ok = all(c['returncode'] == 0 for c in checks)
+    io.write(OUT/'corner-comfort-native.json', {'status': 'PASS' if ok else 'FAIL', 'checks': checks,
+        'command_source': 'docs/results/2026/11-22/parameter-box-native.json', 'source_export_fresh_installation': 'NOT_EXECUTED_storage_guard_failed'})
+    assert ok, checks
+    print(json.dumps({'status': 'PASS', 'native_commands': len(checks)}))
+
+
+def supporting():
+    checks = []
+    for script, tail in [('analyze_corner_comfort.py', ['--check']), ('check_corner_comfort.py', ['negative']), ('check_corner_comfort.py', ['contracts'])]:
+        checks.append(command([PY['python312'], '-B', OWNER/'tools'/script, *tail]))
+        if checks[-1]['returncode']:
+            break
+    ok = len(checks) == 3 and all(c['returncode'] == 0 for c in checks)
+    io.write(OUT/'corner-comfort-supporting.json', {'status': 'PASS' if ok else 'FAIL', 'checks': checks})
+    assert ok, checks[-1]
+    print(json.dumps({'status': 'PASS', 'supporting_commands': len(checks)}))
+
+
+def readbacks():
+    checks, versions = [], {}
+    for label, py in PY.items():
+        versions[label] = command([py, '--version'])['stdout'].strip()
+        checks.append(command([py, '-B', OWNER/'tools/analyze_corner_comfort.py', '--check']))
+    checks.append(command([PY['python312'], '-B', OWNER/'tools/check_corner_comfort.py', 'contracts', '--check']))
+    ok = all(c['returncode'] == 0 for c in checks)
+    io.write(OUT/'corner-comfort-readbacks.json', {'status': 'PASS' if ok else 'FAIL', 'runtime_versions': versions, 'checks': checks})
+    assert ok, checks
+    print(json.dumps({'status': 'PASS', 'readback_commands': len(checks), 'runtime_versions': versions}))
+
+
+if __name__ == '__main__':
+    action = sys.argv[1]
+    phases(action) if action in ['first', 'python311', 'python312'] else globals()[action]()

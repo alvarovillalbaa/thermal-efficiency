@@ -1,0 +1,20 @@
+{
+  "study": "en04/nist-room-coupling/1.0.0",
+  "question": "Does a passive reciprocal inter-room exchange term improve one-hour forecasts in both rooms across both test years?",
+  "registration": "The data, per-room reference fits and operating history were previously explored. Freeze the joint fitting constraints, capacity ratios, roster, endpoints and audit before fitting or scoring any coupled models.",
+  "dataset": "https://pages.nist.gov/netzero/data.html",
+  "transfer_receipt_sha256": "1a364012cf474026667c13af962b3820c199d9325dfd768f25f940e1f86f543a",
+  "lead_hours": 1,
+  "preissue_history_hours": 2,
+  "extra_delay_hours": 0,
+  "matched_utc_months": [2, 3, 4, 5, 6],
+  "capacity_ratios_bedroom_to_living": ["1/2", "1", "2"],
+  "primary_capacity_ratio": "1",
+  "temperature_separation_threshold_K": "1",
+  "admission": "Use the intersection of the already registered per-room one-hour rosters for each period. Reconcile source clocks, units and screens with the archived results and use the latest released hourly average for both rooms and all drivers. Year 1 fit data end before the inherited test split. Year 2 is evaluation only. The origin label plus one hour is issue time. Calendar strata are at issue time. The target is the following room hourly average.",
+  "model": "Room increment is intercept plus a_i times outdoor-minus-room temperature, electrical power term, duct supply-minus-return term, and z/r_i times other-room-minus-room temperature, with r_living=1 and r_bedroom=capacity ratio. Fit both increments jointly by pooled squared error in kelvin. For passive models require z>=0, a_i>=0 and a_i+z/r_i<=1. The latter makes the unforced temperature update a convex combination. Use exact rational least squares with active-face optimality certificates.",
+  "comparators": "Use persistence and an independently refit zero-exchange model, with the same nuisance features and outdoor constraints. Retain a single unconstrained joint fit with signed z at the primary ratio as a diagnostic of the fitted direction of the association. It carries no passive interpretation.",
+  "primary": "Compare the passive equal-capacity fit with the zero-exchange fit. Success requires strictly lower pooled MAE in both rooms in February–June of both held-out years, using identical issues, and a strictly positive fitted exchange coefficient. If the optimum lies at zero or either year or room worsens, retain that outcome.",
+  "secondary": "For both evaluation years report all matched issues and the common-month set, with counts, MAE, bias, p95 and paired UTC day wins, losses and ties. Within common months report MAE at initial absolute room-temperature separation below and at or above 1 K. Retain all three capacity ratios and the unrestricted diagnostic with no Year 2 selection.",
+  "limits": "A one-hour discrete surrogate using closely related signals from one test house. Capacity ratios are authored scenarios. HVAC cycling, delivered heat, sensor placement, annual changes and unmeasured adjoining zones can induce associations. A coefficient is not an identified physical conductance, a response to an HVAC intervention, or validation on a second building."
+}

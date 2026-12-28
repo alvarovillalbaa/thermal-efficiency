@@ -1,0 +1,13 @@
+{
+  "study": "en04/nist-room-calendar-frontier/1.0.0",
+  "peak_receipt_sha256": "9cb4da7fab244ac272e1254f987a58b702ec34f89e7f68fdbbb804f08dd4c32b",
+  "families": ["global", "month", "month_room"],
+  "calibration_budget_rule": "Use the original strict rank minus one, floored at zero, on the 143 inherited calibration days.",
+  "diagnostic_budget_rule": "Floor 10 percent of the matched transfer days for the retrospective Year 2 comparison.",
+  "cohorts": ["calibration", "matched_transfer"],
+  "registration": "Registered after the prior three frozen-score study and before the new day-budget threshold calculations.",
+  "threshold_semantics": "The empty prefix abstains; otherwise declare inside at scores less than or equal to the largest admitted score in the fit cohort. Never split tied scores.",
+  "objective": "Maximize correct inside room-hour declarations subject to the number of dates with a false declaration. Break ties by fewer false declarations, fewer false dates, then lexicographically lower cutoffs.",
+  "primary": "Compare the fixed Year 1 thresholds in matched Year 2 against the old strict endpoint rule. Record whether correct inside declarations exceed the archived benchmark while false dates stay within the 10 percent observed-day budget. Retain the Year 2 fitted frontier as a diagnostic only.",
+  "scope": "Two rooms, same NIST house and dated hourly paths, no new forecast fitting, no simulated or measured control intervention, no prospective statistical guarantee."
+}

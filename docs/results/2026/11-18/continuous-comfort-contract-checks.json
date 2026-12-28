@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "native_FND01_envelopes": 26,
+  "native_linked_bundle": "PASS",
+  "new_artifacts": [
+    {
+      "path": "docs/results/2026/11-18/continuous-comfort-study.artifact.json",
+      "sha256": "da79c5ca70dd3cb9c4bdce84f8351b530c18997b3b5fcd02539afdf7d77d32d9"
+    },
+    {
+      "path": "docs/results/2026/11-18/continuous-comfort-independent.artifact.json",
+      "sha256": "b0592a72dcc3b64e7932a07bf2132c4a8ab563454a119abaf0ae3321bd47d825"
+    },
+    {
+      "path": "docs/results/2026/11-18/continuous-comfort-freeze.artifact.json",
+      "sha256": "2c3533b438a5b4bda573f69fd21c6bcc77c9e44f04c3a89b3b9184d450a96888"
+    },
+    {
+      "path": "docs/results/2026/11-18/continuous-comfort-source.artifact.json",
+      "sha256": "7d94920ff0b6236076945cbc2cc7363a69ae9fc3aa9a4ac7e781b163a15fbe65"
+    },
+    {
+      "path": "docs/results/2026/11-18/continuous-comfort-analysis.artifact.json",
+      "sha256": "8acfc1478480426e1cb70ea007a971006f70cbe9dbc1c4ede6f434a614a2ec6f"
+    },
+    {
+      "path": "docs/results/2026/11-18/continuous-comfort-table.artifact.json",
+      "sha256": "cefeb2c62716218c8e77f7698291d3fdf2466f2234042d5e12c480e50790d35e"
+    }
+  ],
+  "tamper_rejections": [
+    {
+      "case": "hash",
+      "rejected": true,
+      "codes": [
+        "payload.digest"
+      ]
+    },
+    {
+      "case": "escape",
+      "rejected": true,
+      "codes": [
+        "path.unauthorized"
+      ]
+    },
+    {
+      "case": "version",
+      "rejected": true,
+      "codes": [
+        "schema.const"
+      ]
+    }
+  ],
+  "legacy_contracts_CLI_not_invoked": "Its CLI overwrites original dated evidence;public validators used read-only instead.",
+  "no_install": true
+}

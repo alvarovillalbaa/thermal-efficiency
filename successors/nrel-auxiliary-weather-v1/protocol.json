@@ -1,0 +1,12 @@
+{
+  "study": "en04/nrel-auxiliary-weather/1.0.0",
+  "parent_receipt_sha256": "087a044e31b3c45089c0f993933823d9cd89e8a17f0d8ad3e400860ad6dce9f5",
+  "source": "Winkler and Ramaraj 2023, NREL/TP-5500-84745, Table 12 and section 5.4, DOI 10.2172/1973090",
+  "all_bins_F": ["le_0", "0_4", "4_8", "8_12", "12_16", "16_20", "20_24", "24_28", "28_32"],
+  "common_bins_F": ["8_12", "12_16", "16_20", "20_24", "24_28", "28_32"],
+  "rounding_models": ["as_printed", "tenths_for_all_aux_hours"],
+  "question": "How often do all-electric sites differ in auxiliary use after comparison at a common mix of outdoor temperatures, and can this comparison reverse the site-specific heating-time ordering?",
+  "primary": "Use Table 12's percentage of heating time with auxiliary heat excluding defrost. Compare the exact site-specific heating-time-weighted ratio on six common bins against the equal-bin mean and against arbitrary shared bin weights. Use observed rounding bands for total hours and percentages. For auxiliary hours use the displayed precision and repeat under a uniform tenth-hour display assumption. Retain all other source bins, and reserve the minimum necessary hours for their numeric cells when estimating common-bin exposure.",
+  "controls": "Cross-check two transcriptions of all 108 numeric or missing bin pairs. Keep zero percent distinct from an unspecified percentage. Prove the site-specific ratio bounds by finite fractional optimization and audit the witnesses and supporting multipliers in the original runtime inequalities. Validate all 55 all-electric comparisons and retain Site 3 as a separate dual-fuel diagnostic.",
+  "scope": "This comparison concerns the published runtime summary with a conflicting winter label in the narrative and caption, no winter pooling with Table 11, and no attribution of energy, heat or recovery to defrost. The hourly CSV requests did not provide bytes in this environment."
+}

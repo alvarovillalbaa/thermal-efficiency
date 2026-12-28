@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-17T04:22:34.496408+00:00",
+  "files": {
+    "README.md": "431a963ee407d54b7503827b4950ae0e4c24ba06853aba2fdaa14bc8bc2b5ce5",
+    "card.json": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+    "causal_zone.py": "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16",
+    "independent_check.py": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+    "matrix.json": "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+    "protocol.json": "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656",
+    "reference.md": "03475e1bcf984c779b12bf9f435d4eace85d03ce09597d5b6ba930a6952f4ea2",
+    "study.py": "e8084a4fee282a5d97674f5b770d192e118e285e78d6bade6fcacfe9bbfaa7fd",
+    "tests/test_causal_zone.py": "e5842ba9094287481f5cf652858b82603cfbd93830d80f98f5bc2941a7dad17f"
+  },
+  "first_study_absent_at_seal": true,
+  "physical_measurements": 0,
+  "registration": "Exploratory service-contract successor on reused invented schedules. Frozen before its first registered six-case solve; not blind independent empirical confirmation.",
+  "schema": "en04-causal-zone-freeze/1.0.0",
+  "study_id": "EN04-causal-zone-envelope-v1"
+}

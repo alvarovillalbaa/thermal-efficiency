@@ -1,0 +1,13 @@
+{
+  "schema_version": "en04-continuous-comfort-deviation/1.0.0",
+  "previous_version": "en04/continuous-comfort/1.0.0",
+  "previous_freeze_sha256": "0a9d46c3ba8ac564f92bc0a3f60aec06378507b06e45118310d89f4a0f6c47dc",
+  "previous_study_sha256": "1ee5b9f73d2241a49722096559ca7adc28a8b9d1285368ba5bb9624471b3862c",
+  "previous_integral_audit_sha256": "90f670213f516e7eea859e8784d477591f5b0250048f0343e56c15ca0fb33043",
+  "observed_failure": "Exact result readback found a source-endpoint-gap lower value5.2428266006414022778884402220277144407887039E-15 greater than its upper5.242826600641402277888440222E-15 in heating-r0-w1-actuator_delay-storage-rule.",
+  "cause": "abs(Decimal) applies the ambient default28-digit context and could round inward. The separate integration audit compared integrals and thermal balances but did not validate this metadata interval.",
+  "correction": "Use exact sign-bit copy_abs(),validate ordered gap and retain original primary integrator/reference unchanged.",
+  "physics_inputs_meshes_or_thresholds_changed": false,
+  "new_holdout": false,
+  "original_results_preserved": true
+}

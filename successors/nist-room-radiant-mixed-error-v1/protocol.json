@@ -1,0 +1,9 @@
+{
+  "study": "en04/nist-room-radiant-mixed-error/1.0.0",
+  "parent_receipt_sha256": "8f044222e0222057ec0e3cc8482e1c439fd8a25dfa91b9fb3a9b5aebb916ca3b",
+  "calendar": "year2/0",
+  "audit_literal_jitter_uK": [0, 1, 3, 5, 20, 40, 60, 77, 78],
+  "design": "Use the original four fixed request schedules, nominal hourly reference and source screening. At each accepted read add an integer room-constant bias plus a bounded, independently chosen integer input error. Retain driver fallback.",
+  "primary": "For every jitter radius from zero through one above the corresponding inherited independent-only limit, find the maximum centered integer room bias or certify failure at zero. Prove passing coverage and a concrete failure of the next bias.",
+  "scope": "Retrospective of the same 3232 issues. Neither schedule reoptimization nor prospective validation. Error radii are modeled input allowances in microkelvin after screening and quantization."
+}

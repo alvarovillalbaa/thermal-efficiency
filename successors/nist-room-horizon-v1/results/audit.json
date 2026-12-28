@@ -1,0 +1,1 @@
+{"checked_direct_optima":16,"checked_endpoints":238952,"closed_form_recurrence":true,"counts":{"horizons":4,"joined_hours":8761,"rooms":2,"scored_endpoints":238952,"test_windows":34136,"training_windows":34048},"freeze_sha256":"551b033cfa298da46bdca0a529cbf004b0d8132aef91764a3c95397812dcccd7","status":"PASS"}

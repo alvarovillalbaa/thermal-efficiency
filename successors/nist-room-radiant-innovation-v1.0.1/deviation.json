@@ -1,0 +1,10 @@
+{
+  "predecessor": "en04/nist-room-radiant-innovation/1.0.0",
+  "successor": "en04/nist-room-radiant-innovation/1.0.1",
+  "retained_failed_freeze_sha256": "32168ab1505c0c6dc21fa473270f25dd4d505aeb099a54dd122ca71896f1c1c0",
+  "retained_first_attempt_sha256": "d9c81dc3d6118f32c4bb2268ebdf71426581af0a717148fdedcec01c9bc9ad34",
+  "reason": "Both metrics need the same set of rooms. Materialize it before computing the separate maxima.",
+  "scientific_change": false,
+  "calibration_or_test_output_exposed_in_predecessor": false,
+  "regression_check": "Supply a one-pass sequence with different maxima for MAE and p95."
+}

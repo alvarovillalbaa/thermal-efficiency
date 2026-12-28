@@ -1,0 +1,8 @@
+{
+  "status": "FAILED_BEFORE_FIRST_NUMERICAL_OUTCOME",
+  "study": "en04/nist-room-variable-feedback/1.0.0",
+  "freeze_sha256": "7eedbf39d62f585966d241f108364a11c5db46d5005f3a0d828df186fb224ad7",
+  "first_attempt_sha256": "a0d69470af46082970be3cdb17d9d2563000d94fd0cef4238f05a9af45173b6d",
+  "error": "ValueError: registered monthly state budget",
+  "explanation": "The forward assignment of future receipt indices exceeded 250000 cached monthly states. The exclusive first-attempt marker remains and no scientific result was written."
+}

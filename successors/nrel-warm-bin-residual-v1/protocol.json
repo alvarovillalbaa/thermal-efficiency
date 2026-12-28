@@ -1,0 +1,19 @@
+{
+  "study": "en04/nrel-warm-bin-residual/1.0.0",
+  "parent_verification_sha256": "cf9390c1b0121a109a800c966af375b5f89bb194cb3aa92337342359e09c4ae2",
+  "report_sha256": "f7510152d7f8597e38ccdccf86a58f410d8fb6a8012ede8116b1ffc5186c3ff5",
+  "pdf_page_one_based": 67,
+  "plot_object_ids": [[2,408],[8,410]],
+  "site_roster": [2,8],
+  "temperature_bin_edges_f": [-5,0,5,10,15,20,25,30,35,40,45,50,55,60],
+  "axis_top_hours": 1000,
+  "axis_scan_columns": [140,500],
+  "axis_minimum_dark_pixels": 270,
+  "axis_dark_threshold": 40,
+  "aux_heat_rgb": [[214,39,40],[255,127,14]],
+  "aux_colour_tolerance": 12,
+  "centre_column_radius": 1,
+  "axis_span_allowance_pixels": 1,
+  "bar_span_allowance_pixels": [1,2,3],
+  "reference_allowance_pixels": 2
+}

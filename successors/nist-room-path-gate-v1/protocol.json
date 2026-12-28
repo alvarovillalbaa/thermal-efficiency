@@ -1,0 +1,13 @@
+{
+  "study": "en04/nist-room-path-gate/1.0.0",
+  "day_band_receipt_sha256": "19b51901e6d3027d8fc1983dde907b26bd279839fef29dee66eb46048d90e474",
+  "previous_gate_receipt_sha256": "73d0a2e35b936b825bdc16a6db4fc9e8ca7045523fcf45fca60c8d094f2284fc",
+  "forecast": "Retain the parent 12-hour age-aware forecast, the modeled one-extra-hour delay for both room and drivers, and the complete UTC target days from the day-band result. Keep February–June Year 1 calibration, February–June matched Year 2 transfer, and full Year 2 transfer. The target day's label is the finish of the last forecast hour, including forecasts issued on the previous day.",
+  "truth": "For each room at each issue, use the same stale room average as the predictor. Classify an endpoint excursion when the 12th forecast hour's room average is more than 0.5 K from that value. Classify a path excursion when any of the 12 future hourly averages is more than 0.5 K away. Preserve exact equality as inside, and retain the first exceedance hour.",
+  "score": "Absolute forecast change from the stale room average at 12 hours. Compare two Year 1 calibrations of the same fixed forecast and score, using endpoint truth and path truth. Apply the prior shared strict threshold rule with a 1/10 daily error budget across both rooms. For both fixed cutoffs, report false declarations using both truth definitions.",
+  "primary": "On matched Year 2 days, quantify intermediate excursions missed by endpoint labels across all eligible roles and among declarations from the endpoint-trained cutoff. Compare the number of declarations and path errors with the path-trained cutoff. Include daily and room counts and the full Year 2 period separately. No Year 2 values set any cutoff.",
+  "verification": "Reconcile inherited 12-hour admission, forecast metrics and per-day maxima. Independently decode the two pinned indoor CSVs and check the stale reading and every future room average by literal timestamp. Recompute day truth, strict calibration rank and decision counts.",
+  "horizon_hours": 12,
+  "excursion_K": "1/2",
+  "daily_error_budget": "1/10"
+}

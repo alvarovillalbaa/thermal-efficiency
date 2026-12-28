@@ -1,0 +1,34 @@
+{
+  "all_current_main_source_pins_match": true,
+  "checks_attempted": 7,
+  "checks_failed": 1,
+  "checks_passed": 6,
+  "corrected_or_suppressed_native_check": false,
+  "failed_check_index": 2,
+  "frozen_sources_or_first_outcomes_modified": false,
+  "historical_pilot_exact_replay": "NOT_VERIFIED_current_source_differs_from_pilot_freeze",
+  "mismatches_preexisted_this_turn": true,
+  "native_receipt_sha256": "c4c5b92b55c6dc48232f24e195cc3ea0ab58c73758e9f73f2ee306a4a88135be",
+  "no_historical_pilot_success_claim": true,
+  "pilot_source_mismatches": [
+    {
+      "current_and_start_sha256": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805",
+      "main_expected_sha256": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805",
+      "path": "src/thermal_efficiency/__init__.py",
+      "pilot_expected_sha256": "f4806a3bcf4f4d7b08d31c5f17f3539f3bbf4fb8c0c541f5a07ab7a823586db7"
+    },
+    {
+      "current_and_start_sha256": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43",
+      "main_expected_sha256": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43",
+      "path": "src/thermal_efficiency/model.py",
+      "pilot_expected_sha256": "9e94ae5761a1047fe9d6acd9a4b2b0438020b4a7a4bd1c15a8b0796436ff28c7"
+    },
+    {
+      "current_and_start_sha256": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20",
+      "main_expected_sha256": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20",
+      "path": "src/thermal_efficiency/surrogate.py",
+      "pilot_expected_sha256": "46f98c3ef878ac4b013ee176b00858da9f58203f7a832152499aecb1cadce61d"
+    }
+  ],
+  "status": "CHECKS_COMPLETE_WITH_HISTORICAL_PILOT_SOURCE_MISMATCH"
+}

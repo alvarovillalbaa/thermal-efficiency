@@ -1,0 +1,17 @@
+{
+  "version": "en04/nist-room-timing-attribution/1.0.0",
+  "question": "Which changes in weather timing, HVAC timing and frozen coefficients account for the different timely-input forecast errors across the two NIST test years, and how much of the shift is associated with a changed power-regime mix?",
+  "registration": "The original transfer result and NIST archive were already inspected. Freeze the factorial swaps, cohort, group thresholds and exact decomposition before scoring any mixed-timing prediction.",
+  "transfer_receipt_sha256": "1a364012cf474026667c13af962b3820c199d9325dfd768f25f940e1f86f543a",
+  "horizons_hours": [1, 12],
+  "room_and_delayed_driver_age_extra_hours": 1,
+  "matched_utc_issue_months": [2, 3, 4, 5, 6],
+  "minimum_overlap_issues_per_year": 24,
+  "hvac_power_threshold_kW": "1/5",
+  "cohort": "Preserve all admitted windows and source dispositions for the two frozen forecast horizons from nist-room-transfer-v1. Match the archived UTC issue months and the full test periods, as well as both original fits and room-observation age. Preserve the received-versus-advertised Year 2 archive identity discrepancy.",
+  "factorial": "Use all eight combinations of delayed versus latest available outdoor gradient, delayed versus latest available HVAC electric power and supply-minus-return temperature, and the previously fitted delayed-driver versus timely-driver coefficient card. Room state and endpoint stay fixed. Compare exact absolute errors with the archived original arms. The order of bits is outdoor weather, HVAC, fitted card.",
+  "attribution": "For each factor average the marginal change in MAE across all permutations of the three changes. Report signed contributions to original timely-minus-delayed MAE in each year and their cross-year difference. Audit the averaged changes using all six orders independently.",
+  "power_mix": "Classify each available delayed-to-latest HVAC power transition as low/low, low/high, high/low or high/high, with low at or below 0.2 kW as in the source. Group by common UTC issue month and transition, and also by transition only. On cells with at least 24 issues in each year split the cross-year change in weighted paired MAE difference into a frequency term and a within-cell term using symmetric two-year averages. Use whole-cohort frequency denominators and keep the net contribution and sample counts of all lower-support cells.",
+  "primary": "At one hour in both rooms, explain the matched-month change in timely-minus-delayed MAE from Year 1 to Year 2 using the two exact decompositions. Treat signs and agreement across stratification resolutions as descriptive. Preserve the twelve-hour and complete annual-block results as secondary comparisons.",
+  "limits": "Archived reanalysis of two configurations of one test dwelling with virtual occupancy. Swapped coefficient cards and inputs are diagnostic model contrasts. HVAC electrical power and duct temperature difference are indirect signals, and the grouping does not identify heat delivery or a causal regime effect. Field latency, different homes, thermal interventions and service assurance remain open."
+}

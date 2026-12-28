@@ -1,0 +1,15 @@
+{
+  "owner_files": {
+    "AGENTS.md": "5b90547c1c593930014924ddcc3100e52ee0667ff25438b023e1b1becccba5f1",
+    "docs/references/model.md": "2f8b79dbd8ddf331192c7cf0a87f36573d4d167405563dd1aa69249b8a5eb469",
+    "docs/results/2026/11-19/weather-phase-findings.md": "945eead51ee8b7f24565a71e59a6975fc6c0fd66fa2147b44e6d04df571d0581",
+    "docs/sources/EN-04-thermal-efficiency.md": "a6ea7c80460fba3b3e73044c802eb5bfaa6a5db1a8ed66ed9e73e5e1b4924a96",
+    "successors/compressor-cycle-v1/inputs.json": "894512a05890dd5587cf78f19d1de5097a8edb744651880a9c76ae02a331a852",
+    "successors/compressor-cycle-v1/results/study.json": "028673262187ee7bffd1c998d79051f0cb2a1e1db5ba7defc06cac5d4302d26a",
+    "successors/weather-phase-v1/freeze.json": "df0e94591c610be0e4979ee5872ca90af31880ecbb9a334feeaecbd9bce0ce58",
+    "successors/weather-phase-v1/kernel.py": "0173c9b9f9a1a35934f97870c1533ddf0026c4b2f30a4d63b1293f149c791ff7",
+    "successors/weather-phase-v1/protocol.json": "daf356b59cc112beca5355f6bee994f5aded2f856c977e72c54fb94878cffe23",
+    "successors/weather-phase-v1/results/study.json": "6e74d8af38dd3b23be73e4916cfb96de821d19c7e5582056e658506201532b2c"
+  },
+  "scope": "Same authored C,H,heat,mean air,comfort,duties and Lmin cycles. New independent initial temperature bands and48h horizon. No measured plant,electricity or downstream admission."
+}

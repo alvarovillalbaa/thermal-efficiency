@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "version": "en04/nist-room-residual-update/1.0.0",
+  "inherited_transfer_receipt_sha256": "1a364012cf474026667c13af962b3820c199d9325dfd768f25f940e1f86f543a",
+  "files_sha256": {
+    "successors/nist-room-residual-update-v1/freeze.json": "7df25c509dc7812a5c4c3ec398f05b86c71c3de3236a144eb8db8f10091dfff1",
+    "successors/nist-room-residual-update-v1/results/first-attempt.json": "8d3900a7ca7aa19717808d3eb175a2eb81ca24c0c887821da3f7ffbc455666e3",
+    "successors/nist-room-residual-update-v1/results/selection.json": "1d73e32cb4fe1980e7f0678f3bfa3632ce5607c90f449a4ffdfd67088396f8f8",
+    "successors/nist-room-residual-update-v1/results/study.json": "1e05799b18954be1e47d8e7a9083324c9d1b6ee0dd2288df77b18e2a1cffbc76",
+    "docs/results/2026/11-25/nist-room-residual-update-findings.md": "b595cf5ff4bc5aa2953199dee4e4753f72109609fcac343ed5948b2d0ecedda8"
+  },
+  "primary": {
+    "both_rooms_improved": true,
+    "lead_hours": 1,
+    "feedback_lag_hours": 1,
+    "matched_utc_months": [2, 3, 4, 5, 6],
+    "issues_per_room": 3358,
+    "timely_delta_MAE_K": {
+      "living_room": "-18830739/3358000000",
+      "master_bedroom": "-7114619/1679000000"
+    }
+  },
+  "checks": {
+    "year1_issue_roles": 16980,
+    "year2_issue_roles": 33358,
+    "inherited_base_score_partitions_reconciled_before_quantization": 32,
+    "year1_selection_persisted_before_year2_scoring": true,
+    "independent_year1_candidate_score_blocks": 72,
+    "independent_year2_score_blocks": 232,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "byte_identical_replay_in_existing_checkout": true,
+    "socket_creation_and_dns_probes_denied": 2,
+    "wrong_pin_and_duplicate_capture_refused": true,
+    "successor_unit_tests_per_python": 5,
+    "owner_unit_tests": 22,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS",
+    "owner_baseline_read_only": {
+      "simulation_rows": 1296,
+      "verified_intervals": 31104,
+      "exact_trace_replay": true,
+      "feasibility_envelopes": 3
+    }
+  },
+  "scope": "Retrospective bias correction on frozen hourly room forecasts from two years of one NIST test dwelling. Feedback lags and input availability are modeled. The inherited archive identity discrepancies and retrospective inclusion screens are retained. Measured arrival times, independent houses, control effects and energy effects remain open."
+}

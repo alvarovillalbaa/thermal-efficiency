@@ -1,0 +1,19 @@
+{
+  "version": "en04/nist-room-horizon/1.0.0",
+  "question": "Do measured origin HVAC inputs improve longer room forecasts, and does direct training on each horizon prevent the errors of reusing a one-hour model?",
+  "registration": "Use the exposed Year 1 measurements and accepted one-hour fits. Freeze the room streams, horizons, matched comparisons and direct-fit rules before scoring the longer forecasts.",
+  "parent_files_sha256": {
+    "freeze.json": "9d6e066be2bdd1e86a86238575e1b099f000a015b0faafe7299f3c0c12fcdbb0",
+    "results/study.json": "c9d4a669d7f706a13d26e2022a17e7b1bb5af702cb0868b0b01d9aba04f68b2b",
+    "results/audit.json": "7444fa8b1dab641f2d492807eec7954a6539dad479930c189047b34fb0238265"
+  },
+  "parent_owner_receipt_sha256": "980ae0eb5655625cf882fe2bc560e90e07375e03b20e1da459a8770c446998a2",
+  "horizons_hours": [1, 3, 6, 12],
+  "primary_hours": [6, 12],
+  "models": ["persistence", "recursive_hold_gradient", "recursive_hold_hvac", "direct_gradient", "direct_hvac", "recursive_measured_gradient", "recursive_measured_hvac"],
+  "admission": "At every origin with a later source label, check the absolute UTC horizon. Require the entire candidate window to lie within the inherited train or test partition and every hourly edge to pass the earlier room and measurement checks. Record all split and support refusals in the admission tape. Compare all arms on the same cohort within a given room and horizon.",
+  "recursion": "Use the earlier fitted gradient and combined HVAC cards. Advance predicted temperature without reading later observed indoor temperature. In hold mode repeat the outdoor temperature, power and duct difference from the origin throughout. In measured-driver mode substitute each later recorded exogenous origin's outdoor temperature, power and duct difference. This uses unavailable future driver observations as a retrospective diagnostic.",
+  "direct": "Fit an intercept and the same origin features to the observed increment at the specified horizon, using only complete training windows. Fit by exact least squares with outdoor gradient slope in [0,1]. No target-period re-fitting. Check all one-hour fit and score identities against the earlier evidence.",
+  "metrics": "Score the endpoint once per admitted window. Report MAE, maximum absolute and signed mean error, and paired comparisons versus persistence. Record pooled errors and retrospective all-low, all-high and threshold-crossing categories using every retained power label in the window. Primary horizons compare direct HVAC with persistence, direct gradient and hold-input recursive HVAC in both rooms.",
+  "limits": "This is a single-dwelling, overlapping-window archive test. Whole windows have common recorded support, so horizon counts can differ. No later indoor measurement resets the forecast. The measured-driver diagnostic supplies future HVAC observations from the original controls and does not identify an intervention. No comfort or equipment-efficiency guarantee."
+}

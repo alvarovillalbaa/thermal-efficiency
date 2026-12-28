@@ -1,0 +1,18 @@
+{
+  "study": "en04/nist-room-variable-feedback/1.0.0",
+  "dual_delay_receipt_sha256": "1dcff5f3761f78341dd1dd7619a3699c0181df348e3b32d72275f493f83dcb3a",
+  "score": "direct_peak",
+  "cutoffs": "separate_month_room",
+  "feedback": "first_breach",
+  "maximum_states_per_month": 250000,
+  "delay_classes_h": {
+    "immediate_control": {"breach": [0, 0], "confirmation": [0, 0]},
+    "positive_alerts_immediate_confirmations": {"breach": [1, 24], "confirmation": [0, 0]},
+    "positive_alerts_variable_confirmations": {"breach": [1, 24], "confirmation": [0, 24]},
+    "all_variable": {"breach": [0, 24], "confirmation": [0, 24]}
+  },
+  "primary": "Compute the exact extrema of daily minus shared correct declarations and false declarations when each qualifying call has its own feedback delay. Compare on the same latent tape, using the same delivery time whenever both policies issue the same forecast. Retain the four attaining tapes per month.",
+  "clock": "Hour classes are singleton zero and bands from the previous hour exclusive through the stated endpoint inclusive. Only which issue sees a receipt matters. Drop hypothetical distinctions between receipts that become observable at the same issue. Process all receipts due by an issue before making its decision.",
+  "controls": "Use the inherited four false room-hour and two false-date limits. Reconstruct the frozen eligibility roster. Check that the ranges include all inherited constant-delay outcomes in each registered domain, with exact parity for immediate delivery. Verify all admitted risk stays reserved until settlement.",
+  "scope": "One deterministic replay on the matched NIST Year 2 paths and frozen Year 1 cutoffs. The same monthly target-date partition and temperature path labels are retained. The delay sets represent clock sensitivity without a probability model."
+}

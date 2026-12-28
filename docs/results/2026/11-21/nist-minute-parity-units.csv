@@ -1,0 +1,21 @@
+channel,hourly_aggregation,hourly_unit,literal_units_agree,minute_aggregation,minute_unit,physical_unit_identified,year
+HVAC_HVACDewpointReturnAir,Average,degrees C,True,Average,degrees C,False,Y1
+HVAC_HVACDewpointSupplyAir,Average,degrees C,True,Average,degrees C,False,Y1
+HVAC_HVACTempReturnAir,Average,degrees C,True,Average,degrees C,False,Y1
+HVAC_HVACTempSupplyAir,Average,degrees C,True,Average,degrees C,False,Y1
+HVAC_HeatPumpIndoorUnitPower,Average,W,True,Average,W,False,Y1
+HVAC_HeatPumpOutdoorUnitPower,Average,W,True,Average,W,False,Y1
+HVAC_DehumidifierAirflow,Average,ft3/min,True,Average,ft3/min,False,Y1
+HVAC_DehumidifierExitAirTemp,Average,degrees F,True,Average,degrees F,False,Y1
+HVAC_DehumidifierInletAirTemp,Average,degrees F,True,Average,degrees F,False,Y1
+HVAC_DehumidifierPower,Average,W,True,Average,W,False,Y1
+HVAC_HVACTempReturnAir,Average,degrees C,True,Average,degrees C,False,Y2
+HVAC_HVACDewpointReturnAir,Average,degrees C,True,Average,degrees C,False,Y2
+HVAC_HVACTempSupplyAir,Average,degrees C,True,Average,degrees C,False,Y2
+HVAC_HVACDewpointSupplyAir,Average,degrees C,True,Average,degrees C,False,Y2
+HVAC_HeatPumpIndoorUnitPower,Average,W,True,Average,W,False,Y2
+HVAC_HeatPumpOutdoorUnitPower,Average,W,True,Average,W,False,Y2
+HVAC_DehumidifierPower,Average,W,True,Average,W,False,Y2
+HVAC_DehumidifierInletAirTemp,Average,degrees F,True,Average,degrees F,False,Y2
+HVAC_DehumidifierExitAirTemp,Average,degrees F,True,Average,degrees F,False,Y2
+HVAC_DehumidifierAirflow,Average,ft3/min,True,Average,ft3/min,False,Y2

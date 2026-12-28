@@ -1,0 +1,18 @@
+{
+  "version": "en04/nist-room-transfer/1.0.0",
+  "question": "How well do the frozen Year 1 room forecasts and observation-age adjustments transfer to the same NIST test house in Year 2?",
+  "registration": "Source acquisition, header, units and integrity review preceded freezing. Freeze before joined Year 2 cohort selection or numerical scoring.",
+  "latency_owner_receipt_sha256": "217efa8f140cf6f99f3e575611a3393d5f526bc354704da4479a623e0ff82aa9",
+  "publisher_index_sha256": "8b261dd12b4d011a9d7bd568034e4f5e9db48ad82126fee08c3058c5d7705232",
+  "horizons_hours": [1, 12],
+  "extra_delay_hours": [0, 1, 2],
+  "year2_start": "2015-02-01T00:00:00-05:00",
+  "year2_end": "2016-02-01T00:00:00-05:00",
+  "comparison_utc_months": [2, 3, 4, 5, 6],
+  "source_policy": "Freeze the actual archived HTTPS bodies by SHA-256. Require exact HTTP Content-Length and ETag MD5 parity, and match the index's advertised SHA-256 and MD5 to the recorded S3 custom metadata. The advertised digests and sizes are distinct from actual object digests and sizes. Reuse the exact existing Year 2 HVAC and metadata bytes only after a fresh body agrees.",
+  "admission": "Reuse Year 1 screens, UTC join, independent source decoder and common two-hour lookback with the inherited start-label availability convention. Apply the identical screens to Year 2. Future edges and timestamps are used only for common roster selection and target scoring. Include windows entirely in the inherited Year 1 test partition or the Year 2 test year. Compare the five same-calendar UTC issue months pooled and separately for seasonal context. Keep each complete annual test partition as a secondary result.",
+  "models": "Reuse the frozen Year 1 persistence, nominal direct fit, exact-age refit with delayed drivers, and exact-age refit with on-time drivers without changing any coefficient or input origin. Require exact historical Year 1 score and issue-roster parity. No Year 2 fit, interpolation, or model selection.",
+  "primary": "At one-hour lead and one extra room delay hour, report age-aware and timely-driver MAE against matched stale persistence and against each other. Report both rooms and both years on the five common months. Define a reproducible timing benefit as lower MAE for timely drivers than for delayed drivers in both rooms in each year's pooled five months. Retain both signs independently.",
+  "secondary": "Retain the no-extra-delay and two-extra-delay scenarios and twelve-hour lead. Report sample counts, bias, 95th percentile absolute error, maximum absolute error and UTC-day paired wins/losses with equal weights per issue when estimating each day. No independent-sample inference on overlapping windows.",
+  "limits": "Transfer across two configurations of one virtual-occupancy house. Calendar months align seasonal coverage approximately without matching weather, samples or operations. Missing or screened period exclusions condition the results. The timing assumption is inherited from selected Year 1 aggregate checks. No observed transport latency, causal HVAC effect, or transfer to a different dwelling is established."
+}

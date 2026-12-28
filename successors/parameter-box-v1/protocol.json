@@ -1,0 +1,27 @@
+{
+  "version":"en04/parameter-box/1.0.0",
+  "question":"Which closed constant capacitance/conductance uncertainty boxes preserve all-future comfort under the unchanged repeated tape, and which have nominal or periodic-mean counterexamples?",
+  "registration":"Before the first complete parameter-box matrix. All old heat-radius,finite-start and repetition outcomes exposed. Exploratory local registration,not independent confirmation,external preregistration or a novelty claim.",
+  "cohort":{"source_cases":324,"source_schedules":27,"source_weather_roles":108,"nominal_failures":302,"closed_frontiers":22,"parameter_box_roles":5832},
+  "box_shapes":[
+    {"id":"capacitance_only","capacitance_fraction":"1","conductance_fraction":"0"},
+    {"id":"conductance_only","capacitance_fraction":"0","conductance_fraction":"1"},
+    {"id":"joint","capacitance_fraction":"1","conductance_fraction":"1"}
+  ],
+  "relative_radii":["0","1/10000","1/1000","1/100","1/10","1/4"],
+  "model":"For each source case retain the same repeated48h u(t),24h outdoor sinusoid with one unknown fixed phase,and original independent initial band. Actual constant C1=C0*rC,H1=H0*rH have rC in[1-c,1+c],rH in[1-h,1+h],0<=c,h<1. Only the one-zone parameters vary;useful delivered heat F=g+Q*u is held fixed,not a retuned physical heat-pump map or feedback command.",
+  "residual":"Represent the actual equation through the nominal plant using R(T,t)=H0*(rH/rC-1)*(Tout-T)+(1/rC-1)*F(t). In the comfort band let M=max|Tout-T| and Fmax=max|g|,|g+Q|. Then |R|<=[(c+h)*H0*M+c*Fmax]/(1-c)=Deff throughout the whole closed parameter box.",
+  "closed_frontier":"Reuse the accepted arbitrary net-heat lower D>=0. The closed sufficient frontier is c*(Fmax+H0*M+D)+h*H0*M<=D. To justify equality without assuming comfort,replace T inside R by its projection onto the comfort interval. This globally bounded residual defines a globally Lipschitz auxiliary scalar equation. The old all-input D certificate places its solution inside comfort,where projection is identity;uniqueness then identifies it with the actual plant. Clipping is a proof extension,not a new controller or altered heater tape.",
+  "sufficient_radii":"For each of22nominally admitted cases report exact rational sufficient radii D/(Fmax+H0*M+D) for capacitance alone,D/(H0*M) for conductance alone,and D/(Fmax+2*H0*M+D) for the common radius,within c,h<1. These are boundaries of the sufficient residual test,not maximal actual or calibrated parameter tolerances.",
+  "mean_obstruction":"The actual positive constant RC plant has a unique48h periodic limiting response. Its mean is air+Fmean/H1,independent of C1 and weather phase. If either allowed H endpoint has mean strictly outside closed comfort,it refutes the universal parameter box. Store C1=C0 and that H1 as a legal member and the strict mean margin. Eventual finite violation exists but no phase,first time or concrete point trajectory is identified.",
+  "tape_accounting":"Primary exact cycle/remainder on-time and independent alternating-hold summation must match all27accepted on_hours and hold counts. Compute Fmean from the actual truncated48h tape,not ideal duty. Preserve all302old nominal failures via the admissible nominal C,H member;do not turn empty feasible sets into admitted zero radii.",
+  "audit":"No primary kernel,source or study import. Reconstruct all27tapes/324case joins,22frontiers and5832classifications. Four-corner convexity in rH and reciprocal rC independently rebuilds the full-box residual,with direct mean identities. Metadata counts,strict I/O,parent data,Fraction and the written proof are shared. Parent continuous covers are accepted pinned premises,not re-executed new cover audits;no formal or independent human proof review.",
+  "units":{"temperature":"degC","temperature_difference":"K","capacitance":"kWh/K","conductance":"kW/K","net_heat":"kW","time":"h","relative_parameter_half_width":"1","frontier_coefficient":"kW"},
+  "limits":[
+    "Authored positive one-zone plant,held useful-heat tape,weather and initial bands;no measured capacitance/conductance uncertainty,physical calibration or empirical validation.",
+    "Constant unknown parameters only. No time-varying thermal capacitance,additional stored-energy derivative,humidity/infiltration/defrost,changed heat output,COP,electrical savings,feedback or downstream offer validity.",
+    "Closed sufficient residual frontier and legal-member mean obstructions are distinct. Cases outside the sufficient region without a strict obstruction remain unresolved,not physically impossible. Numeric parent heat-radius bounds are not statistical uncertainty.",
+    "All302nominal violations,22nominal certificates,commanded repeat-dwell labels,first failures and empirical HOLDs remain. No exact maximal actual parameter tolerance,finite mean-violation time,physical commissioning,native/consumer admission,hardware,operating authority,publication,installation,source-tree copy or recovered-laptop merge. Fresh export/install remain storage-gated."
+  ],
+  "failure_policy":"Exclusive first attempts and results. Preserve all5832roles and unresolveds. Frozen scientific changes require a successor and deviation record."
+}

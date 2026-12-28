@@ -1,0 +1,11 @@
+{
+  "study": "en04/nist-room-month-guard/1.0.0",
+  "parent_freeze_sha256": "2c00b6327350d13d6bd8f875ee068d4e026b44f6170db64f1e28cad5aa740519",
+  "parent_study_sha256": "a4936b68eaea60a57955c1a19b6ad381ae6b604e0ce02e9b5c7ff1123ac1c837",
+  "parent_audit_sha256": "0c1078636b09d7577f256205a85a8657be66dc6ee5e7a43e1c1f0e20adc5e1f0",
+  "per_month_error_budget": "1/10",
+  "registration": "Follow-up after observing concentration in the pooled frontier, before selecting the monthly-capped cutoffs.",
+  "primary": "For every frozen score, optimize month-room thresholds under separate integer day budgets for each Year 1 month. Reuse thresholds without change in Year 2 and test that every target month stays within its own integer budget and that correct declarations exceed the prior endpoint control.",
+  "secondary": "Rescore the previously chosen pooled month-room rule by month. Compute the local Year 2 optimum under the same observed-month constraint as a label-informed diagnostic.",
+  "scope": "Same forecast and retrospective hourly rosters. No stronger probability interpretation or new holdout."
+}

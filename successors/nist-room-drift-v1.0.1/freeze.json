@@ -1,0 +1,11 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "8241e44bf1b2cacfd31dcee68053af34766af203bb0c3f437d502e9af11fa04b",
+    "deviation.md": "9a9db0574d1634a25d9e9f3791275d77160bc41561141d081e569d81e1480ff9",
+    "protocol.json": "3d15818f92749f82a832f37de1e0e3060eaa4f31d073e73e8c515b33dd81cc5b",
+    "run.py": "dd10f704938ac91c2a39a3a004f7698fefddfa4fb444b649423ec1f0ef11f5df"
+  },
+  "recorded_at": "2026-11-25T04:16:38.477114+00:00",
+  "version": "en04/nist-room-drift/1.0.1"
+}

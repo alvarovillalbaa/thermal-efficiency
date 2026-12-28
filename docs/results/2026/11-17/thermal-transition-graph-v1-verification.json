@@ -1,0 +1,223 @@
+{
+  "coordinated_registration": {
+    "path": "docs/results/2026/11-17/joint-thermal-coordinated-registration.json",
+    "sha256": "19a9861b1eddf21c858375028690759d92d84d4cd371d1be8015ef5e1520e0dc"
+  },
+  "downstream_evidence_references": {
+    "EN03_context": {
+      "error_conditions": 0,
+      "executed_dispatch_slots": 1536,
+      "finite_graph_infeasible_rows": 4,
+      "full_service_rows": 8,
+      "processed_rows": 12,
+      "scheduled_dispatch_slots": 2304,
+      "scheduled_rows": 12
+    },
+    "EN03_first_study": {
+      "path": "energy-orchestration/successors/joint-thermal-dispatch-v1/results/study.json",
+      "sha256": "280171031213d53cccff2e4e8bb1c01d8835dfd614dbc66628a7e89d5917edd5"
+    },
+    "EN03_replay_record": {
+      "path": "energy-orchestration/successors/joint-thermal-dispatch-v1/results/replay-verification.json",
+      "sha256": "fed650ff1ecf505d29007714c1ec8ab7738f9ae5bd031c70991e6fbb235f4172"
+    },
+    "independent_EN05_admission": {
+      "path": "demand-flexibility/successors/thermal-transition-admission-v1/results/admission.json",
+      "sha256": "934e7d074f9fa29bf32d0ba1d9c728e27f7173fbbc0d9050e04d964f1fd71ec2"
+    },
+    "independent_EN05_owner_receipt": {
+      "path": "demand-flexibility/docs/results/2026/11-17/thermal-transition-admission-v1.md",
+      "sha256": "39ef6ec1cc011d162c3fa30512e71559d24416e7151bb496ee8ade74c825e50d"
+    },
+    "independent_capture_check": {
+      "path": "energy-orchestration/docs/results/2026/11-17/joint-thermal-dispatch-v1-capture-independent-check.json",
+      "scalar_comparisons": 92468,
+      "sha256": "4d66fb7e71a5a68948586c621d9cd9c1fc839436ade6c73bedf7eefd1c112cac",
+      "status": "PASS_CAPTURE_ACCOUNTING"
+    },
+    "independent_capture_receipt": {
+      "path": "energy-orchestration/docs/results/2026/11-17/joint-thermal-capture-v1-verification.json",
+      "sha256": "0f56118934a14c1dea9cdd5c1edddf790d1f7938d491a98a34e43c4f558a4b43"
+    },
+    "three_project_FND01_chain": {
+      "path": "energy-orchestration/docs/results/2026/11-17/joint-thermal-interchange-verification.json",
+      "scope": "Format,declaredsemantics,payloadbytes,project/parentchain; no provenance authentication or physical validity grant.",
+      "sha256": "361e041c02258fd54eef183f3972c925e7e1756aad4d497c3291b7474e9b0bfb"
+    }
+  },
+  "first_capture": {
+    "artifact_id": "55112308ae712a716b0df721d27514686345af9f4b9a9c40661fad1164732c5e",
+    "bytes": 6730904,
+    "canonical_sha256": "b4d0c29998c16406e0b0e5c71add9b5b97c34d1f17d7b62e0633609540ef5340",
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:successors/thermal-transition-graph-v1 EXISTING_PYTHON -B successors/thermal-transition-graph-v1/thermal_graph.py --out successors/thermal-transition-graph-v1/results/graph.json",
+    "command_log": {
+      "path": "thermal-efficiency/successors/thermal-transition-graph-v1/results/first-capture.json",
+      "sha256": "292e1d4ac481227219b95aa668aa0f84c8050bc18a10fed71947811e9ebdc067"
+    },
+    "failed_main_attempts": 0,
+    "path": "thermal-efficiency/successors/thermal-transition-graph-v1/results/graph.json",
+    "python": "3.12.14",
+    "returncode": 0,
+    "sha256": "94513b28df5b9dff68ee2d7b9350a93165fe3636e9c65777dab0d6061fb32d9f",
+    "sidecar": {
+      "path": "thermal-efficiency/successors/thermal-transition-graph-v1/results/graph.json.artifact.json",
+      "sha256": "0df0e55299f7811375c04c177f6e4d4fc2ac796646c51740b86286a80829cc11"
+    },
+    "source_or_protocol_tuning_after_capture": false,
+    "stderr": "",
+    "writer_retries": 0
+  },
+  "local_date": "2026-11-17",
+  "matrix": {
+    "attempts": 7056,
+    "per_case": [
+      {
+        "attempts": 2352,
+        "hours": 48,
+        "refused_attempts": 556,
+        "scenario_id": "heating-mild",
+        "valid_local_edges": 1796
+      },
+      {
+        "attempts": 2352,
+        "hours": 48,
+        "refused_attempts": 204,
+        "scenario_id": "heating-cold",
+        "valid_local_edges": 2148
+      },
+      {
+        "attempts": 2352,
+        "hours": 48,
+        "refused_attempts": 900,
+        "scenario_id": "heating-warm",
+        "valid_local_edges": 1452
+      }
+    ],
+    "refused_attempts": 1660,
+    "registered_cases": 3,
+    "registered_hours": 144,
+    "retention": "All49ordered source/target pairs in every hour, including invalid actions and diagnostic values. Refusal-code counts overlap when one invalid edge has several consequences.",
+    "valid_local_edges": 5396
+  },
+  "overarching_goal": "Active; this bounded computational exchange is progress, not completion of every research specification.",
+  "owner": "EN-04",
+  "path_requirements": {
+    "complete_electrical_delivery_required": true,
+    "hours": 48,
+    "initial_state": 0,
+    "initial_zone_temperature_c": 20.0,
+    "scope": "Only complete contiguous valid-edge paths; no reset or temperature lattice. Thermal service remains conditional on full site-bus delivery in every quarter-hour.",
+    "terminal_state": 0,
+    "terminal_zone_temperature_c": 20.0,
+    "thermal_terminal_tolerance_kwh": 1e-06,
+    "zone_terminal_tolerance_kwh": 1e-06
+  },
+  "preservation": {
+    "frozen_stage_README_and_development_evidence": "Preserved as pre-freeze snapshots. This dated receipt supplies current status without rewriting sealed documents.",
+    "original_failed_surrogate_and_negative_fixed_offer_outcomes": "Preserved; not relabeled, repaired or used as a controller model.",
+    "original_source_bindings": "7/7 exact after capture",
+    "original_study_reexecution": "Not repeated; prior verification remains source-bound by unchanged original and retained-v1 files.",
+    "prior_owner_receipt": {
+      "path": "thermal-efficiency/docs/results/2026/11-16/thermal-response-exchange-v1-verification.json",
+      "sha256": "7945e3a8d4ca27b26ec1846c3807b063d33cd167272852bfa90bebc731eebe76"
+    },
+    "prior_v1_freeze": {
+      "path": "thermal-efficiency/successors/thermal-response-exchange-v1/freeze.json",
+      "sha256": "51af7a5af3dd1f2b1621875c361e3f773d6bfa1d0b8e3f1daf884a7a3afc04ee"
+    },
+    "prior_v1_producer": {
+      "path": "thermal-efficiency/successors/thermal-response-exchange-v1/results/producer.json",
+      "sha256": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0"
+    },
+    "prior_v1_sidecar": {
+      "path": "thermal-efficiency/successors/thermal-response-exchange-v1/results/producer.json.artifact.json",
+      "sha256": "dd717601e207543e13a0086817daf4248ac85bac9e1eafa2f33fa7dc09541e28"
+    },
+    "prior_v1_source_freeze": "3/3 exact"
+  },
+  "proof_limits": [
+    "Three reused deterministic invented forcing worlds for one physical asset; zero new measured observations or independent confirmatory units.",
+    "A valid local edge is not a complete service path. Only48contiguous valid edges with matched0kWh thermal stock,20C zone endpoints and full quarter-hour electricity delivery support conditional modeled service.",
+    "The model omits temperature flexibility, commitment/minimum-up-time, defrost, ventilation/humidity, measured COP/store losses and forecast error. No physical device, deployment or operating authority is established.",
+    "Finite-lattice optimality/infeasibility belongs to downstream declared action spaces; it is not a continuous-plant feasibility claim. Imported energy, total equipment electricity, event peak, rebound and cost remain distinct quantities.",
+    "Source and artifact hashes bind local files and declared lineage, not physical provenance, storage-owner authenticity, Python bytecode/import state or data rights.",
+    "Only referencePython3.12 EN04 regeneration/replay is claimed. Downstream3.11 replay does not establish cross-interpreter upstream generation.",
+    "No source copy/export, fresh installation, dependencies, external providers, commits or publication occurred in this phase."
+  ],
+  "protocol_canonical_sha256": "8c00f75dd7fb6b3ebd74ce55e19ca22a0b93370b358c98d71c5dfbe176d9119c",
+  "question": "Which original-plant hourly thermal-store transitions preserve exactly the same20C useful service for joint thermal/site-battery dispatch?",
+  "recorded_at_local": "2026-11-17T01:08:46.175296+01:00",
+  "recorded_at_utc": "2026-11-17T00:08:46.175296Z",
+  "remaining_science_gap": "Measured plant/COP/store-loss validation and robustness under genuinely uncertain forecasts remain unresolved.",
+  "schema_version": "en04-thermal-transition-graph-verification/1.0.0",
+  "scope": "Original-plant finite local transitions at fixed20C useful service; not site dispatch, empirical equipment validation or whole-portfolio completion.",
+  "source_binding": {
+    "implementation_sha256": "123bfb16d25d5a0bba9068183d55c1fc127a300f14e5cc47a5d97d141a3f2761",
+    "original": {
+      "scripts/study.py": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2",
+      "src/thermal_efficiency/__init__.py": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805",
+      "src/thermal_efficiency/__main__.py": "241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946",
+      "src/thermal_efficiency/envelope.py": "476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a",
+      "src/thermal_efficiency/fixtures.py": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20",
+      "src/thermal_efficiency/model.py": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43",
+      "src/thermal_efficiency/surrogate.py": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20"
+    },
+    "original_freeze_sha256": "9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2",
+    "v1_artifact_id": "cfb6a801e05575cb5aceb9f312eb6ae15b0f030134b574def0ff931c0d27d3dc",
+    "v1_exchange_file_sha256": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0",
+    "v1_protocol_sha256": "85281c1e36f9b42d22776be94ffae9abee9396781345ed53a3c2e3dfd05d2b7b"
+  },
+  "source_freeze": {
+    "all_sealed_files_exact_after_downstream_capture": true,
+    "path": "thermal-efficiency/successors/thermal-transition-graph-v1/freeze.json",
+    "registration": "Local exploratory source/protocol/interface seal after exposed T2 development checks and same-team independent numerical/source review, before the first registered7056edge graph. No committed preregistration, new independent world or physical observation.",
+    "sealed_file_count": 6,
+    "sealed_files": {
+      "README.md": "a67276d7564175e1b35833e9f22617ad820454b0e84539f2c7cd961371a178bf",
+      "development-checks.json": "e202b8956e182c152eb519aa5bcac2a1e6898945e06988caf59f934531c15220",
+      "examples/one-hour-development.json": "03e0991e8eb1b1d9643268631c261ea21131f0a255419af989441b08019ac10b",
+      "protocol.json": "e34d774394ea45edc7f7deb6c968e134ef586ca9978a4cd7d6174d63fa54ab6b",
+      "tests/test_graph.py": "e396824534fd44a466ed01a53dd707198f8e03062a0217f462064bc4f97d886e",
+      "thermal_graph.py": "123bfb16d25d5a0bba9068183d55c1fc127a300f14e5cc47a5d97d141a3f2761"
+    },
+    "sha256": "266296d52c47ccf8af3cfc2396d8082508048b2d56033d19925a98810d3bf54e"
+  },
+  "status": "PASS_REGISTERED_GRAPH_REPLAY_AND_CONDITIONAL_MODEL_EXCHANGE",
+  "units": {
+    "electrical_energy": "kWh",
+    "flow": "kg/s",
+    "power": "kW",
+    "temperature": "degC",
+    "thermal_energy": "kWh_th",
+    "time": "UTC"
+  },
+  "verification": {
+    "EN04_generator_cross_interpreter_claim": false,
+    "FND01_artifact_format_semantics_payload_integrity": "PASS; errors[]",
+    "FND01_schema_sha256": {
+      "artifact.schema.json": "529222f78c2e1d3d7ad97aac744f76381a9936810ad8e61789c09ee7b9e12986",
+      "common.schema.json": "b075858254a8a19207b18a48d5c6879a8b779a39eaf5aa52d0c550dd7005985b"
+    },
+    "complete_science_JSON_bytes_replay": "PASS on Python3.12.14",
+    "dependencies": {
+      "jsonschema": "4.24.0",
+      "referencing": "0.30.2"
+    },
+    "development_checkpoint": {
+      "path": "thermal-efficiency/successors/thermal-transition-graph-v1/development-checks.json",
+      "sha256": "e202b8956e182c152eb519aa5bcac2a1e6898945e06988caf59f934531c15220"
+    },
+    "environment": "Existing compatible interpreter used read-only with bytecode writes disabled; no install, fresh environment or source export.",
+    "focused_development_tests": {
+      "methods": 9,
+      "result": "PASS before freeze",
+      "reuse_boundary": "Sealed test and computational bytes remain exact; tests were not rerun after first capture."
+    },
+    "replay_and_FND_record": {
+      "path": "thermal-efficiency/successors/thermal-transition-graph-v1/results/replay-format-verification.json",
+      "sha256": "41a29f9558274aaea13154d587d3172829add7320b0903027d0e28a51d4ac1d1"
+    },
+    "source_review": "Root equations/operation-order and complete-denominator review passed before coordinated seal; EN05 data-only reconstruction independently checked the analytic fixture and registered graph.",
+    "validator_sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be"
+  }
+}

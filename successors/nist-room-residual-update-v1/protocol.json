@@ -1,0 +1,21 @@
+{
+  "version": "en04/nist-room-residual-update/1.0.0",
+  "question": "Can a correction based only on released temperature residuals improve the frozen Year 1 room forecasts in NIST Year 2?",
+  "transfer_receipt_sha256": "1a364012cf474026667c13af962b3820c199d9325dfd768f25f940e1f86f543a",
+  "horizons_hours": [1, 12],
+  "room_delay_hours": 1,
+  "target_feedback_release_hours": [1, 4],
+  "matched_utc_months": [2, 3, 4, 5, 6],
+  "forecast_arms": ["age_aware", "timely_drivers"],
+  "low_power_threshold_kW": "1/5",
+  "correction_limit_microK": 250000,
+  "pooled_median_minimum": 8,
+  "regime_median_minimum": 12,
+  "candidate_methods": ["latest24", "median24", "median168", "regime168"],
+  "candidate_gains": ["1/2", "1"],
+  "cohort": "Reconcile all admitted room, lead and year windows and the unmodified forecast metrics with the transferred forecasts. Keep the one-hour-old room observation, weather and HVAC timing, actual Year 2 source identities, and every existing gap disposition. Forecast feedback buffers reset at the start of each year. Use only released feedback from previously issued test rows in the same year.",
+  "feedback": "A prior forecast residual becomes usable at its target end plus the modeled feedback-release lag. A 24 or 168 hour window includes release at issue and excludes the earlier boundary. Classify electrical power at the donor and current issue using only the native driver time of that arm. The same-regime median falls back to the pooled 168-hour median. Insufficient pooled support gives zero adjustment. The latest correction uses the last released error within 24 hours, if one exists. Quantize base errors to integer microkelvin by ties-to-even, clip the estimated bias at ±0.25 K before applying the gain and round the resulting correction to integer microkelvin. Subtract the correction from the original forecast. The learning signal is the unchanged base forecast residual.",
+  "selector": "On February-June issue rows of Year 1, use one-hour feedback-release lag and minimize MAE separately by room, lead and base arm. Include zero correction and every method and gain. Break a tie by uncorrected first, then by the declared method and gain order. Freeze the selected methods before scoring Year 2. Retain all Year 1 candidate MAEs, Year 2 monthly and full-period results, paired day counts, and base and corrected bias. Rerun the same selections at four-hour feedback release, with no reselection.",
+  "primary": "At one-hour forecast lead and one-hour feedback-release lag, require lower Year 2 February-June MAE from the chosen timely-driver correction in both rooms. Report changes for both base arms and longer lead, exact ties when the selected policy is uncorrected, and stress sensitivity as separate metrics. No independent-sample inference on overlapping windows.",
+  "limits": "Same virtual-occupancy test house and two archived operating years. Feedback latency is modeled. Median residuals are statistical bias corrections, not thermal parameter estimates, sensor calibration, outage proof or authorization for temperature control or energy savings."
+}

@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "d79135d7474772faa07da59428416c204cdb5b3459f55a4d86c9a1454c4fd3d6",
+    "audit.py": "bdb7524cdeab993a58ebeef61f2901a258cc45368b3995bfc1058bf10c96c0fc",
+    "protocol.json": "0e954e19839cca53584c89644a29a783b90eeebaaaef6cc756178b7aa0d0be05",
+    "record.py": "b77d5c4ccaea4c70ba56e9bcb001480f707c3c7343cc57eeddfc50502a0e1013",
+    "reference.md": "d1969c76ef26c9718ba0a92e2a43dffb41bcd4e4f4eba2f1976db285cef33c2a",
+    "run.py": "e07cd9d83d713ea16f1b5980c53ac96bf6cf9333bf128b8d63502a0cbf798bc4",
+    "source-binding.json": "14ac521e05b71c42b8d6438a1e15da7b5c54c9bc7012fc21486652c92913dd2f",
+    "study.py": "56d5e4ca1f96bb8269c45b1bf94b60cd3cea0fd5bc585740f229f94a8fae98bd",
+    "tests/unit/test_varying_parameters.py": "6083336d886035ae060fe40a57975cefc3e7248893687ef9fdcb0647f25c17aa"
+  },
+  "parent_outcomes_already_exposed": true,
+  "recorded_at": "2026-11-24T20:14:49.616478+00:00",
+  "version": "en04/varying-parameters/1.0.0"
+}

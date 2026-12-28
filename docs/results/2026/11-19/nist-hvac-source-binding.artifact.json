@@ -1,0 +1,33 @@
+{
+  "artifact_id": "EN-04:reported-heatpump:1.0.0:source-binding",
+  "artifact_type": "ReportedHeatPumpAccounting",
+  "evidence_class": "derived",
+  "limitations": [
+    "Before first complete automated matrix, after source exposure and informal arithmetic; no external preregistration or untouched holdout.",
+    "Independent nonnegative closed half-last-digit boxes,0.05kWh and0.005COP. Positive nominal input only for monthly ratio comparisons; zero-input0/0 remains undefined. Aggregate boxes include all12 printed cells. These are conditional representation boxes,not instrument error,coverage or confidence bounds.",
+    "R is a subterm of heating E;Q includes resistance heat. Q/(E-R) is an asymmetric-boundary diagnostic. (Q-R)/(E-R) additionally assumes unity electrical-to-heat bookkeeping. Neither is compressor-only COP or a physical intervention.",
+    "Normalized transcription of168 selected printed cells,24 facility-month records,one facility,two exposed test periods. One source assessor;independent human review pending. No original publisher-body bytes or hourly data.",
+    "Reported subsystem values are not prorated for missing dates. Mode boundary excludes some HVAC/whole-building loads;no complete-year SPF,native model calibration,causal cross-year savings or physical validation. Rights review pending."
+  ],
+  "payload_path": "successors/reported-heatpump-v1/source-binding.json",
+  "payload_schema": "en04/reported-heatpump/source-binding/1.0.0",
+  "payload_sha256": "b09125e030ae5b9ea214a94461d0528c2b85768a9a5c439ccf68afbfceabf34d",
+  "producer_version": "sha256:30d11943638ff990b7aa6ad3dd6d1690eb14b0bc5adb00c94e1e78aaecf21233",
+  "project_id": "EN-04",
+  "provenance": {
+    "created_at": "2026-11-19T15:47:28.279747+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:30d11943638ff990b7aa6ad3dd6d1690eb14b0bc5adb00c94e1e78aaecf21233",
+    "source_refs": [
+      "https://doi.org/10.1115/1.4037815",
+      "urn:sha256:30d11943638ff990b7aa6ad3dd6d1690eb14b0bc5adb00c94e1e78aaecf21233"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "electrical_energy": "kWh",
+    "energy_ratio": "1",
+    "resistance_electrical_energy": "kWh",
+    "thermal_energy": "kWh"
+  }
+}

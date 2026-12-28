@@ -1,0 +1,53 @@
+{
+  "capture_gate": "Do not execute the full graph until root confirms all three computational stage freezes exist. Downstream raw-input seals are written exclusively after upstream artifacts exist.",
+  "documentation_status": "README and development-checks are sealed pre-freeze snapshots. New outcomes/status will be recorded in new17dated canonical owner evidence without changing these bytes.",
+  "files": {
+    "README.md": "a67276d7564175e1b35833e9f22617ad820454b0e84539f2c7cd961371a178bf",
+    "development-checks.json": "e202b8956e182c152eb519aa5bcac2a1e6898945e06988caf59f934531c15220",
+    "examples/one-hour-development.json": "03e0991e8eb1b1d9643268631c261ea21131f0a255419af989441b08019ac10b",
+    "protocol.json": "e34d774394ea45edc7f7deb6c968e134ef586ca9978a4cd7d6174d63fa54ab6b",
+    "tests/test_graph.py": "e396824534fd44a466ed01a53dd707198f8e03062a0217f462064bc4f97d886e",
+    "thermal_graph.py": "123bfb16d25d5a0bba9068183d55c1fc127a300f14e5cc47a5d97d141a3f2761"
+  },
+  "frozen_at_local": "2026-11-17T00:44:07.899345+01:00",
+  "frozen_at_utc": "2026-11-16T23:44:07.899345Z",
+  "local_date": "2026-11-17",
+  "local_timezone": "Europe/Madrid",
+  "owner": "EN-04",
+  "registered_protocol_canonical_sha256": "8c00f75dd7fb6b3ebd74ce55e19ca22a0b93370b358c98d71c5dfbe176d9119c",
+  "registration": "Local exploratory source/protocol/interface seal after exposed T2 development checks and same-team independent numerical/source review, before the first registered7056edge graph. No committed preregistration, new independent world or physical observation.",
+  "related_reviewed_stage_files": {
+    "EN-03": {
+      "energy-orchestration/successors/joint-thermal-dispatch-v1/optimizer.py": "567a325d9f558781795fa1d33488adad2b4d5d7f6d2702e8a63b65aca7923e7a",
+      "energy-orchestration/successors/joint-thermal-dispatch-v1/protocol.json": "fdca0c8d758a03232a447f77bc41e2b52b31064454b36c100a40ed39c79a208c",
+      "energy-orchestration/successors/joint-thermal-dispatch-v1/study.py": "87159aa0b0aeab782e458b72c58a61aac94e11619183297b1a9d51c636bba060"
+    },
+    "EN-04": {
+      "thermal-efficiency/successors/thermal-transition-graph-v1/thermal_graph.py": "123bfb16d25d5a0bba9068183d55c1fc127a300f14e5cc47a5d97d141a3f2761"
+    },
+    "EN-05": {
+      "demand-flexibility/successors/thermal-transition-admission-v1/protocol.json": "282412b4c4ceca40430cc2344d2203db61f12932f88900a280524336963c5721",
+      "demand-flexibility/successors/thermal-transition-admission-v1/source-contract.json": "679c9238eab78a15a5fdb78516a5c9ed7b476d6a85729023325e890fdaf898bd",
+      "demand-flexibility/successors/thermal-transition-admission-v1/thermal_admission.py": "d0ea1162202ad25c0fd1dcce74d99b1e1edddac36c70e75bdffc0519483972fd"
+    }
+  },
+  "source_binding": {
+    "implementation_sha256": "123bfb16d25d5a0bba9068183d55c1fc127a300f14e5cc47a5d97d141a3f2761",
+    "original": {
+      "scripts/study.py": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2",
+      "src/thermal_efficiency/__init__.py": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805",
+      "src/thermal_efficiency/__main__.py": "241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946",
+      "src/thermal_efficiency/envelope.py": "476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a",
+      "src/thermal_efficiency/fixtures.py": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20",
+      "src/thermal_efficiency/model.py": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43",
+      "src/thermal_efficiency/surrogate.py": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20"
+    },
+    "original_freeze_sha256": "9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2",
+    "v1_artifact_id": "cfb6a801e05575cb5aceb9f312eb6ae15b0f030134b574def0ff931c0d27d3dc",
+    "v1_exchange_file_sha256": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0",
+    "v1_protocol_sha256": "85281c1e36f9b42d22776be94ffae9abee9396781345ed53a3c2e3dfd05d2b7b"
+  },
+  "source_export": "Not performed; no source files copied and prior capacity gate remains separate.",
+  "study_stopping": "All3registered48hour cases and all49statepair attempts per hour:7056attempts retained, including every invalid edge; no outcome-driven v1 tuning.",
+  "version": "thermal-transition-graph-v1/1.0.0"
+}

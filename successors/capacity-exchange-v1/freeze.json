@@ -1,0 +1,23 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "ee9bb5d28d11037fa42a0e7f371a512516b0785d1b01aa67dfb6575010d477e6",
+    "exchange_source.py": "f1b1370299e5264a46187df7dfaeac999209a0018291c4eb0957e24abf366fe8",
+    "margins.py": "6274c2152063bb486d2efd04db117c9afff40ee997c4e52708edc3da16ae05e2",
+    "protocol.json": "0fc42ab7dc33ca28886fc4017e644a202a28aee64ab011087555f6db412d59ec",
+    "run.py": "fc4325fa03e5fe32513619ea7d32d9ed3f8356ed65831b998c15463d10a7067c",
+    "tests/test_exchange.py": "ac2b03c3bf7633058b1fe0ee6c85387845d15bc13fb54ec73b6683a0bf0a9f49"
+  },
+  "recorded_at": "2026-11-25T02:20:36.846198+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/joint-thermal-boundary-v1/freeze.json": "2de823b6ef49e1901c53b11ead4183957c9845a5b19ae20fab72bc6adac15285",
+    "successors/joint-thermal-boundary-v1/protocol.json": "6a4dec1a007ec298056937ef44353d1f80ea9b2b92afcc5aadc148c4d2641e11",
+    "successors/joint-thermal-boundary-v1/results/refinement.json": "9e21b86ae2eef6372c2bc47f934e2556340b7e7431561875abd148f18614387f",
+    "successors/joint-thermal-disturbance-v1/freeze.json": "e3bd45e8ea48b668c009ea739b0d5db824f5110d8216f309a157822ca6f8a2ca",
+    "successors/joint-thermal-disturbance-v1/protocol.json": "021e37862938e79b8b1ecbe96d058717a3488798911edf0d9b305ca04db9adce",
+    "successors/joint-thermal-disturbance-v1/results/audit.json": "4d543bdcd4f3cbedd560447c5f438455dd5c8044f6ffdde0377b7132cb0be300",
+    "successors/joint-thermal-disturbance-v1/results/study.json": "f9213e2da6ba0a64a73a8fc268c34b05e2325e36cb7af104aa32bf6dda1caac4"
+  },
+  "version": "en04/capacity-exchange/1.0.0"
+}

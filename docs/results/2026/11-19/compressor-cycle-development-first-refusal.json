@@ -1,0 +1,12 @@
+{
+  "status": "FAIL",
+  "phase": "prefreeze development controls only",
+  "command": "/opt/homebrew/bin/python3.11 -B -m unittest discover -s successors/compressor-cycle-v1/tests",
+  "returncode": 1,
+  "tests_executed": 0,
+  "error": "setUpClass: ValueError unsupported exponential argument",
+  "reason": "The separate T2test fixture used C=4,H=0.3,so its128hbracket required an exponential argument9.6outside the declared[0,6]arithmetic support. No scientific matrix was frozen or captured.",
+  "correction": "Use C=8for that development fixture,bringing its argument to4.8. Keep the scientific C=5,H=0.2inputs,the[0,6]guard and the128hbracket unchanged.",
+  "scientific_inputs_or_limits_changed": false,
+  "matrix_outcomes_observed": false
+}

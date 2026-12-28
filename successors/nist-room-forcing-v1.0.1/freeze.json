@@ -1,0 +1,11 @@
+{
+  "before_first_integer_calculation": true,
+  "files_sha256": {
+    "README.md": "209cb66302d080c576659a3589fd581a259c5296016bf2cd22769b7b2ee36159",
+    "integer_paths.py": "ecf30e90013fc5071307335022ea1f9d9934dea41959b05aa30f740ee249961a",
+    "protocol.json": "e35211606ad891c2d65c03e29b76123f843e855043293c1afb43bb747b2b869a",
+    "run_lifted.py": "ffcec337f215215cd28781e011773c3fe2ff86a4f0ef4c7234949b967681e42f",
+    "tests/test_integer_paths.py": "82f7538cdcdb8962e4480d34ced5b51e48882fc9924bdd07e5159cb2fb50642e"
+  },
+  "version": "en04/nist-room-forcing/1.0.1"
+}

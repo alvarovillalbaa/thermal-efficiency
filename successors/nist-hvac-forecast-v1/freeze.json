@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "99cb7137e5bb321b822e034be1843303a0962926addd805731b7dba06f54e6e4",
+    "independent.py": "9da6b7e2349fed33bfa1b0c1b00c45f952a6115533a7d769f675dbb3e5a7e3c3",
+    "protocol.json": "f92c5613b42b1ecc5d07c7643c380bc8f32f8342b1b3fc55d5a228d8e095c30a",
+    "regression.py": "0b369f6e423967a0eddb53c83c3a99c9a3527e8e4a010ad305cb735512c950c8",
+    "run.py": "928fcc762f33d04f99bcf52ff3dca1984e3728025ae4b710c5e326cf3dbf04be",
+    "tests/test_forecast.py": "6cf6fbae40b9885ce88d0ae290fd036c0ad0e207ca7a064f59dbc9dc43634224"
+  },
+  "recorded_at": "2026-11-25T05:33:48.872227+00:00",
+  "version": "en04/nist-hvac-forecast/1.0.0"
+}

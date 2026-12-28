@@ -1,0 +1,18 @@
+{
+  "transport": "connected_GitHub_read_only_fetch",
+  "repository": "usnistgov/netzero",
+  "repository_public": true,
+  "default_branch": "master",
+  "observed_commit": "6af467960f12f6ae444125e961522b2a03dca232",
+  "tree_sha": "53e07070490e09685bedd56ad0512d3d760adba8",
+  "tree_entries": 121,
+  "tree_truncated": false,
+  "relevant_blobs_in_tree": [
+    {"path": "data.html", "git_blob_sha": "aa442669272cc5a7d23eebb1cefec083b085e145", "bytes": 35228},
+    {"path": "data/hashes.csv", "git_blob_sha": "6bc3e9cda1321a0671d6d0418c5328d242cd0280", "bytes": 8289}
+  ],
+  "measurement_or_metadata_bodies_in_selected_tree": false,
+  "relevant_blob_bodies_downloaded": false,
+  "purpose": "Check whether the primary website repository supplies an exact alternative to the DNS-inaccessible S3 objects. It does not supply the required HVAC/metadata/dictionary/log files.",
+  "original_HTTP_response_bytes_preserved": false
+}

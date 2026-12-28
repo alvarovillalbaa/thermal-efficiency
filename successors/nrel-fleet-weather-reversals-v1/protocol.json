@@ -1,0 +1,8 @@
+{
+  "study": "en04/nrel-fleet-weather-reversals/1.0.0",
+  "joint_verification_sha256": "986103cc419ad17cfe27033b462754da94e61f449d90b4be7f4d9fde3a4e909b",
+  "per_site_budgets_F": ["1/2", "1", "2"],
+  "arms": ["pooled_uniform", "pooled_uniform_equal_mean"],
+  "expected_sites": 11,
+  "maximum_pivots_per_lp": 8192
+}

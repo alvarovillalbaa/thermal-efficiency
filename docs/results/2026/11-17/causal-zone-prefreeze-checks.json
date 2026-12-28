@@ -1,0 +1,80 @@
+{
+  "schema": "en04-causal-zone-prefreeze-checks/1.0.0",
+  "scope": "Authored checks before the first registered six-case solve. No matrix evaluated by these checks.",
+  "core_tests_per_runtime": 18,
+  "driver_mock_checks_per_runtime": 10,
+  "independent_self_checks_per_runtime": 34,
+  "core_sha256": "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16",
+  "core_tests_sha256": "e5842ba9094287481f5cf652858b82603cfbd93830d80f98f5bc2941a7dad17f",
+  "driver_sha256": "e8084a4fee282a5d97674f5b770d192e118e285e78d6bade6fcacfe9bbfaa7fd",
+  "independent_sha256": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+  "runtime_order": [
+    "Python3.12.14 existing read-only environment",
+    "Python3.11.16 existing system runtime"
+  ],
+  "commands": {
+    "core": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/causal-zone-envelope-v1 PYTHON -B -m unittest discover -s successors/causal-zone-envelope-v1/tests",
+    "driver": "PYTHONDONTWRITEBYTECODE=1 PYTHON -B successors/causal-zone-envelope-v1/study.py --self-test",
+    "independent": "PYTHONDONTWRITEBYTECODE=1 PYTHON -B successors/causal-zone-envelope-v1/independent_check.py --self-test"
+  },
+  "exact_tool_results": [
+    {
+      "key": "zone_precheck_1",
+      "chunk_id": "8cb86d",
+      "wall_time_seconds": 0.054547833,
+      "exit_code": 0,
+      "original_token_count": 30,
+      "output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.031s\n\nOK\n"
+    },
+    {
+      "key": "zone_precheck_2",
+      "chunk_id": "46355a",
+      "wall_time_seconds": 0.000010125,
+      "exit_code": 0,
+      "original_token_count": 41,
+      "output": "{\"authored_checks\": 10, \"model_calls\": 0, \"registered_matrix_read\": false, \"scope\": \"T2 mock-driver/strict-JSON/deterministic-gzip checks only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "key": "zone_precheck_late_0",
+      "chunk_id": "dca958",
+      "wall_time_seconds": 0.083140667,
+      "exit_code": 0,
+      "original_token_count": 30,
+      "output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.038s\n\nOK\n"
+    },
+    {
+      "key": "zone_precheck_late_1",
+      "chunk_id": "609e2d",
+      "wall_time_seconds": 0.000012125,
+      "exit_code": 0,
+      "original_token_count": 41,
+      "output": "{\"authored_checks\": 10, \"model_calls\": 0, \"registered_matrix_read\": false, \"scope\": \"T2 mock-driver/strict-JSON/deterministic-gzip checks only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "key": "zone_indep_final_precheck_0",
+      "chunk_id": "0f961b",
+      "wall_time_seconds": 0.000007125,
+      "exit_code": 0,
+      "original_token_count": 46,
+      "output": "{\"authored_checks\": 34, \"method\": \"directed Decimal exp(+x) adjacent-ULP reciprocal; independent recurrence\", \"precision\": 110, \"registered_matrix_loaded\": false, \"status\": \"passed\"}\n"
+    },
+    {
+      "key": "zone_indep_final_precheck_1",
+      "chunk_id": "bfd937",
+      "wall_time_seconds": 0.000010333,
+      "exit_code": 0,
+      "original_token_count": 46,
+      "output": "{\"authored_checks\": 34, \"method\": \"directed Decimal exp(+x) adjacent-ULP reciprocal; independent recurrence\", \"precision\": 110, \"registered_matrix_loaded\": false, \"status\": \"passed\"}\n"
+    }
+  ],
+  "root_units": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B -m unittest discover -s tests/unit",
+    "exit_code": 0,
+    "tests": 18,
+    "stdout_stderr_summary": "Ran18tests; OK",
+    "scope": "root inventory harness"
+  },
+  "independent_development": "An earlier checker b54b20d61cf24bc84fb09bf68e6c3af56764cd20cffb39d89553e51d1afbae26 passed30selfchecks but had adversarial review weaknesses. Preserve the separate peer-review record and external authored harness; this receipt does not convert the prior false acceptance into a main study result.",
+  "new_dependencies_or_environment": false,
+  "physical_validation": false
+}

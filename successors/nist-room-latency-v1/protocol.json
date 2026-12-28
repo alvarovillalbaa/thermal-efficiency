@@ -1,0 +1,17 @@
+{
+  "version": "en04/nist-room-latency/1.0.0",
+  "question": "Can an endpoint fit trained at the available data age recover forecast accuracy when archived room, outdoor and equipment aggregates are delayed?",
+  "parent_owner_receipt_sha256": "6c12001d803d2183fc3ececeec35a1cf3767ef0c684f10794893e38fd771af6a",
+  "forcing_freeze_sha256": "b94b056a99d2a21a8471ca8991b4f8ad7c4c7848a31071b29c2ac7aa1dbbd31b",
+  "forcing_result_sha256": "f1b29fb47330e5dbe15884a415c1d5da53a713467523b9c2ee5800b7548e1012",
+  "minute_parity_findings_sha256": "3fd9dd6042021d46f0447fa4133be24cc23b928e2c86e64353fe8f915c8930e1",
+  "horizons_hours": [1, 3, 6, 12],
+  "calibration_horizon_hours": 12,
+  "extra_delay_hours": [0, 1, 2],
+  "clock": "Assume start-labelled hourly means, available one hour after label plus the registered extra delay. The issue is one hour after the most recent on-time label. Predict the hourly average ending at issue plus horizon. Keep source UTC labels. This is a sensitivity assumption supported for selected published HVAC cells, not an identified acquisition or production latency.",
+  "matching": "Keep the complete path from two hours before the most recent on-time label through the target label within one of the inherited train and test partitions. For each room and horizon, use exactly this issue roster, including for zero delay. Future support and the endpoint are used solely for retrospective cohort selection and scoring.",
+  "primary": "At a one-hour forecast and one extra hour of delay for all inputs, compare fitted exact-age direct HVAC with stale persistence and the frozen nominal one-hour fit on the same examples. Also report the corresponding no-delay reference and whether on-time drivers improve the age-aware result.",
+  "secondary": "Repeat for up to two extra delay hours and all registered horizons. For each arm, report pooled MAE, mean signed error, maximum and 95th percentile absolute errors, and UTC-day paired MAE differences against persistence. Compare older-input and on-time-driver fits on identical rows.",
+  "verification": "Re-decode source paths with inherited independent checks. Check observation completion and arrival offsets, temperature/driver origins and label separation. Recheck constrained exact least-squares solutions via residual stationarity and the outdoor slope boundary sign. Record exact counts, UTC day bins, and scientific replay.",
+  "boundary": "Reused NIST Year 1 test dwelling. Delays are hypothetical after aggregate completion and observed drivers follow the archived controller. No transfer to another dwelling, real publication-delay calibration, causal effect or physical control qualification."
+}

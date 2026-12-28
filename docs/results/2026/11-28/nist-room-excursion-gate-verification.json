@@ -1,0 +1,70 @@
+{
+  "study": "en04/nist-room-excursion-gate/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "1b707be861aa3a1d2a8c4357162b29c9a6f64b5a6e2cbaa7a3f306f2503dbb62",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "facility": "NIST NZERTF, archived Years 1 and 2",
+    "parent_receipt": "docs/results/2026/11-25/nist-room-day-bands-verification.json",
+    "parent_receipt_sha256": "19b51901e6d3027d8fc1983dde907b26bd279839fef29dee66eb46048d90e474",
+    "parent_study_sha256": "ea22ff3a0d594103c17ff0faa9739ce628d72a1a9d1e78b2d27b5980be168116",
+    "room_age_assumption": "One extra hourly room delay, with the parent forecast coefficients and availability assumptions unchanged."
+  },
+  "primary": {
+    "arm": "age_aware",
+    "policy": "shared",
+    "budget": "1/10",
+    "calibration_days": 143,
+    "rank": 14,
+    "calibration_days_with_false_declarations": 13,
+    "matched_transfer_days": 132,
+    "matched_transfer_roles": 6336,
+    "matched_transfer_declarations": 245,
+    "matched_transfer_false_declarations": 4,
+    "matched_transfer_days_with_declarations": 94,
+    "matched_transfer_days_with_false_declarations": 4,
+    "full_transfer_days": 337,
+    "full_transfer_declarations": 613,
+    "full_transfer_false_declarations": 13,
+    "full_transfer_days_with_declarations": 243,
+    "full_transfer_days_with_false_declarations": 13,
+    "parent_matched_marginal_declarations_and_errors": [5991, 193],
+    "parent_matched_joint_declarations_and_errors": [0, 0]
+  },
+  "checks": {
+    "focused_tests": {"3.11.16": 4, "3.12.14": 4},
+    "capture_python": "3.12.14",
+    "native_tests": 22,
+    "native_verifier": {"rows": 1296, "energy_accounted_intervals": 31104, "exact_replay": true, "feasibility_envelopes": 3},
+    "workspace_tests": 23,
+    "independent_audit": {
+      "status": "PASS",
+      "threshold_ranks_checked": 18,
+      "period_policy_scores_checked": 36,
+      "parent_metric_groups_reconciled": 32,
+      "endpoint_classifications_checked": 352512
+    },
+    "isolated_stage": {
+      "gitless": true,
+      "files": 85,
+      "logical_bytes": 25698841,
+      "duplicated_payload_bytes": 0,
+      "source_and_stage_hashes_verified": true,
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": ["socket", "DNS", "original workspace read", "file write", "directory creation"],
+      "incorrect_pins_refused": ["method SHA-256", "study SHA-256"],
+      "stage_removed": true
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Retrospective one-hour classification of ±0.5 K from a stale observation on complete target days. Daily risk and conditional counts are empirical for these dependent records of one test house, with no operating or transfer guarantee.",
+  "files_sha256": {
+    "successors/nist-room-excursion-gate-v1/freeze.json": "1b707be861aa3a1d2a8c4357162b29c9a6f64b5a6e2cbaa7a3f306f2503dbb62",
+    "successors/nist-room-excursion-gate-v1/results/first-attempt.json": "79dcc1380b5c1f0a813db60c700d720c0bbf76f580dfbfbd76c6a735c4ce2940",
+    "successors/nist-room-excursion-gate-v1/results/study.json": "f3a893f4b73a5fe741825de6868a5b4729bfb777754ffd1f9b98b7ae853b3d5f",
+    "successors/nist-room-excursion-gate-v1/results/audit.json": "00d156942c49ec33b1f18a3bca2237c4d0f45398ae74785ae93cf48fc1a7b8f5",
+    "successors/nist-room-excursion-gate-v1/results/export-manifest.json": "30d1632a270b27c56d6a3abe76b36325f0c7a1545686f278ecec07f44c785937",
+    "docs/results/2026/11-28/nist-room-excursion-gate-findings.md": "ffcd836e8e1f768eba56de86860d5536947cc122b4c07c2d065f5729e3f538c7"
+  }
+}

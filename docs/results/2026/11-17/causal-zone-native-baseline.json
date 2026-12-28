@@ -1,0 +1,211 @@
+{
+  "schema": "en04-causal-zone-native-baseline/1.0.0",
+  "recorded_at": "2026-11-17T03:51:32.285Z",
+  "scope": "Read-only native and preservation baseline before the separate causal-zone-envelope-v1 study. No new zone-envelope study executed.",
+  "status": "PASS",
+  "workspace_inventory": {
+    "path": "docs/results/2026/11-17/zone-inertia-start.json",
+    "sha256": "83a19ae2e0610bf211a442cc3dae611f61537ff853ba84adbeec4d7c2de98082",
+    "bytes": 58740,
+    "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B scripts/workspace.py inventory --root . --registry research-workspace.json",
+    "exit_code": 0,
+    "stderr": "",
+    "consistent": true,
+    "repositories": 24,
+    "comparison_inventory": "docs/results/2026/11-17/solar-radiative-event-end.json",
+    "head_tree_branch_changes": []
+  },
+  "EN04_git": {
+    "head": "102200d2c6fb01c21a57c883143d78aa6dcbea13",
+    "tree": "76a7b58d2ee0414207964ba40a03356fb207f2f5",
+    "branch": "main",
+    "dirty_at_start": true
+  },
+  "runtime": {
+    "alias": "EXISTING_PYTHON",
+    "python": "3.12.14",
+    "environment": "Existing compatible server environment reused read-only. No installation, export or environment changes.",
+    "bytecode_disabled": true,
+    "pythonpath": "src:../research-contracts/src"
+  },
+  "commands": [
+    {
+      "name": "original_native_units",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:../research-contracts/src EXISTING_PYTHON -B -m unittest discover -s tests/unit",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.079s\n\nOK\n",
+      "log_truncated": false
+    },
+    {
+      "name": "original_native_verifier_readonly",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:../research-contracts/src EXISTING_PYTHON -B - <<'PY'\nimport sys,json\nsys.path.insert(0,'scripts')\nimport verify\nprint(json.dumps(verify.verify(),indent=2,sort_keys=True,allow_nan=False))\nPY",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "{\n  \"empirical_validation\": false,\n  \"exact_replay\": true,\n  \"feasibility_envelopes\": 3,\n  \"fresh_installation\": false,\n  \"higher_order_step_size_max_error_c\": 0.00030661927232245034,\n  \"hosted_ci\": false,\n  \"maximum_normalized_decimal_residual\": 9.85e-16,\n  \"provider_calls\": 0,\n  \"purchased_spend_eur\": 0,\n  \"status_counts\": {\n    \"feasible\": 862,\n    \"infeasible\": 434\n  },\n  \"timing_diagnostic_s\": {\n    \"predictive\": {\n      \"count\": 648,\n      \"maximum\": 0.006191291002323851,\n      \"median\": 0.0015503750037169084,\n      \"minimum\": 0.00030625000363215804,\n      \"sum\": 1.6816420678514987\n    },\n    \"rule\": {\n      \"count\": 648,\n      \"maximum\": 0.0005360840004868805,\n      \"median\": 0.0003878959978464991,\n      \"minimum\": 0.0003057080029975623,\n      \"sum\": 0.2572377104370389\n    }\n  },\n  \"verification_cpu_s\": 5.717649,\n  \"verification_wall_s\": 5.719737542007351,\n  \"verified_intervals\": 31104,\n  \"verified_rows\": 1296\n}\n",
+      "log_truncated": false
+    }
+  ],
+  "read_only_verifier_boundary": {
+    "function": "scripts/verify.py::verify",
+    "CLI_main_not_invoked": true,
+    "reason": "The original CLI __main__ block writes docs/results/2026/11-04/verification.json unconditionally. The same full verify() function was imported and executed without that historical-receipt write. Its inspected call graph uses in-memory simulate, validate_trajectory and two_node_step plus read-only frozen/sha/encode helpers; no original execute/export write path was called.",
+    "historical_verification_receipt_unchanged": true
+  },
+  "native_verification": {
+    "unit_tests": 22,
+    "empirical_validation": false,
+    "exact_replay": true,
+    "feasibility_envelopes": 3,
+    "fresh_installation": false,
+    "higher_order_step_size_max_error_c": 0.00030661927232245034,
+    "hosted_ci": false,
+    "maximum_normalized_decimal_residual": 9.85e-16,
+    "provider_calls": 0,
+    "purchased_spend_eur": 0,
+    "status_counts": {
+      "feasible": 862,
+      "infeasible": 434
+    },
+    "timing_diagnostic_s": {
+      "predictive": {
+        "count": 648,
+        "maximum": 0.006191291002323851,
+        "median": 0.0015503750037169084,
+        "minimum": 0.00030625000363215804,
+        "sum": 1.6816420678514987
+      },
+      "rule": {
+        "count": 648,
+        "maximum": 0.0005360840004868805,
+        "median": 0.0003878959978464991,
+        "minimum": 0.0003057080029975623,
+        "sum": 0.2572377104370389
+      }
+    },
+    "verification_cpu_s": 5.717649,
+    "verification_wall_s": 5.719737542007351,
+    "verified_intervals": 31104,
+    "verified_rows": 1296
+  },
+  "preservation": {
+    "prior_root_reference_path": "docs/results/2026/11-17/solar-radiative-event-verification.json",
+    "prior_root_reference_sha256": "28ced844777c7a7edd064b4fea0738eae051e6404563d2230926dd66ad9bb7d8",
+    "prior_root_bindings_before_checks": 33,
+    "prior_root_drift_before_checks": [],
+    "prior_root_bindings_after_checks": 33,
+    "prior_root_drift_after_checks": [],
+    "original_frozen_bindings": 12,
+    "original_frozen_drift_before_checks": [],
+    "protected_hash_size_mtime_count": 18,
+    "protected_before": {
+      "configs/environment.json": {
+        "sha256": "d88a2c7b9a5978381204872b77b27cc08f5c5b5df25b4989b5fc19363150cebd",
+        "bytes": 193,
+        "mtime_ns": 1793747868400240600
+      },
+      "data/manifests/catalog.json": {
+        "sha256": "5b4fbbd744fff0ecc931c86376fbcf08657cc8148c82d5c9af12b643be3017a4",
+        "bytes": 1770,
+        "mtime_ns": 1793748824768646700
+      },
+      "docs/results/2026/11-04/verification.json": {
+        "sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683",
+        "bytes": 944,
+        "mtime_ns": 1793748824772251000
+      },
+      "experiments/main-freeze.json": {
+        "sha256": "9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2",
+        "bytes": 1288,
+        "mtime_ns": 1793748824772704800
+      },
+      "experiments/main-protocol.json": {
+        "sha256": "448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51",
+        "bytes": 3404,
+        "mtime_ns": 1793748824772960800
+      },
+      "results/calibration.json": {
+        "sha256": "6d4f6e6f86f30f86bb99ae983cda6351f97d9f53f8c00ebb0ae02e71a2e3e509",
+        "bytes": 520809,
+        "mtime_ns": 1793748824778070300
+      },
+      "results/main/ledger.json.gz": {
+        "sha256": "21df7bf58996e19da8a0655be88ee8be1a17b6de5887ffb0cadb285146198e33",
+        "bytes": 3128322,
+        "mtime_ns": 1793748824840777000
+      },
+      "scripts/report.py": {
+        "sha256": "a3e3795e1195621aff1545999c9c2f56e0d42d8e04f7dd7aeb61ff1700638ab6",
+        "bytes": 6236,
+        "mtime_ns": 1793748824851976000
+      },
+      "scripts/study.py": {
+        "sha256": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2",
+        "bytes": 4707,
+        "mtime_ns": 1793747939241696500
+      },
+      "scripts/verify.py": {
+        "sha256": "be9c05d78823617e689db912ca358437ff898f83fbcbaacda6fd5270bb66f2f3",
+        "bytes": 5186,
+        "mtime_ns": 1793748824852211500
+      },
+      "src/thermal_efficiency/__init__.py": {
+        "sha256": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805",
+        "bytes": 389,
+        "mtime_ns": 1793748824852432000
+      },
+      "src/thermal_efficiency/__main__.py": {
+        "sha256": "241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946",
+        "bytes": 1530,
+        "mtime_ns": 1793747698720947700
+      },
+      "src/thermal_efficiency/envelope.py": {
+        "sha256": "476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a",
+        "bytes": 4256,
+        "mtime_ns": 1793747796380529700
+      },
+      "src/thermal_efficiency/fixtures.py": {
+        "sha256": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20",
+        "bytes": 3113,
+        "mtime_ns": 1793747698592923600
+      },
+      "src/thermal_efficiency/model.py": {
+        "sha256": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43",
+        "bytes": 23523,
+        "mtime_ns": 1793748824852675300
+      },
+      "src/thermal_efficiency/surrogate.py": {
+        "sha256": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20",
+        "bytes": 4744,
+        "mtime_ns": 1793748824852940800
+      },
+      "tests/unit/test_physics.py": {
+        "sha256": "e85532d72a913313930cb9c5d4afa957cae4c17f46afdf7f7962d9ee459ff49d",
+        "bytes": 7304,
+        "mtime_ns": 1793748824853231600
+      },
+      "tests/unit/test_surrogate.py": {
+        "sha256": "78998235aeeddbcf448a9766f5a916fbe0069c98e39c6001fd6705e9475f211d",
+        "bytes": 2685,
+        "mtime_ns": 1793747939260413000
+      }
+    },
+    "protected_after_equal": true,
+    "protected_drift_after_checks": []
+  },
+  "git_diff_check": {
+    "exit_code": 0,
+    "log_stdout_stderr_combined": ""
+  },
+  "retained_check_failures": [],
+  "limits": [
+    "Original tests use authored T2 fixtures; numerical replay and conservation do not establish equipment validation, human comfort qualification or operating authority.",
+    "The original 862 feasible and434 infeasible outcomes are retained exactly; the rejected surrogate is not promoted to control.",
+    "No new causal-zone kernels, minimum cap optimization or rollout matrix was evaluated by this baseline.",
+    "FND-01 contract checks are not asserted by this baseline's two required native commands. Their compatible dependencies were merely available in the reused environment.",
+    "Parent reports Storage Guard fails at about5.4GiB free against30GiB reserve. No source export, code closure copy, build, install or new environment was attempted."
+  ],
+  "created_by_this_baseline": [
+    "docs/results/2026/11-17/zone-inertia-start.json",
+    "thermal-efficiency/docs/results/2026/11-17/causal-zone-native-baseline.json"
+  ],
+  "no_commits_branches_publication": true
+}

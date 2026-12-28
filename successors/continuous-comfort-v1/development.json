@@ -1,0 +1,13 @@
+{
+  "schema_version": "en04-continuous-comfort-development/1.0.0",
+  "data_tier": "T2",
+  "first_control_attempt": {"tests":16,"passes":6,"errors":10,"failures":0,"cause":"Fraction boundary values passed to Decimal constructor instead of outward rational conversion."},
+  "pre_freeze_corrections": [
+    "Support Fraction boundaries through explicit outward conversion.",
+    "Use stable affine temperature formula to preserve exact structural equilibrium.",
+    "Stop crossing subdivision conservatively when source-state uncertainty dominates temporal variation; retain rectangular bounds instead of exponential subdivision growth.",
+    "Use21C equilibrium in the one-sided analytic recovery control;22C also crosses the upper comfort boundary."
+  ],
+  "new_source_matrix_metrics_computed_before_freeze": false,
+  "source_outcome_selected_changes": false
+}

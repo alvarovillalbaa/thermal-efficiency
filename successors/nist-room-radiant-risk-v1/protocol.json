@@ -1,0 +1,15 @@
+{
+  "study": "en04/nist-room-radiant-risk/1.0.0",
+  "trigger_receipt_sha256": "08ba6063ac10b0f12e6f0efd52400fa572b4ddf218959fb52e77901721817668",
+  "shared_receipt_sha256": "c4bc0d0639b208698ac6968e6f3532a365bdad8fd2a388a473f66eccefdaa68c",
+  "validation_start_utc": "2013-12-21T00:00:00+00:00",
+  "features": ["UTC hour", "2 × (outdoor temperature − mean room temperature) (microK)", "issued HVAC power (0.001 W per count)", "issued duct temperature difference (microK)", "living room air change (microK)", "bedroom air change (microK)", "living room minus bedroom air (microK)"],
+  "depths": [1, 2, 3],
+  "tail_penalty_mK": [0, 250, 1000],
+  "minimum_leaf_blocks": 30,
+  "fit": "Pool both UTC alignments. Retain complete eligible block pairs with last target strictly before validation start and both causal air observations present. Score leave-as-hourly on the union of the fit issue times for each room to obtain a nearest-rank p95 cutoff plus the inherited 20 mK allowance. In each fit block, sum over rooms and both issues the absolute one-hour error plus the chosen tail penalty for each greater-than-cutoff error. Greedily split by the largest reduction in the sum of fixed-action losses, using minimum leaf blocks in each child. Ties use earlier feature and then lower observed threshold. Split only on strictly positive gain. Leaves choose second on exact cost ties.",
+  "validation": "Use only blocks starting on or after the boundary. Score the inherited training cohort inside those blocks, preserving missing issues. Evaluate the fixed-second card first, then trees in depth and weight order. Select smallest worst increase in MAE or p95 divided by its registered margin across both rooms and parities. Tie break by sum of room-parity MAEs, then card order. Publish the selected model before scoring tests.",
+  "policy": "On the first slot, read if it routes to a first-slot leaf. Otherwise defer to the second slot. Policies use only first-slot archived clock and issued drivers and air from the first and previous issue. Every full calendar block receives exactly one shared request, including blocks with missing features or scores.",
+  "test": "Keep the trigger test calendars, issue tape, forecast arms, hourly fallback and both room margins. Reproduce hourly, always-driver and both fixed-phase metrics. Retain the original trigger and shared hindsight references. Report all eight selected-versus-hourly comparisons with request budgets on full and scored calendars. No test outcomes enter the fit, choice or schedule.",
+  "scope": "Retrospective forecast and acquisition scheduling on the prior one-house archive and issue labels. No background telemetry, uncertainty intervals, external building generalization or closed-loop energy claims."
+}

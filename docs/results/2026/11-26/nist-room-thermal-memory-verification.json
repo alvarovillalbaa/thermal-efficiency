@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "study": "en04/nist-room-thermal-memory/1.0.0",
+  "scope": "Retrospective passive room-temperature surrogates. Six-hour rollouts use issue-time HVAC and weather throughout. Forecast scores supply no physical conductance or control validation.",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "parent_receipt_path": "docs/results/2026/11-25/nist-room-coupling-verification.json",
+    "parent_receipt_sha256": "ca2b9ddd705da4caf47b0cbb56e9787ef8fd64d7e2db3c181d9e17bb27b8c1d6",
+    "history_hours": 24,
+    "selected_hourly_retention": "7/8",
+    "inner_calibration_pairs": 3109,
+    "inner_validation_pairs": 1037,
+    "refit_pairs": 4147
+  },
+  "primary": {
+    "criterion_met": false,
+    "one_hour_year1_pairs": 3441,
+    "one_hour_year2_pairs": 3237,
+    "memory_minus_base_MAE_mK_rounded": {
+      "year1": {"living_room": 5.51, "master_bedroom": 7.84},
+      "year2": {"living_room": 15.39, "master_bedroom": 28.31}
+    }
+  },
+  "secondary": {
+    "six_hour_year1_pairs": 3425,
+    "six_hour_year2_pairs": 3212,
+    "memory_beats_base_at_six_hours_room_year_comparisons": 4,
+    "memory_beats_persistence_at_six_hours_room_year_comparisons": 0,
+    "joint_fit_shared_exchange_weight": "0"
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_files": 6,
+    "exact_fit_certificates": 7,
+    "independent_prediction_errors": 133150,
+    "independent_score_blocks": 40,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 85,
+      "bytes": 23985819,
+      "socket_and_dns_probes_denied": 2,
+      "initial_wrapper_attempt_failed": "Parent evidence lookup requires the thermal-efficiency directory name beneath the export root. The corrected wrapper retained that layout without changing study artifacts.",
+      "byte_identical": true,
+      "independent_audit_replayed": true,
+      "negative_controls_refused": 5
+    },
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 22,
+    "owner_native_verification": {
+      "verified_rows": 1296,
+      "verified_intervals": 31104,
+      "exact_replay": true,
+      "feasibility_envelopes": 3,
+      "historical_receipt_sha256_preserved": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"
+    },
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/nist-room-thermal-memory-v1/freeze.json": "1699a103122d1f5c84694f767ac915446b04ef8acd1568508d97a2003f034019",
+    "successors/nist-room-thermal-memory-v1/results/first-attempt.json": "52051298006d653d736903b995f35179d6e833a9ce532ec2622dd0fd3fac8c8d",
+    "successors/nist-room-thermal-memory-v1/results/study.json": "b191992341b5c7b314b0c2c112567442d930ce330616de8e34b5629a8bb6ead5",
+    "docs/results/2026/11-26/nist-room-thermal-memory-findings.md": "439a74d4166afb9b93b26ca25496e0fe59ca4c965c9742758bfed92239ed6dad"
+  }
+}

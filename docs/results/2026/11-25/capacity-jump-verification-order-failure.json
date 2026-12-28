@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "command": ["python3", "-B", "docs/results/2026/11-25/capacity_jump_workspace.py", "verify"],
+  "wrapper_sha256": "a8ae7450cd5a3c9a4d417bec26afd268b9957f478ed357cc770969ae56471ea1",
+  "returncode": 1,
+  "error": "AssertionError in verify at line 107 while checking inventory['consistent']",
+  "inventory_readback": {
+    "consistent": false,
+    "repositories": 24,
+    "extra_repositories": [],
+    "missing_repositories": [],
+    "missing_by_repo": {"thermal-efficiency": ["docs/results/2026/11-25/capacity-jump-verification.json"]}
+  },
+  "correction": "Write the checked owner receipt before checking workspace links to that receipt. The failure preceded both receipt writes. Both exact science replays already passed."
+}

@@ -1,0 +1,62 @@
+{
+  "files": {
+    "data/manifests/catalog.json": {
+      "bytes": 1770,
+      "sha256": "5b4fbbd744fff0ecc931c86376fbcf08657cc8148c82d5c9af12b643be3017a4"
+    },
+    "docs/references/model.md": {
+      "bytes": 5261,
+      "sha256": "2f8b79dbd8ddf331192c7cf0a87f36573d4d167405563dd1aa69249b8a5eb469"
+    },
+    "docs/sources/EN-04-thermal-efficiency.md": {
+      "bytes": 13737,
+      "sha256": "a6ea7c80460fba3b3e73044c802eb5bfaa6a5db1a8ed66ed9e73e5e1b4924a96"
+    },
+    "experiments/main-freeze.json": {
+      "bytes": 1288,
+      "sha256": "9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2"
+    },
+    "experiments/main-protocol.json": {
+      "bytes": 3404,
+      "sha256": "448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51"
+    },
+    "results/main/execution.json": {
+      "bytes": 1098,
+      "sha256": "fb11b33d48a36c0038d60b137b57f6b8f5d9c6070413cca3ff5bec46ef969144"
+    },
+    "results/main/ledger.json.gz": {
+      "bytes": 3128322,
+      "sha256": "21df7bf58996e19da8a0655be88ee8be1a17b6de5887ffb0cadb285146198e33"
+    },
+    "scripts/study.py": {
+      "bytes": 4707,
+      "sha256": "ca80b6d4906a364696f683bf1e910c49d3e5dfc68d188ff7db062a3b3a14c8c2"
+    },
+    "src/thermal_efficiency/__init__.py": {
+      "bytes": 389,
+      "sha256": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805"
+    },
+    "src/thermal_efficiency/__main__.py": {
+      "bytes": 1530,
+      "sha256": "241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946"
+    },
+    "src/thermal_efficiency/envelope.py": {
+      "bytes": 4256,
+      "sha256": "476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a"
+    },
+    "src/thermal_efficiency/fixtures.py": {
+      "bytes": 3113,
+      "sha256": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20"
+    },
+    "src/thermal_efficiency/model.py": {
+      "bytes": 23523,
+      "sha256": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43"
+    },
+    "src/thermal_efficiency/surrogate.py": {
+      "bytes": 4744,
+      "sha256": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20"
+    }
+  },
+  "schema_version": "en04-continuous-comfort-source-contract/1.0.0",
+  "scope": "Original main-v2 held-input paths and semantic native fixtures;no copied source export."
+}

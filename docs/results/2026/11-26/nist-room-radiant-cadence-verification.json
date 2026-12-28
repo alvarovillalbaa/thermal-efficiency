@@ -1,0 +1,57 @@
+{
+  "study": "en04/nist-room-radiant-cadence/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "parent_receipt_sha256": "fcab6e3a64338260cb21dee82c46de1fe1e35fa13b2f463056bd5e41fbda3e3a",
+    "building_count": 1,
+    "scored_years": 2,
+    "rooms": 2,
+    "matched_origin_counts": {"year1": {"1h": 3437, "6h": 3421}, "year2": {"1h": 3232, "6h": 3207}},
+    "invalid_or_missing_issue_radiant_channels_on_scored_cohorts": 0,
+    "cadence_hours": [1, 2, 3, 4, 6]
+  },
+  "primary": {
+    "paired_penalty_limits_mK": {"MAE": 10, "absolute_p95": 20},
+    "longest_passing_cadence_hours_by_horizon": {
+      "1h": {"gap_between_polls": 1, "drivers_between_polls": 1},
+      "6h": {"gap_between_polls": 1, "drivers_between_polls": 6}
+    },
+    "worst_penalty_over_hourly_mK_rounded": {
+      "one_hour_lead_two_hour_cadence_driver_proxy": {"MAE": 15.720, "absolute_p95": 48.963},
+      "six_hour_lead_six_hour_cadence_driver_proxy": {"MAE": 3.838, "absolute_p95": 13.608},
+      "six_hour_lead_no_radiant_updates_driver_proxy": {"MAE": 3.009, "absolute_p95": 1.526}
+    }
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "owner_unit_tests": 22,
+    "focused_tests_per_interpreter": 5,
+    "git_diff_check": "PASS",
+    "owner_native_verification": {"rows": 1296, "intervals": 31104, "exact_replay": true, "feasibility_envelopes": 3,
+      "normalized_decimal_residual": 9.85e-16,
+      "preserved_historical_receipt_sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"},
+    "independent_audit": {"status": "PASS", "control_errors": 79782, "policy_errors": 851008, "phase_score_blocks": 256},
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_files": 129,
+      "logical_source_bytes": 24238757,
+      "source_manifest_sha256": "d9e3b2f8a298fa889a876f186eeef48ac868b6faa9ef21c22031792486f74e02",
+      "source_hash_readback": "PASS",
+      "byte_exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_controls_rejected": ["wrong pin", "changed cadence method", "changed parent score", "changed Year 2 sensor CSV",
+        "changed exclusive-capture declaration", "changed phase score"],
+      "staging_correction": "The first source-tree check could not resolve a frozen ancestor's repository-relative path under a generic directory name. The separate tree was given the expected thermal-efficiency directory name and both checks passed with identical source bytes.",
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/nist-room-radiant-cadence-v1/freeze.json": "7de333f3ac7e709b8e8efd16d1628ab6b1e180dcd410dd8e783eb102329c21c8",
+    "successors/nist-room-radiant-cadence-v1/results/first-attempt.json": "c861d5270f473b2fbfb426b841ac664cae680743f50378db3b113be3a9681ce4",
+    "successors/nist-room-radiant-cadence-v1/results/study.json": "4588f2398f8a23ad58ea3ac64f9bc50cf3cea0e1d862aacf5a942cf7f97766f5",
+    "docs/results/2026/11-26/nist-room-radiant-cadence-findings.md": "a9f571232e64f4e27df3f0db5a9606c13d74c7301f14da1f9a12ecdd7922ef6b"
+  },
+  "scope": "Deterministic withholding on historical complete issue channels in one building. No real outage, sampling energy, independent building or closed-loop evidence."
+}

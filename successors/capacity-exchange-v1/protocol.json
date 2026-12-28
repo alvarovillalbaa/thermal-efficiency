@@ -1,0 +1,23 @@
+{
+  "version": "en04/capacity-exchange/1.0.0",
+  "question": "How much inlet temperature error can the comfortable thermal boxes tolerate when changing capacity carries sensible heat?",
+  "registration": "Exploratory successor after exposure to the joint disturbance grid. Freeze the energy balance and numerical plan before computing inlet limits.",
+  "source_files_sha256": {
+    "successors/joint-thermal-disturbance-v1/freeze.json": "e3bd45e8ea48b668c009ea739b0d5db824f5110d8216f309a157822ca6f8a2ca",
+    "successors/joint-thermal-disturbance-v1/protocol.json": "021e37862938e79b8b1ecbe96d058717a3488798911edf0d9b305ca04db9adce",
+    "successors/joint-thermal-disturbance-v1/results/study.json": "f9213e2da6ba0a64a73a8fc268c34b05e2325e36cb7af104aa32bf6dda1caac4",
+    "successors/joint-thermal-disturbance-v1/results/audit.json": "4d543bdcd4f3cbedd560447c5f438455dd5c8044f6ffdde0377b7132cb0be300",
+    "successors/joint-thermal-boundary-v1/freeze.json": "2de823b6ef49e1901c53b11ead4183957c9845a5b19ae20fab72bc6adac15285",
+    "successors/joint-thermal-boundary-v1/protocol.json": "6a4dec1a007ec298056937ef44353d1f80ea9b2b92afcc5aadc148c4d2641e11",
+    "successors/joint-thermal-boundary-v1/results/refinement.json": "9e21b86ae2eef6372c2bc47f934e2556340b7e7431561875abd148f18614387f"
+  },
+  "counts": {"box_roles":5832,"old_refutations":5531,"fixed_capacity_boxes":130,"varying_capacity_boxes":171,"both_parameters_vary":64},
+  "net_heat_error_kw": "1/1000",
+  "mismatch_budgets_K": ["1/1000","1/100","1/10","1/2","1"],
+  "temperature_margin_width_K": "1/2000",
+  "maximum_cover_depth": 22,
+  "maximum_leaves_per_job": 8192,
+  "cycle_controls_decay_arguments": ["1/4","1/16","1/64","1/256"],
+  "capacity_exchange": "Sensible heat relative to a fixed reference. Inflow is the positive part of net capacity variation and has a temperature within the mismatch budget of the pre-exchange zone. Outflow is the negative part at zone temperature. Keep the parent's bounded decrease, independent initial band, fixed weather phase and repeating tape. No simultaneous hidden turnover.",
+  "scope": "Synthetic one-zone effective heat storage with this mass exchange contract. The certificates concern comfort under admitted capacity and conductance histories. Equipment calibration, physical airflow, electricity savings and operating authority remain separate."
+}

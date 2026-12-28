@@ -1,0 +1,83 @@
+{
+  "calibration_rows": 768,
+  "challenge_results": {
+    "duplicate_interval": {
+      "legacy_rejected": false,
+      "reason": "group intervals must be ordered, unique and contiguous",
+      "rejected": true
+    },
+    "duration_mismatch": {
+      "legacy_rejected": false,
+      "reason": "dt_h disagrees with UTC interval",
+      "rejected": true
+    },
+    "missing_registered_group": {
+      "legacy_rejected": false,
+      "reason": "all registered groups must be represented",
+      "rejected": true
+    },
+    "nonfinite_target": {
+      "legacy_rejected": false,
+      "reason": "next_temperature_c must be finite",
+      "rejected": true
+    },
+    "reordered_intervals": {
+      "legacy_rejected": false,
+      "reason": "group intervals must be ordered, unique and contiguous",
+      "rejected": true
+    },
+    "state_discontinuity": {
+      "legacy_rejected": false,
+      "reason": "group state discontinuity",
+      "rejected": true
+    },
+    "unregistered_group": {
+      "legacy_rejected": false,
+      "reason": "unregistered trajectory group",
+      "rejected": true
+    }
+  },
+  "control_authority": "none",
+  "empirical_validation": false,
+  "fresh_holdout": false,
+  "frozen_v1_modified": false,
+  "original_assessment": {
+    "accepted_for_control": false,
+    "group_count": 2,
+    "heat_equivalent_mae_kw": 0.34331548077575547,
+    "one_step_rmse_c": 0.06900909901279156,
+    "rollout_max_error_c": 3.9788494212741217,
+    "row_count": 384
+  },
+  "protocol_id": "en04-chronological-surrogate-v2.1",
+  "source_sha256": {
+    "experiments/surrogate-protocol.json": "3a77d4428dea71b20d851fe376328734cda7db3cc4493456b1c9caa1459bf412",
+    "results/calibration.json": "6d4f6e6f86f30f86bb99ae983cda6351f97d9f53f8c00ebb0ae02e71a2e3e509",
+    "src/thermal_efficiency/__init__.py": "08fa748150b8e547291c6664318011f450926d51c95315e8a416d01a9501e805",
+    "src/thermal_efficiency/__main__.py": "241dd5929d1793ba1def005ce75ec6d5f027404720fdff06bf3260110fa32946",
+    "src/thermal_efficiency/envelope.py": "476859d11fc15f2c406a1d3cd81b38b66d446160541342495e17a1c749512a1a",
+    "src/thermal_efficiency/fixtures.py": "805f56d56883210658466c5fe30c2e282124b9a1f4bdfcd9b63a113fc0547b20",
+    "src/thermal_efficiency/model.py": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43",
+    "src/thermal_efficiency/surrogate.py": "18c38e396fd8059ffbfc7b72b5f62fd0b48995f25a8ab3da8ca6fa4ec86b6b20",
+    "successors/chronological-surrogate-v2/assess.py": "ff25e7996bbdbdfd882893322401aff16d0061ba03dea4583fa20f9034fcb0e1",
+    "successors/chronological-surrogate-v2/protocol.json": "c79f7be9783c2e9bebb7711684fc7bafd358294deed954eb06530f76a46b9e1b",
+    "successors/chronological-surrogate-v2/surrogate_v2.py": "0750e2ac376007e05166d9d0a826ccaa05e08d3234bb55503a12d5418c27f18d",
+    "successors/chronological-surrogate-v2/tests/test_surrogate_v2.py": "32a124c38d6ef1870beb30cabf41d8f5ecc58cc24ef7fc9e42d67a033f2572ba"
+  },
+  "stage": "exploratory_correction",
+  "strict_assessment": {
+    "calibration_data_sha256": "4f6ed86a488e4e38092c77580528e4071eb414e55b622753767509a75e9623ab",
+    "control_authority": "none",
+    "evaluator_version": "chronological-surrogate-v2.1",
+    "evidence_class": "simulated",
+    "fitted_model_sha256": "db49b1b244c38a8e8f53745427fb89e8206b554d8cf469415a5166403ed3cb66",
+    "group_count": 2,
+    "heat_equivalent_mae_kw": 0.3433154807757555,
+    "holdout_data_sha256": "9b2a4bba83dba6b36e90b86c5d8e285475ae9dee1fb7c5cea1723590b5710031",
+    "one_step_rmse_c": 0.06900909901279156,
+    "passes_registered_tolerances": false,
+    "protocol_sha256": "612b0ebb4001c170877e5c5fe75d8623b8043913f6ee41dc12e02ea96c917bf8",
+    "rollout_max_error_c": 3.9788494212741217,
+    "row_count": 384
+  }
+}

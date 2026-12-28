@@ -1,0 +1,31 @@
+{
+  "before_first_complete_comparison_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "01f8a97239356c8fc912f9de5ee169037efc78cf8992c08174ca122371c722e5",
+    "acquire.py": "a29f46e66cef85b32ea10b0611ee3a3361991115d23e0316956146e1e702b7a6",
+    "audit.py": "eae690b9bbad89a1c99d651730f29a8000ff471562c542ab85ebfc18b1d609a1",
+    "kernel.py": "2325ad7b0986a9ea90a8bba2fab3d7d48b6411e21d7eda08d33776be0e8e41c3",
+    "protocol.json": "3e57c8ae5cd733d90f5943cbc76b03f0f9de69bccbb69d81bb9a225f5d7b96f5",
+    "record.py": "72cfa3b47a56a034c963cab150b0c4b2958f5661225a9d85d18396e6d1461552",
+    "reference.md": "02f7c6c7cce001d67659dc111957eef406423f8a5eabea2b9bd9b864f1c9bf12",
+    "requests-direct.json": "8e6447214a5082d2562f27cb01260b684010b1f4ead94e598fc2d72afbba6ab8",
+    "requests.json": "30aa3ac6282246e69b41cb5281641410821c3da7ca06f3a700b6da8740d073e1",
+    "source-binding.json": "b23f113f6fa5959ce2d199529b349d4df504ee8719e32296950ef07f92dd3974",
+    "source/acquisition.json": "ac037208fd90ebafcc88de5d90de118feafdbd77e1cbbdca2075f1a23dd3ab37",
+    "source/direct/minute-metadata-y1.csv": "03cf13236bdfcc9b2fd1c03d23b6a51d5c1e0bb22bc08271f6e711e565923b04",
+    "source/direct/minute-metadata-y2.csv": "f42a9bffb541422bacf2f543d63b962c579c51ad3713104205790a5286d7a83a",
+    "source/direct/minute-y1.prefix.csv": "336cd46e41822756be40a5e73cb38d9215b0d7446ab2d44852a28e3d8ed525e6",
+    "source/direct/minute-y2.prefix.csv": "46ae09e34e3bdffc07d3d4e2aa2b37fc81ecc12cde44dcf8327231aa02fb525b",
+    "source/direct/transport-records.json": "a846b9209085470ab7b940ced66d83db7a144e2cf16c6aec98dbd6422ee6a194",
+    "source/git-lineage.json": "56bd73e5f457557e8ff6e366f6b18c0f360dd71c3101ca6d295517aea11aba95",
+    "source/manifest.json": "05f47cb0ab2e599bdb0c48c30ca3134fbd8147895fbab282734c5ce1deb478ce",
+    "source/protocol-acquisition-v1.0.0.json": "79893aaf333ddf5201da609c8e4546223939ca262ab4cf81046bf9cce6da7ed2",
+    "study.py": "c00ad558464dd4dcdcc9ca822b0be94bdd99667a3f102a411fbed4c959c06ace",
+    "tests/test_parity.py": "ca4d562d7e34c9668e66bdabf645eb5800c354c6e984f1dc9b943be3002b8050"
+  },
+  "new_prefix_rows_not_manually_inspected": true,
+  "old_hourly_outcomes_and_source_lineage_exposed": true,
+  "recorded_at": "2026-11-21T09:11:36.316376+00:00",
+  "version": "en04/nist-minute-parity/1.0.0"
+}

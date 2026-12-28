@@ -1,0 +1,12 @@
+{
+  "version": "en04/joint-thermal-boundary/1.0.0",
+  "registration": "Outcome-dependent precision refinement of the previously unresolved budget decision. Original half-watt intervals, audit and decisions are retained.",
+  "parent_freeze_sha256": "e3bd45e8ea48b668c009ea739b0d5db824f5110d8216f309a157822ca6f8a2ca",
+  "parent_study_sha256": "f9213e2da6ba0a64a73a8fc268c34b05e2325e36cb7af104aa32bf6dda1caac4",
+  "parent_audit_sha256": "4d543bdcd4f3cbedd560447c5f438455dd5c8044f6ffdde0377b7132cb0be300",
+  "role_id": 2021,
+  "disturbance_budget_kw": "1/1000",
+  "resolution_steps_kw": ["1/100000", "1/1000000"],
+  "selection": "Recompute both exact directional corner jobs of the sole prior unresolved budget. Use the finer precision only if the decision is still unresolved.",
+  "limits": "Same references, models, disturbance class and arithmetic as the frozen predecessor. The new evidence is a refinement on exposed data."
+}

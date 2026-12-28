@@ -1,0 +1,52 @@
+{
+  "schema": "en04-causal-zone-primary-replay/1.0.0",
+  "status": "PASS_EXACT_PRIMARY_REPLAY",
+  "first_registered_capture_attempts": 1,
+  "source_freeze_sha256": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+  "result_sha256": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+  "result_compressed_bytes": 850435,
+  "result_decoded_bytes": 16938276,
+  "result_decoded_raw_sha256": "fcf65bbf225dec1de3bf5c7ef056b588ebe1eb2f7abd88eb877e541fbc066130",
+  "first_capture": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B study.py --capture --freeze-sha256 ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "confirmed_session_id": "22377",
+    "chunk_id": "2601d2",
+    "wall_time_seconds": 0.000011584,
+    "exit_code": 0,
+    "original_token_count": 82,
+    "output": "{\"bytes\": 850435, \"case_status_counts\": {\"certified_bracket\": 3, \"standby_feasible\": 3}, \"compressed_bytes_match\": null, \"mode\": \"capture\", \"rollout_status_counts\": {\"finite_supported\": 48}, \"sha256\": \"a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b\", \"status\": \"complete_supported\", \"zlib_runtime\": \"1.2.12\"}\n"
+  },
+  "replays": [
+    {
+      "runtime": "Python3.12.14",
+      "mode": "--check",
+      "compressed_and_decoded_exact": true,
+      "chunk_id": "f9e0be",
+      "wall_time_seconds": 0.000006541,
+      "exit_code": 0,
+      "original_token_count": 82,
+      "output": "{\"bytes\": 850435, \"case_status_counts\": {\"certified_bracket\": 3, \"standby_feasible\": 3}, \"compressed_bytes_match\": true, \"mode\": \"check\", \"rollout_status_counts\": {\"finite_supported\": 48}, \"sha256\": \"a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b\", \"status\": \"complete_supported\", \"zlib_runtime\": \"1.2.12\"}\n"
+    },
+    {
+      "runtime": "Python3.11.16",
+      "mode": "--check",
+      "compressed_and_decoded_exact": true,
+      "chunk_id": "cad7de",
+      "wall_time_seconds": 0.000007541,
+      "exit_code": 0,
+      "original_token_count": 82,
+      "output": "{\"bytes\": 850435, \"case_status_counts\": {\"certified_bracket\": 3, \"standby_feasible\": 3}, \"compressed_bytes_match\": true, \"mode\": \"check\", \"rollout_status_counts\": {\"finite_supported\": 48}, \"sha256\": \"a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b\", \"status\": \"complete_supported\", \"zlib_runtime\": \"1.2.12\"}\n"
+    }
+  ],
+  "scheduled_cases": 6,
+  "retained_rollout_slots": 48,
+  "case_status_counts": {
+    "certified_bracket": 3,
+    "standby_feasible": 3
+  },
+  "finite_supported_rollouts": 48,
+  "scope": "Primary pipeline numerical replay only. Independent arithmetic reconstruction and FND envelope integrity are recorded separately.",
+  "physical_measurements": 0,
+  "source_export": "pending_storage_reserve",
+  "fresh_installation": false
+}

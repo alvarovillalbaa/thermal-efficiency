@@ -1,0 +1,20 @@
+{
+  "study": "en04/nist-room-radiant-trigger/1.0.0",
+  "dataset": "https://pages.nist.gov/netzero/data.html",
+  "cadence_receipt_sha256": "9939a5837ae01147e69dc57a06a9939cf510cdd2ac18da94e737b5212a1c9304",
+  "periods": {
+    "train": ["2013-12-01T00:00:00+00:00", "2014-01-01T05:00:00+00:00"],
+    "year1": ["2014-02-01T00:00:00+00:00", "2014-07-01T00:00:00+00:00"],
+    "year2": ["2015-02-01T00:00:00+00:00", "2016-02-01T05:00:00+00:00"]
+  },
+  "test_months": [2, 3, 4, 5, 6],
+  "threshold_mK": [5, 10, 20, 40, 80, 160],
+  "cache_max_age_h": 4,
+  "margins_K": ["0.010", "0.020"],
+  "cohort": "Keep the cadence study's air-and-driver-eligible one-hour issues with UTC month in February through June, including the five Year 2 tail issues on 2016-02-01. Keep scheduling throughout the declared Year 2 window, including months without scores. Select only on the December tail of the inherited training partition and its first UTC hours in January, with the target strictly before the declared training end. The forecast cards were already fit in that training partition. Never screen scoring on radiant availability.",
+  "budget": "For each UTC start parity, schedule one shared request per two consecutive issue hours. At the first hour choose to poll now or commit to the second. Include every calendar block intersecting the declared window and schedule both slots, even if air or radiant is absent. Count requests on the full calendar and separately at scored issues. Each episode starts with an empty cache. A request reads the inherited label one hour earlier. Keep the most recent complete two-room gap from a scheduled request with simultaneous issue air.",
+  "trigger": "At the first slot, use only current and earlier air and driver inputs and the most recent complete sampled gap. Compute the maximum across rooms of the absolute difference between one-hour air forecasts using the driver-only radiant estimate and the last sampled gap translated to current air and screened. Request at the first slot if this distance reaches the threshold, or if the current proxies are usable but the cache is missing or older than four hours. If causal inputs are unavailable, choose the second slot. Skipped issues use the frozen driver-only forecast, and requests with invalid room radiant also fall back to that room's driver-only estimate.",
+  "selection": "Score all six thresholds across both rooms and parities in the training window. Minimize the largest ratio of an MAE or absolute p95 increase to its registered margin, then the sum of the four MAEs, then earlier threshold order. Seal the selection card before computing any new test results.",
+  "comparisons": "Compare to hourly radiant with driver fallback, always-driver and fixed first or fixed second request in each block. The fixed schedules must reproduce the inherited two-hour cadence policy at both phases on the exact matched rosters. For each room separately compute a hindsight lower bound for MAE and p95 by choosing one request per block using realized errors. The MAE and p95 minima may use different choices and rooms may choose different schedules.",
+  "primary": "Require the selected trigger to stay within 10 mK MAE and 20 mK absolute p95 of hourly measurements in every room, year and block parity. Retain all margins, failures and both hindsight bounds. No coefficient refitting, measured acquisition savings, particular deployment rules or independent building qualification."
+}

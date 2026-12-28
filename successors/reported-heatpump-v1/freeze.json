@@ -1,0 +1,21 @@
+{
+  "before_first_complete_automated_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "e53897f02b1accaac09e064a91f61ed8564938889c128685095d9830bfd1fe57",
+    "audit.py": "15ff545950e8eef4af74e06a7c21ec02e03adb2f8e74f94cba5322d33f7ca18b",
+    "model.py": "f52f3681a3debdcbf3039f2c49d669ae28d2c9920e8f260eb9f46d52e1849b1a",
+    "protocol.json": "d45776f3d5318a6072f210b6a24dfa47adc0aef70cb1bb4711f5d110d9c332c8",
+    "record.py": "ebba1a7a872b2476dc979e5837cc897eb06e8c3108471633f85cc3a647fe8acb",
+    "reference.md": "c4209b11d2d0ffb447c0df06915820087ce5d71a8d2782e9bc183e1b834c97a6",
+    "source-binding.json": "b09125e030ae5b9ea214a94461d0528c2b85768a9a5c439ccf68afbfceabf34d",
+    "source-review.json": "084ccfb4ad7b632bdd2221b3423ce4a0f015e47c3fe0b911f5a1f1a0730c813a",
+    "study.py": "ec22a880a79fa74bc7c2690e3fa44326025f96ea54bac78e9415fb39b36dae21",
+    "table6-pdf.csv": "2010df74e6558ecd2bfb751a75cf79606ed3fa54e88291fd1780b8de0270795f",
+    "table6-pmc.tsv": "d6a07fdc50b31cafa6f572e9801114d1449ea480f7a2c1aecec920fef3fa6eff",
+    "tests/unit/test_accounting.py": "0e88f9325b0bd54dfa0b2e55b06c0bda1527cb5948f7e063537147372c6ed173"
+  },
+  "recorded_at": "2026-11-19T15:44:30.865508+00:00",
+  "source_values_exposed_before_registration": true,
+  "version": "en04/reported-heatpump/1.0.0"
+}

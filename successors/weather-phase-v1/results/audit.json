@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "by_amplitude_K": {
+      "0": {
+        "FEASIBLE": 14,
+        "INFEASIBLE": 13
+      },
+      "1": {
+        "FEASIBLE": 11,
+        "INFEASIBLE": 16
+      },
+      "3": {
+        "INFEASIBLE": 27
+      },
+      "5": {
+        "INFEASIBLE": 27
+      }
+    },
+    "cases": 108,
+    "legacy_witnesses": 14,
+    "limits": 12,
+    "period_queries": 264,
+    "reserves": 27
+  },
+  "formal_proof_assistant": false,
+  "freeze_sha256": "df0e94591c610be0e4979ee5872ca90af31880ecbb9a334feeaecbd9bce0ce58",
+  "independent_period_boundary_certificates": 9,
+  "physical_validation": false,
+  "primary_scientific_modules_imported": false,
+  "rational_and_Decimal100_base_checks": 413,
+  "status": "PASS",
+  "study_sha256": "6e74d8af38dd3b23be73e4916cfb96de821d19c7e5582056e658506201532b2c",
+  "version": "en04/weather-phase/1.0.0"
+}

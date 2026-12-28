@@ -1,0 +1,35 @@
+{
+  "FND_validator_source_sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be",
+  "FND_version": "0.1.0",
+  "artifact_envelopes": 1,
+  "artifact_sha256": "58e5a826b9462f5327bf67239903a1e9e56562178242142bcf3ba7ddb4426a71",
+  "existing_environment_read_only": true,
+  "fresh_installation": false,
+  "helper_sha256": "47f61f3c8c3147ce5f9b2c379194f167eb2c49152b5bac8793b226e3471ff4c1",
+  "jsonschema_version": "4.24.0",
+  "numerical_study_executed_by_helper": false,
+  "physical_validation": false,
+  "raw_file_bindings": {
+    "card.json": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+    "freeze.json": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "matrix.json": "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+    "protocol.json": "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656",
+    "results/independent.json": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+    "results/study.json.gz": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b"
+  },
+  "referencing_version": "0.30.2",
+  "schema": "en04-causal-zone-contract-check/1.0.0",
+  "scope": "Six raw file pins, one ordinary FND-01 envelope and three malformed-reference/digest refusals only. Numerical acceptance is established separately.",
+  "status": "PASS_ENVELOPE_INTEGRITY",
+  "tamper_refusals": {
+    "missing_file": [
+      "path.unauthorized"
+    ],
+    "traversal": [
+      "path.unauthorized"
+    ],
+    "wrong_digest": [
+      "payload.digest"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "accessed_on": "2026-11-19",
+  "dataset_id": "EN-04:reported-heatpump:table6:1.0.0",
+  "evidence_class": "literature",
+  "limitations": [
+    "Before first complete automated matrix, after source exposure and informal arithmetic; no external preregistration or untouched holdout.",
+    "Independent nonnegative closed half-last-digit boxes,0.05kWh and0.005COP. Positive nominal input only for monthly ratio comparisons; zero-input0/0 remains undefined. Aggregate boxes include all12 printed cells. These are conditional representation boxes,not instrument error,coverage or confidence bounds.",
+    "R is a subterm of heating E;Q includes resistance heat. Q/(E-R) is an asymmetric-boundary diagnostic. (Q-R)/(E-R) additionally assumes unity electrical-to-heat bookkeeping. Neither is compressor-only COP or a physical intervention.",
+    "Normalized transcription of168 selected printed cells,24 facility-month records,one facility,two exposed test periods. One source assessor;independent human review pending. No original publisher-body bytes or hourly data.",
+    "Reported subsystem values are not prorated for missing dates. Mode boundary excludes some HVAC/whole-building loads;no complete-year SPF,native model calibration,causal cross-year savings or physical validation. Rights review pending."
+  ],
+  "parent_dataset_ids": [],
+  "payload": {
+    "artifact_id": "EN-04:reported-heatpump:1.0.0:table",
+    "hash_scope": "payload",
+    "locator": "successors/reported-heatpump-v1/table6-pmc.tsv",
+    "sha256": "d6a07fdc50b31cafa6f572e9801114d1449ea480f7a2c1aecec920fef3fa6eff"
+  },
+  "project_id": "EN-04",
+  "rights": {
+    "allowed_uses": [],
+    "basis": "Public primary source read;no independent redistribution-rights determination",
+    "redistribution": "requires_review",
+    "status": "unresolved"
+  },
+  "row_count": 24,
+  "schema_version": "0.1.0",
+  "sensitivity": "public_nonpersonal",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5865221/",
+  "source_version": "DOI10.1115/1.4037815:Table6:seven-selected-metrics:normalized-single-assessor-transcription-v1",
+  "split_policy": {
+    "deduplication_policy": "24unique reported month records,168selected cells;second representation is a transcription check,not another dataset",
+    "grouping_key": "facility-test-period-month (seven metric cells per record,not independent specimens)",
+    "holdout_access_policy": "All cells exposed before registration;no untouched holdout or independent replication",
+    "time_policy": "Y1July2013-June2014,Y2February2015-January2016;source column orderJuly-June retained without chronology claim"
+  },
+  "splits": [
+    {
+      "name": "Y1",
+      "record_ids": [
+        "Y1:Jul",
+        "Y1:Aug",
+        "Y1:Sep",
+        "Y1:Oct",
+        "Y1:Nov",
+        "Y1:Dec",
+        "Y1:Jan",
+        "Y1:Feb",
+        "Y1:Mar",
+        "Y1:Apr",
+        "Y1:May",
+        "Y1:Jun"
+      ]
+    },
+    {
+      "name": "Y2",
+      "record_ids": [
+        "Y2:Jul",
+        "Y2:Aug",
+        "Y2:Sep",
+        "Y2:Oct",
+        "Y2:Nov",
+        "Y2:Dec",
+        "Y2:Jan",
+        "Y2:Feb",
+        "Y2:Mar",
+        "Y2:Apr",
+        "Y2:May",
+        "Y2:Jun"
+      ]
+    }
+  ]
+}

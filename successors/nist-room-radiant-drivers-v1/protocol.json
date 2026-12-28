@@ -1,0 +1,13 @@
+{
+  "study": "en04/nist-room-radiant-drivers/1.0.0",
+  "dataset": "https://pages.nist.gov/netzero/data.html",
+  "parent_receipt_sha256": "1cf05436bdb01a4a548bcf0ff8b496653cd1b1a24c2ccf619df3917c3cf13814",
+  "question": "Can timely room, weather and HVAC observations replace or complement a delayed radiant reading in room-air forecasting?",
+  "cohort": "Reuse the exact aged parent training and two test rosters, including all screened prior readings and continuous target support, with 1, 2, 4 and 6 additional hours of radiant delay and 1 and 6 hours of forecast lead.",
+  "driving_features": ["outside_minus_current_air", "heat_pump_electrical_power", "supply_minus_return_air", "current_minus_previous_hour_air", "filtered_history_minus_current_air"],
+  "fit": "Fit room-specific exact least squares for the issue radiant-minus-air gap on the parent chronological Year 1 training set. Fit one common driver-only card per room and one driver-plus-stale-gap card per age and room. The stale coefficient is constrained to [0,1]. Include an intercept and no outcome-dependent selection. Use the parent micro-unit grid.",
+  "controls": "Preserve persistence, mean gap, stale-gap-only reconstruction and timely radiant. No new arm receives current radiant; only driver-plus-stale uses a radiant observation at least one additional hour old. Clip only the new proxy readings to the inherited 10–40 °C radiant screen and record clip counts.",
+  "rollout": "Use the inherited passive radiant forecast card. Hold each forecast's furnished radiant proxy, weather and HVAC for the full lead. The immediately preceding air reading is known by issue in all scored windows. Later air and radiant readings are unavailable to the proxy.",
+  "primary": "At one-hour lead and one-hour radiant delay, require driver-plus-stale to reduce room-air MAE versus both driver-only and aged-gap-only in both rooms and both years. Also report driver-only versus the training mean, reconstruction and room metrics, and descriptive daily signs at one-hour lead.",
+  "limits": "Same test house and reused matched test years. A withheld-channel comparison on archived complete windows, without actual missingness, independent building validation, changing future drives or measured control savings. Driver coefficients are predictive and do not identify heat flow."
+}

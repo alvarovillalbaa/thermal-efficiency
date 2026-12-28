@@ -1,0 +1,12 @@
+{
+  "status": "REFUSED",
+  "command": [
+    "python3",
+    "-B",
+    "scripts/analyze_continuous_comfort.py"
+  ],
+  "reason": "ValueError:native endpoint mismatch;unordered source gap box due default Decimal absolute rounding.",
+  "first_analysis_or_CSV_written": false,
+  "successor": "successors/continuous-comfort-v1.0.1",
+  "original_capture_and_independent_audit_preserved": true
+}

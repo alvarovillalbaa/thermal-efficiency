@@ -1,0 +1,27 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "090f5bbff5c92e7a41dec0b268b76d8f20f49da68a7f2921fd8c03e1edc1f7b0",
+    "check_radius.py": "53138bfb446a1c0e8b795fddb994222b85c7ffdce0ef76e27cfd1c164f810557",
+    "protocol.json": "021e37862938e79b8b1ecbe96d058717a3488798911edf0d9b305ca04db9adce",
+    "radius.py": "8db50a013feb15b09e633f3d284cb64f2b9a57a7603043f7aaedd5428dabb98f",
+    "run.py": "51b257ed158a024caf6e5f334ebe9883f9714a6a5b35cd5b2e1f6241c82f1b19",
+    "sources.py": "a786f7c9833503c8a7ce12b1f35e18b802e530ca10a146cacfbaaf14773f9da3",
+    "study.py": "c46977bdbb4f9c9586fbf90de4535aa656201d0be155d3c31d34c1828f407067",
+    "tests/test_joint.py": "efe317b637ea2e67586b3c0651031e3c906eba3657d5ffb9bb92dd9ca999b3de"
+  },
+  "recorded_at": "2026-11-25T00:14:59.618042+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/corner-comfort-v1/independent.py": "db8826589f70ff711e301ee0d248940336805e704fae19c189cdb5608090155f",
+    "successors/corner-comfort-v1/kernel.py": "d9e9009eac3f954605d9be0af9f117e2b5a7998dd27588ef16abf41baf01a90d",
+    "successors/corner-comfort-v1/record.py": "bc06cf24204f63f845f1a3dd06b92c1e3a950404c3ee5a0ca4d022dd622b7581",
+    "successors/heat-disturbance-v1/results/audit.json": "7ee99212259bd2e76ec6908b81152209a03fcbb78db284b09a79eda2d9bb3dcd",
+    "successors/heat-disturbance-v1/results/study.json": "973680626dc4437f52218b221aca212b7d1871447e0c6262da6d006159e5a711",
+    "successors/varying-parameters-v1/freeze.json": "4f0b00ab274a9058e341885325dc88c04aef24dbb8237de47e9b668f1286c34b",
+    "successors/varying-parameters-v1/protocol.json": "0e954e19839cca53584c89644a29a783b90eeebaaaef6cc756178b7aa0d0be05",
+    "successors/varying-parameters-v1/results/audit.json": "716216f93ef60a114e8d3bf2af2a9fda2ef9579f9305f41937f7f5baa32a6608",
+    "successors/varying-parameters-v1/results/study.json": "68b2ea44987a68dd8e9a1ff0d1f57adc66d0900e958a7ed263b36d4858bdfe55"
+  },
+  "version": "en04/joint-thermal-disturbance/1.0.0"
+}

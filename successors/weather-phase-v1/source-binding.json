@@ -1,0 +1,20 @@
+{
+  "owner_files": {
+    "AGENTS.md": "5b90547c1c593930014924ddcc3100e52ee0667ff25438b023e1b1becccba5f1",
+    "docs/references/model.md": "2f8b79dbd8ddf331192c7cf0a87f36573d4d167405563dd1aa69249b8a5eb469",
+    "docs/results/2026/11-19/compressor-cycle-findings.md": "8bdb411770f980db36755eb5fb44c7ff0dcc511e716e6756a81f0292eb947d92",
+    "docs/sources/EN-04-thermal-efficiency.md": "a6ea7c80460fba3b3e73044c802eb5bfaa6a5db1a8ed66ed9e73e5e1b4924a96",
+    "experiments/main-freeze.json": "9aefaa2beb7c386c87c4b37ae63828c481b600e9bd2ed9822b74d34bbc81f0d2",
+    "experiments/main-protocol.json": "448b37b971aa0ab9fe2f8d80b43362360937e781d59e5eb84e0cadc555774d51",
+    "results/calibration.json": "6d4f6e6f86f30f86bb99ae983cda6351f97d9f53f8c00ebb0ae02e71a2e3e509",
+    "src/thermal_efficiency/model.py": "14b625eb8e72b8e838f5c3f452076a8f57671bb5dbbca6ae2c9e53d8b0cb9d43",
+    "successors/compressor-cycle-v1/freeze.json": "caa56a28f3515ba33a5a01b6f411b5cfe7ee04aef50e01b59f419d91f991bfb7",
+    "successors/compressor-cycle-v1/inputs.json": "894512a05890dd5587cf78f19d1de5097a8edb744651880a9c76ae02a331a852",
+    "successors/compressor-cycle-v1/protocol.json": "5dc409b8bc01f719aadf767ef8cb6ec33fda4eed41fe71868019357745623311",
+    "successors/compressor-cycle-v1/reference.md": "bd95a4feffedfba15e2dbc116ec49bc9ceca319f059b6c1554404c0c2645d2e7",
+    "successors/compressor-cycle-v1/results/audit.json": "e1aaaeabe1d7eaf61d1b87e2d6c7442bb3ee30057b968bcf94465489f14f8aa0",
+    "successors/compressor-cycle-v1/results/study.json": "028673262187ee7bffd1c998d79051f0cb2a1e1db5ba7defc06cac5d4302d26a"
+  },
+  "source_type": "Authored RC card and retained constant-forcing outcomes; no new observations.",
+  "version": "en04/weather-phase/1.0.0"
+}

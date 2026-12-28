@@ -1,0 +1,216 @@
+{
+  "auxiliary_discontinuity_audit": {
+    "active_auxiliary_kwh_all_tiny_commands": "4.8",
+    "affected_paths": "warm-box warm_high32commands perarm; alternating16 perarm; counts/charges equal between affected arms",
+    "affected_slots": 4,
+    "exact_zero_midpoint_preference_positive_commands": 0,
+    "heat_label_threshold_kw": "1e-40",
+    "interpretation": "Actual positive finite commands pay active auxiliaries; absolute energy is not an ideal symbolic point-controller prediction.",
+    "threshold_changes_commands": false,
+    "tiny_positive_commands_all_software_slots": 96
+  },
+  "checks": {
+    "FND_envelopes": 1,
+    "FND_tamper_refusals": 3,
+    "core_authored_tests_per_runtime": 18,
+    "data_only_phase_ledger_fields": 1920,
+    "driver_mock_checks_per_runtime": 10,
+    "exact_independent_report_replay_runtimes": [
+      "Python3.12.14",
+      "Python3.11.16"
+    ],
+    "exact_primary_decoded_and_gzip_replay_runtimes": [
+      "Python3.12.14",
+      "Python3.11.16"
+    ],
+    "external_authored_adapter_comparisons_per_runtime": 2805,
+    "independent_selfchecks_per_runtime": 34,
+    "original_native_full_verifier_intervals": 31104,
+    "original_native_full_verifier_rows": 1296,
+    "original_native_tests": 22,
+    "original_verifier_CLI_historical_write_avoided": true
+  },
+  "files_sha256": {
+    "README.md": "0f9c21be22778d612ae61454d10a2350b7829f7f42b67227e30c46ec451e0624",
+    "docs/results/2026/11-17/causal-zone-contract-check.py": "47f61f3c8c3147ce5f9b2c379194f167eb2c49152b5bac8793b226e3471ff4c1",
+    "docs/results/2026/11-17/causal-zone-contract-command-receipt.json": "eabbb18d08cbc79a6055a02b037783cbe76964ba0bb3addaff3e7c113d44f42d",
+    "docs/results/2026/11-17/causal-zone-envelope-v1-findings.md": "b9ed2448ef299a1b1ec9280d03f56dc647d43f9ff7438c7db65e02b0a8a6e4ed",
+    "docs/results/2026/11-17/causal-zone-independent-authored-checks.json": "389242d6714d38ef7acfa509978cdf327a88c920c07f169b019ee08e51510683",
+    "docs/results/2026/11-17/causal-zone-independent-authored-checks.py": "cb210e98db8b16c776fc5292f9c95e62dd53b8d943b0182a04beb7613f33e684",
+    "docs/results/2026/11-17/causal-zone-independent-execution.json": "2039e8ec229f7cd214929dcfd59f7fd377ee907f990f190c411d50b0c8024482",
+    "docs/results/2026/11-17/causal-zone-independent-first-command.json": "654541a7873aece6411d43e7725d25b405247ce87c2f9cb905ea666035c89809",
+    "docs/results/2026/11-17/causal-zone-native-baseline-ns-correction.json": "a3d4de1bec99f994266fb9851c9ca803429037c9c211b43928f32c171ddc7a47",
+    "docs/results/2026/11-17/causal-zone-native-baseline.json": "c035652cdaf9838b16d561182f0cc333d33ed187f4338b01c5b55b61fcd17de2",
+    "docs/results/2026/11-17/causal-zone-prefreeze-checks.json": "6f6889028635b0109918053d153f329b8deb3112b203730b571a0b5ac815b970",
+    "docs/results/2026/11-17/causal-zone-prefreeze-peer-review.json": "3aa816add5a125a911f92b8ea2b0fc1d3b98a6d9d45022bc49c460e1c8e812cd",
+    "docs/results/2026/11-17/causal-zone-source-equality.json": "98f9ac3b2c62f5fc6f1460058266f34c0c40f3d10ce3eb58377cfb5fa6d34a35",
+    "successors/causal-zone-envelope-v1/README.md": "431a963ee407d54b7503827b4950ae0e4c24ba06853aba2fdaa14bc8bc2b5ce5",
+    "successors/causal-zone-envelope-v1/card.json": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+    "successors/causal-zone-envelope-v1/causal_zone.py": "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16",
+    "successors/causal-zone-envelope-v1/freeze.json": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "successors/causal-zone-envelope-v1/independent_check.py": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+    "successors/causal-zone-envelope-v1/matrix.json": "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+    "successors/causal-zone-envelope-v1/protocol.json": "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656",
+    "successors/causal-zone-envelope-v1/reference.md": "03475e1bcf984c779b12bf9f435d4eace85d03ce09597d5b6ba930a6952f4ea2",
+    "successors/causal-zone-envelope-v1/results/contract-validation.json": "5a2b75e0feb954152421174effe5845552ffeb7b70522ebd8ad2c1a39d60c454",
+    "successors/causal-zone-envelope-v1/results/independent.json": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+    "successors/causal-zone-envelope-v1/results/replay.json": "930cf943ec0c554357f57b83361ca89ee4303d0f279424b385c23e2d9f4849c9",
+    "successors/causal-zone-envelope-v1/results/study.artifact.json": "58e5a826b9462f5327bf67239903a1e9e56562178242142bcf3ba7ddb4426a71",
+    "successors/causal-zone-envelope-v1/results/study.json.gz": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+    "successors/causal-zone-envelope-v1/results/summary.json": "79836c2447bc7059cfdabfe119874ebab0ef3411bc92c32bcc92dc56e315471e",
+    "successors/causal-zone-envelope-v1/study.py": "e8084a4fee282a5d97674f5b770d192e118e285e78d6bade6fcacfe9bbfaa7fd",
+    "successors/causal-zone-envelope-v1/tests/test_causal_zone.py": "e5842ba9094287481f5cf652858b82603cfbd93830d80f98f5bc2941a7dad17f"
+  },
+  "finite_execution_maxima": {
+    "max_checkpoint_error_c": "3.2E-77",
+    "max_energy_balance_residual_kwh": "2.4971180200552144030912694786282371897933692126580760177123367852980166277193627E-78",
+    "max_temperature_residual_c": "3.2E-77"
+  },
+  "first_registered_capture": {
+    "attempts": 1,
+    "case_status_counts": {
+      "certified_bracket": 3,
+      "standby_feasible": 3
+    },
+    "compressed_bytes": 850435,
+    "compressed_result_sha256": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+    "exit_code": 0,
+    "finite_supported_rollouts": 48,
+    "freeze_sha256": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "paired_software_rows": 24,
+    "quarter_rows": 9216,
+    "rollout_slots": 48,
+    "scheduled_cases": 6
+  },
+  "independent": {
+    "certificate_membership_tolerance": "0",
+    "comparison_count": 358199,
+    "errors": [],
+    "imports_primary_implementation": false,
+    "maximum_absolute_numeric_difference": "4.6280118409070456467094257062492786801368508934811435295507632647370479189109173958877656142444328654533547400E-76",
+    "precision": 110,
+    "retained_cases": 6,
+    "retained_pairs": 24,
+    "retained_slots": 48
+  },
+  "limits": {
+    "commits_branches_pushes_or_publication": false,
+    "dedicated_store_capacity_kwh": "0",
+    "downstream_stateful_admission": false,
+    "empirical_validation": false,
+    "energy_optimum": false,
+    "fresh_installation": false,
+    "hardware_or_control_authority": "none",
+    "hosted_CI": false,
+    "new_dependencies_or_environments": false,
+    "new_independent_empirical_confirmation": false,
+    "physical_measurements": 0,
+    "recovered_laptop_data_inspected_or_merged": false,
+    "source_export": "pending_storage_reserve",
+    "strict20C_service_equivalence": false
+  },
+  "outcome_cases": [
+    {
+      "bracket_width_kw": "0",
+      "cap_lower_kw": "0.02",
+      "cap_queries": 2,
+      "cap_upper_kw": "0.02",
+      "case_id": "heating-mild-nominal",
+      "lower_endpoint_infeasible": false,
+      "realized_pair_delta_electrical_kwh_range": [
+        "-0.402358016212429980757406867231400527248019337279165653791265916458226759518009",
+        "-0.402358016212429980757406867231400527248019337279165653791265916458226759518009"
+      ],
+      "status": "standby_feasible",
+      "upper_endpoint_feasible": true
+    },
+    {
+      "bracket_width_kw": "0.000099029541015625",
+      "cap_lower_kw": "0.274604949951171875",
+      "cap_queries": 19,
+      "cap_upper_kw": "0.2747039794921875",
+      "case_id": "heating-mild-box",
+      "lower_endpoint_infeasible": true,
+      "realized_pair_delta_electrical_kwh_range": [
+        "-0.23746393499521499087176357766995197011911177034361393272455250985598353955959",
+        "0.002039109900329956137830505458519939223903170230433309957296991036319707729512"
+      ],
+      "status": "certified_bracket",
+      "upper_endpoint_feasible": true
+    },
+    {
+      "bracket_width_kw": "0.000099029541015625",
+      "cap_lower_kw": "0.874822998046875",
+      "cap_queries": 19,
+      "cap_upper_kw": "0.874922027587890625",
+      "case_id": "heating-cold-nominal",
+      "lower_endpoint_infeasible": true,
+      "realized_pair_delta_electrical_kwh_range": [
+        "0.00295510164579058343010234698550250364454692786769298484732683290552909315981",
+        "0.00295510164579058343010234698550250364454692786769298484732683290552909315981"
+      ],
+      "status": "certified_bracket",
+      "upper_endpoint_feasible": true
+    },
+    {
+      "bracket_width_kw": "0.000099029541015625",
+      "cap_lower_kw": "1.037726593017578125",
+      "cap_queries": 19,
+      "cap_upper_kw": "1.03782562255859375",
+      "case_id": "heating-cold-box",
+      "lower_endpoint_infeasible": true,
+      "realized_pair_delta_electrical_kwh_range": [
+        "-0.001083423360332420711728702931164181012264404038218227007749828322925834915409",
+        "0.006285156047990611552112567169244442825074543803463639204095979514537594461289"
+      ],
+      "status": "certified_bracket",
+      "upper_endpoint_feasible": true
+    },
+    {
+      "bracket_width_kw": "0",
+      "cap_lower_kw": "0.02",
+      "cap_queries": 2,
+      "cap_upper_kw": "0.02",
+      "case_id": "heating-warm-nominal",
+      "lower_endpoint_infeasible": false,
+      "realized_pair_delta_electrical_kwh_range": [
+        "-0.414842084952616290481392463098583541448724145521279610103211530117288569576999",
+        "-0.414842084952616290481392463098583541448724145521279610103211530117288569576999"
+      ],
+      "status": "standby_feasible",
+      "upper_endpoint_feasible": true
+    },
+    {
+      "bracket_width_kw": "0",
+      "cap_lower_kw": "0.02",
+      "cap_queries": 2,
+      "cap_upper_kw": "0.02",
+      "case_id": "heating-warm-box",
+      "lower_endpoint_infeasible": false,
+      "realized_pair_delta_electrical_kwh_range": [
+        "-0.42208260826165788851796259666627274603527099992606464849846765102498094366301",
+        "0"
+      ],
+      "status": "standby_feasible",
+      "upper_endpoint_feasible": true
+    }
+  ],
+  "pair_counts_are_independent_samples": false,
+  "paired_energy_sign_counts": {
+    "negative": 15,
+    "positive": 8,
+    "zero": 1
+  },
+  "preservation": {
+    "native_exact_ns_correction_preserves_original_receipt": true,
+    "native_hash_size_exact_ns_checked_before_main": 18,
+    "new_frozen_files_unchanged": 9,
+    "old_fixed_temperature_graph_or_surrogate_outcomes_overwritten": false,
+    "prefreeze_development_checker_findings_retained": true
+  },
+  "recorded_at": "2026-11-17T04:29:18.488980+00:00",
+  "schema": "en04-causal-zone-owner-verification/1.0.0",
+  "scientific_boundary": "Invented scalar held-input RC model; real-valued causal robust feasibility with finite execution supports, no equipment validation.",
+  "status": "PASS_REGISTERED_MODEL_CERTIFICATES_AND_EXECUTIONS",
+  "study_id": "EN04-causal-zone-envelope-v1"
+}

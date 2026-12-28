@@ -1,0 +1,36 @@
+{
+  "artifact_id": "EN-04:a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+  "artifact_type": "CausalZoneEnvelopeStudyGzip",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "The payload digest covers raw compressed study.json.gz bytes. This helper does not decompress, replay or numerically validate the study.",
+    "Freeze, study, independent-report, card, matrix and protocol raw digests are checked separately against caller-supplied pins. FND-01 itself verifies the primary payload locator, not digest-only source_refs.",
+    "Authored numerical certificates and finite executions do not establish physical equipment validation, human comfort qualification, independent empirical confirmation or control authority.",
+    "Hashes do not authenticate authorship, data rights, registration chronology or trusted storage-owner rewrites. No installation or source-export proof is supplied."
+  ],
+  "payload_path": "study.json.gz",
+  "payload_schema": "en04-causal-zone-study/1.0.0",
+  "payload_sha256": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+  "producer_version": "en04-causal-zone-study/1.0.0",
+  "project_id": "EN-04",
+  "provenance": {
+    "created_at": "2026-11-17T04:25:31.586120Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "source_refs": [
+      "freeze.json SHA256 ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+      "results/study.json.gz SHA256 a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+      "results/independent.json SHA256 5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+      "card.json SHA256 8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+      "matrix.json SHA256 5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+      "protocol.json SHA256 da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "temperature": "degC",
+    "time": "h"
+  }
+}

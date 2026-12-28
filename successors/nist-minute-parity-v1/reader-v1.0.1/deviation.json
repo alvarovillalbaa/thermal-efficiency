@@ -1,0 +1,14 @@
+{
+  "version":"en04/nist-minute-parity/reader-deviation/1.0.1",
+  "parent_freeze_sha256":"f5ea6df4c80b3b3df8c506bd7a0dd54c2c2dca95c71fbf19d3008160bf136e2c",
+  "parent_outcome":"The first capture stopped at the minute-header assertion before parsing a complete prefix or producing any comparison report. Native minute files have two additional columns,DayOfWeek and TimeStamp_Count. Hourly files omit them.",
+  "preserved_failure":"../../../docs/results/2026/11-21/nist-minute-parity-first.json",
+  "change":"Explicitly admit exactly the two observed auxiliary names. Retain their literal values,source positions and all-column stream hashes;use only the unchanged ten registered HVAC channels for arithmetic. Reuse original clock,coordinate,numerical-envelope,comparison and audit arithmetic through pinned parent modules.",
+  "auxiliary_validity_semantics_inferred":false,
+  "sources_or_hourly_values_changed":false,
+  "hypotheses_thresholds_targets_or_missing_policy_changed":false,
+  "complete_first_matrix_exposed_before_correction":false,
+  "headers_exposed_before_correction":true,
+  "new_independent_confirmation":false,
+  "physical_admission":"HOLD"
+}

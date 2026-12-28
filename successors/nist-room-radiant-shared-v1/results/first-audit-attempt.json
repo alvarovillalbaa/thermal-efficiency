@@ -1,0 +1,10 @@
+{
+  "status": "FAIL",
+  "study_sha256": "39a6eafd98f41b748dd271bbcc42abcb175b509793412dbe441dca44ca481f32",
+  "freeze_sha256": "1c409a1a8ab0518406559cf0c2b8825bc77037a19d2d0802a2856ddd1ebb4621",
+  "audit_method_sha256": "6b8876035c0f04618ccdf46cb715b72918a77e136019f98fb073b465b70defff",
+  "python": "3.12.14",
+  "first_exception": "ValueError: fixed study and coordinate order",
+  "cause": "The record's JSON room-order list was compared directly with the ordered tuple returned from the independent source decoder. The labels and their order agree. The check returned false before comparing any block choices, budgets or measurements.",
+  "retention": "Keep the original freeze, study and audit method. Correct only the in-memory JSON room-order representation in a separate audit version."
+}

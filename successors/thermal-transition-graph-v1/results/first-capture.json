@@ -1,0 +1,12 @@
+{
+  "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:successors/thermal-transition-graph-v1 EXISTING_PYTHON -B successors/thermal-transition-graph-v1/thermal_graph.py --out successors/thermal-transition-graph-v1/results/graph.json",
+  "coordinated_registration_sha256": "19a9861b1eddf21c858375028690759d92d84d4cd371d1be8015ef5e1520e0dc",
+  "ended_at_utc": "2026-11-16T23:46:23.587313Z",
+  "local_date": "2026-11-17",
+  "phase": "First registered EN04 thermal graph capture after coordinated three-stage freeze",
+  "python": "3.12.14 existing compatible interpreter, no environment mutation",
+  "returncode": 0,
+  "started_at_utc": "2026-11-16T23:46:23.124430Z",
+  "stderr": "",
+  "stdout": "{\"artifact_id\": \"55112308ae712a716b0df721d27514686345af9f4b9a9c40661fad1164732c5e\", \"attempted_transitions\": 7056}\n"
+}

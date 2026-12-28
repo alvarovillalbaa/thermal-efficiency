@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "study": "en04/nist-room-coupling/1.0.0",
+  "scope": "One-hour retrospective forecasts in two rooms of a single NIST test dwelling. The capacity ratios are scenarios and the fitted terms do not identify physical conductance.",
+  "source": {
+    "dataset": "https://pages.nist.gov/netzero/data.html",
+    "transfer_receipt_sha256": "1a364012cf474026667c13af962b3820c199d9325dfd768f25f940e1f86f543a",
+    "year1_training_pairs": 4270,
+    "year1_test_pairs": 4286,
+    "year2_test_pairs": 8395,
+    "common_months_year1_pairs": 3555,
+    "common_months_year2_pairs": 3358
+  },
+  "primary": {
+    "criterion_met": false,
+    "equal_capacity_exchange_K_per_K_per_step_rounded": 0.032573,
+    "comparison": "Equal-capacity passive exchange minus zero-exchange MAE, February–June, in mK",
+    "year1": {"living_room": 0.328, "master_bedroom": 1.093},
+    "year2": {"living_room": -0.146, "master_bedroom": 4.057}
+  },
+  "checks": {
+    "frozen_files": 6,
+    "production_python": "3.12.14",
+    "independent_fit_certificates": 5,
+    "independently_recomputed_forecast_score_blocks": 96,
+    "exact_capacity_weighted_exchange_balances": 38043,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 74,
+      "bytes": 23935795,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true
+    },
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 22,
+    "owner_git_diff_check": "PASS",
+    "owner_native_verification": {
+      "replayed_rows": 1296,
+      "verified_intervals": 31104,
+      "verified_envelopes": 3,
+      "exact_trajectory_replay": true,
+      "historical_receipt_timing_written_by_native_cli": true,
+      "historical_receipt_restored_byte_identical": true,
+      "historical_receipt_sha256": "fe20272e79ae219075a6663a18a5d843a6f834bb6f6e2d801f6cb0abf123c683"
+    }
+  },
+  "files_sha256": {
+    "successors/nist-room-coupling-v1/freeze.json": "27b418e8afd2dedfcfe4a17a1aa0a2f63b00cda5d4a64fcf0ab5d297284f0f00",
+    "successors/nist-room-coupling-v1/results/first-attempt.json": "957b032caf36824a5ada6f521bc0e3ab5c99b199f84bb856d2c07c49e32b88eb",
+    "successors/nist-room-coupling-v1/results/study.json": "bf6d3b808e36fe70e4c99840669178ea85177cfbc1b4b5961c8f8176799ac6d1",
+    "docs/results/2026/11-25/nist-room-coupling-findings.md": "c48aaeb8bccd27e99208d21020dc39790cb0aae30a4097a011a27d536800d5f1"
+  }
+}

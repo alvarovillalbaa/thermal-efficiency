@@ -1,0 +1,19 @@
+{
+  "version": "en04/nist-room-day-bands/1.0.0",
+  "question": "How do Year 1 marginal and simultaneous daily temperature bands transfer to Year 2, and how often do they resolve an excursion from a stale room reading?",
+  "registration": "Earlier endpoint error summaries are known. Freeze complete-day admission, band sizes, target grouping and excursion scoring before reconstructing the new comparisons.",
+  "transfer_receipt_sha256": "1a364012cf474026667c13af962b3820c199d9325dfd768f25f940e1f86f543a",
+  "forecast_delay_extra_hours": 1,
+  "horizons_hours": [1, 12],
+  "calibration_target_dates": ["2014-02-01", "2014-07-01"],
+  "transfer_target_dates": ["2015-02-01", "2016-02-01"],
+  "primary_transfer_target_dates": ["2015-02-01", "2015-07-01"],
+  "target_date_boundary": "UTC dates, inclusive start and exclusive end. The target timestamp is the finish of the measured target hour. Every admitted day contains the same 24 target timestamps at both leads and in both rooms. Keep counts for days with no admitted endpoint and days with incomplete endpoints. Availability and path screens use the unchanged parent.",
+  "rank_level": "9/10",
+  "positive_scale_floor_K": "1/1000000",
+  "diagnostic_excursion_K": "1/2",
+  "bands": "Keep all four fixed forecast arms. Fit each marginal symmetric half-width using the order statistic at ceil(0.9*(n+1)) on absolute calibration endpoints in its room/lead group, subject to the positive floor. For each lead fit a multiplier at the same rank on the per-day maximum absolute error divided by its marginal half-width across both rooms. Fit a joint multiplier on the maximum across both leads. Retain rank identities, day maxima and fixed half-widths. Never fit Year 2.",
+  "primary": "Use the age-aware delayed-driver arm on February-June Year 2. Report coverage of all 96 targets on a complete target day for marginal, per-lead-day and joint-day sizing. The joint-day target is at least 90 percent of admitted Year 2 days. For each room at one hour, score how often the fixed intervals certify that the actual target stays within 0.5 K of the stale observation, and how often those inside declarations miss an actual excursion.",
+  "secondary": "Retain all four forecast arms, both leads and both Year 2 partitions. Score endpoints and complete-day simultaneous coverage by lead and jointly. An interval entirely inside the excursion band declares inside. An interval strictly outside on one side declares outside. All other intervals abstain. Keep inside/outside errors and underlying observed excursions. Report complete-day admission and score full Year 2 separately.",
+  "limits": "Finite descriptive transfer within an archived single-house campaign. Repeated days, rooms and overlapping forecasts are dependent. The rank rule does not imply an empirical probability guarantee across years. Actual occupancy, comfort, HVAC interventions and prospective operational authorization remain outside the study."
+}

@@ -1,0 +1,11 @@
+{
+  "study": "nist-room-radiant-radius-v1",
+  "parent_receipt_sha256": "7587f46697f989c04a22d9d748b56c0427a2967bab0670d2cba996dc96c86a54",
+  "calendar": "year2/0",
+  "spacing_h": 19,
+  "excluded_radius_uK": 6,
+  "maximum_search_nodes_per_trial": 1000000,
+  "maximum_count_trials": 12,
+  "count_weight_reference": [7, 0, 2, 0],
+  "count_penalties": [500, 1000, 2500, 5000, 10000, 25000, 50000, 100000]
+}

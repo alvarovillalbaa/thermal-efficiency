@@ -1,0 +1,27 @@
+{
+  "version": "en04/nist-room-drift/1.0.0",
+  "question": "Does the observed outdoor–indoor temperature gradient reduce next-hour room-temperature error on later low-HVAC-power observations in NIST's Year 1 test facility?",
+  "registration": "Environmental bodies were checked by hash and header only before fixing this design. The Year 1 HVAC archive was previously exposed in other studies. Freeze before numerical training, screening or scoring of the joined record.",
+  "dataset": "NIST NZERTF Year 1",
+  "start": "2013-07-01T00:00:00-04:00",
+  "cut": "2014-01-01T00:00:00-05:00",
+  "end": "2014-07-01T00:00:00-04:00",
+  "indoor_columns": {
+    "living_room": "IndEnv_RoomTempLRTemp",
+    "master_bedroom": "IndEnv_RoomTempMBRTemp"
+  },
+  "outdoor_column": "OutEnv_OutdoorAmbTemp",
+  "power_columns": ["HVAC_HeatPumpIndoorUnitPower", "HVAC_HeatPumpOutdoorUnitPower"],
+  "indoor_screen_degC": [10, 40],
+  "outdoor_screen_degC": [-40, 55],
+  "low_power_limit_W": 200,
+  "admission": "Join by exact UTC instant, retain original timestamps and denominators, and keep only pairs of adjacent registered hour labels inside the same date partition. Both rows must be present in all sources. Both room readings and origin outdoor dry bulb must be within the stated authored screens. Both HVAC power channels must be nonnegative and their sum at each label must be at most 200 W. Never infer that every minute was off. No imputation.",
+  "model": "Fit each room independently to the training pairs only. Compare zero drift, constant mean drift, and one-hour increment b + a*(outdoor_origin - room_origin) with a in [0,1]. For both fitted models use squared error on past increments. Test inputs are only the origin room and outdoor values. The later equipment report determines retrospective cohort membership, never the prediction.",
+  "evaluation": "Train on July through December 2013. Evaluate on January through June 2014, without re-fitting. Score mean and maximum absolute errors and matched improvements relative to persistence, both pooled within a room and by origin month. Primary comparison requires lower pooled MAE than persistence and constant drift in both rooms.",
+  "limits": "Single test house with prescribed virtual occupancy. The study uses hour-labelled published averages and assumes the origin record is available before forecasting the next. HVAC electrical power is neither thermal output nor a reversible intervention. No equipment efficiency, controller safety or demand-flexibility offer is established.",
+  "bound_existing": {
+    "hvac": {"path": "successors/nist-source-body-v1/raw/hvac-y1.csv", "sha256": "7d31e46a69895c195daedee1f154d855c1a7b7b48338fce336df0d051379e"},
+    "metadata": {"path": "successors/nist-source-body-v1/raw/metadata-y1.csv", "sha256": "9380ed87f1187813b405259beb267aa4abb23431d090b7f2b2baf75c3cb50aec"},
+    "publisher_index": {"path": "successors/nist-source-body-v1/raw/hashes-current.csv", "sha256": "8b261dd12b4d011a9d7bd568034e4f5e9db48ad82126fee08c3058c5d7705232"}
+  }
+}

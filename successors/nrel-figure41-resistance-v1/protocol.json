@@ -1,0 +1,20 @@
+{
+  "study": "en04/nrel-figure41-resistance/1.0.0",
+  "parent_verification_sha256": "53a42bc1d6e66e7d36072d8cbe7dbd95ed9a985d3824e46ac5d17f430d4717d2",
+  "report_doi": "10.2172/1973090",
+  "report_sha256": "f7510152d7f8597e38ccdccf86a58f410d8fb6a8012ede8116b1ffc5186c3ff5",
+  "pdf_page_one_based": 72,
+  "panels_pdf_objects": [[1,436],[2,438],[4,444],[5,446],[6,448],[7,450],[8,452],[10,454],[11,456],[12,458],[13,440]],
+  "temperature_bin_edges_f": [-5,0,5,10,15,20,25,30,35,40,45,50,55],
+  "axis_top_kwh_default": 800,
+  "axis_top_kwh_site_8": 1750,
+  "axis_span_allowance_pixels": 1,
+  "bar_span_allowance_pixels": [1,2,3],
+  "reference_allowance_pixels": 2,
+  "axis_dark_threshold": 40,
+  "axis_scan_columns": [100,420],
+  "axis_minimum_dark_pixels": 250,
+  "colour_channel_margin": 18,
+  "centre_column_radius": 1,
+  "expected_pairs": 55
+}

@@ -1,0 +1,22 @@
+{
+  "version": "en04/terminal-inventory/1.0.0",
+  "question": "What terminal thermal inventory remains in all324accepted48h finite-start cases,and which exact phase-dependent initial states close unchanged heat commands within their bands and continuous comfort?",
+  "registration": "Local source/code/theory/authored controls frozen before the complete matrix. All earlier source outcomes exposed; no external preregistration,empirical holdout or new measurement.",
+  "cases": 324,
+  "schedules": 27,
+  "weather_roles": 108,
+  "horizon_h": "48",
+  "weather_period_h": "24",
+  "maximum_scheduled_holds": 4096,
+  "maximum_report_bytes": 2097152,
+  "maximum_new_evidence_bytes": 8388608,
+  "storage": "Preflight failed:5GiB free against34GiB required. No installation,export,build,worktree,database or environment copy. Only bounded stdlib calculations and records with existing runtimes; no storage exception.",
+  "primary": "Inherited64bit rational positive-series exponential; center from terminal nominal residual divided by1-exp(-48/tau). Closed path evaluated as nominal+decay*center.",
+  "audit": "Inherited96bit alternating-series exponential,independent pi/square root and independent schedule construction. Closed path propagated directly from its fixed-point initial interval. Shared source joins and exact interval operations; independently enclosed numerical paths,not independent physical evidence.",
+  "certificate": "Sharp terminal residual support over independent initial offset/weather phase. Unique phase-correlated terminal-closing family; continuous all-phase comfort follows from monotonic closed nominal base on each constant-heat hold and constant periodic weather radius. Initial-band support and comfort have separate quantifiers.",
+  "failure_policy": "Retain every source role and first outcome. Strict signs require separated rational bounds; unresolved arithmetic boundaries remain unresolved. A counterexample over the closing family need not lie in the permitted initial band. No midpoint is promoted to an exact closing state.",
+  "limits": "Fixed48h horizon only. Tail hold may be truncated; repeated schedule/dwell validity is unproved. No phase sensing,physical initialization,feedback,probability,all-time stability,parameter uncertainty,COP,electricity saving,downstream admission or operating authority.",
+  "physical_validation": false,
+  "new_measurements": 0,
+  "operating_authority": "none"
+}

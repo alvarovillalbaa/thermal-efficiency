@@ -1,0 +1,18 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "39532392aa5e693a0baaf98b91b2323477efb5d3336ffd859522fb9cb9d7b28e",
+    "audit.py": "e6aca3ca6c0fcfa3256d6e501a6534e779406bd730980ca7e49c6cce294a06f3",
+    "common.py": "cfab26bd00d813ee9fb8ae98b57035138de4676085bdac70d8849697b7a32b6f",
+    "inputs.json": "b7ef1b564e56917fbbed28b7afb6d8c5e66d1e54f1458b69cb8642e2172398cb",
+    "kernel.py": "0173c9b9f9a1a35934f97870c1533ddf0026c4b2f30a4d63b1293f149c791ff7",
+    "protocol.json": "daf356b59cc112beca5355f6bee994f5aded2f856c977e72c54fb94878cffe23",
+    "reference.md": "49d46c8dc1c9441c90bed6acbb7f1d33c1a64bebf9627b613d4e6f7af2573c7e",
+    "source-binding.json": "08297675b4e3a3c5b461d97b4b64dcdf25dd710a26cdc6807556d7fd46419b97",
+    "study.py": "593955ff761fb767ab6e94431ea2d518c88601c4eca9cc309d2a5dd04629a47f",
+    "tests/test_weather.py": "1b6ae97651b094aedf9bb53d5d95197e33fb6f94c6d74d38696e67cfb48b092b"
+  },
+  "local_freeze_before_first_capture": true,
+  "recorded_at": "2026-11-19T06:13:17.561297+00:00",
+  "version": "en04/weather-phase/1.0.0"
+}

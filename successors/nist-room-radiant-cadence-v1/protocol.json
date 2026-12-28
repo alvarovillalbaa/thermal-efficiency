@@ -1,0 +1,19 @@
+{
+  "study": "en04/nist-room-radiant-cadence/1.0.0",
+  "dataset": "https://pages.nist.gov/netzero/data.html",
+  "parent_receipt_sha256": "fcab6e3a64338260cb21dee82c46de1fe1e35fa13b2f463056bd5e41fbda3e3a",
+  "question": "Over both rooms and years, what hourly forecast accuracy survives regular thinning of radiant updates at every possible schedule phase?",
+  "preregistered_context": "An availability-only scan found that the issue radiant readings were valid for both rooms on all air-and-driver-eligible Year 1 and Year 2 test issues. No cadence forecast error was inspected before this freeze.",
+  "cohort": "Score the inherited February through June UTC tests at 1 and 6 hours. Require the warmed air and issue-driver tape at issue, one prior hour for driver features, and uninterrupted support through the target. Do not screen the test roster on past, issue or later radiant availability. Report actual per-room issue coverage and retain missing/invalid states.",
+  "cadence_hours": [1, 2, 3, 4, 6],
+  "maximum_mae_penalty_K": "0.010",
+  "maximum_p95_penalty_K": "0.020",
+  "phase": "Poll at UTC issue hours for which hour modulo cadence equals the designated phase. Every phase is evaluated, with the same two rooms' schedule. Each scheduled sample uses the inherited publisher label one hour before its issue time. Report scheduled opportunities among scored issues, not a hardware energy or communication saving.",
+  "policies": {
+    "gap_between_polls": "Use the current measured radiant value when polled and valid. Between polls, re-anchor the radiant-minus-air gap from the most recent scheduled slot onto current air. Use only that slot and its already-issued air value. Clip the inferred radiant value to the inherited screen. If its reading or air value is unavailable, use the locked driver-only estimate.",
+    "drivers_between_polls": "Use the current measured radiant value when polled and valid. Use the locked driver-only estimate on all other issues, including a missed poll."
+  },
+  "controls": "Compare to measured hourly with driver fallback, always driver-only, and room-air persistence on the same issues. Do not refit. Retain the frozen passive held-radiant rollout with issue weather/HVAC held fixed for the entire lead.",
+  "primary": "At each lead and for each policy, report all phase results and the longest tested cadence whose MAE and absolute p95 exceed the matched hourly comparator by no more than 0.010 K and 0.020 K respectively in every phase, room and year. Also report whether each cadence stays below always-driver MAE in all comparisons and the worst penalties. Thresholds describe this replay comparison.",
+  "limits": "Deterministic withholding of already archived readings under every clock phase. No measured device sampling duty, actual outage response, other houses, deployment-level accuracy or energy savings. Sensor and forecast changes are descriptive; overlapping windows and years from the same building are not independent."
+}

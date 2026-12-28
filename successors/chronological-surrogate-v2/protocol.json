@@ -1,0 +1,23 @@
+{
+  "protocol_id": "en04-chronological-surrogate-v2.1",
+  "stage": "exploratory_correction",
+  "supersedes_evaluator": "thermal_efficiency.surrogate",
+  "baseline_protocol": "experiments/surrogate-protocol.json",
+  "baseline_data": "results/calibration.json",
+  "analysis": "Refit the unchanged Euler RC equations on the previously observed synthetic calibration data; reassess the same previously observed holdout with strict registered-group and trajectory validation. No fresh independent holdout is claimed.",
+  "registered_groups": "Require every declared group and reject all undeclared groups in calibration and holdout.",
+  "chronology": "Within each group require ordered unique contiguous UTC intervals, duration agreement within 1e-9 h and state continuity within 1e-9 degC. Calibration ends at or before the cutoff; holdout starts at or after it.",
+  "thresholds": "Use the original pre-fit thresholds and equal-row error aggregation unchanged. Passing only establishes the synthetic numeric criterion; it grants no control authority.",
+  "challenge_cases": [
+    "unregistered_group",
+    "missing_registered_group",
+    "reordered_intervals",
+    "duplicate_interval",
+    "duration_mismatch",
+    "state_discontinuity",
+    "nonfinite_target"
+  ],
+  "failure_policy": "Malformed trajectories must raise ValueError; retain the original assessment and all failed model tolerances. Never sort, drop rows, interpolate gaps or reset state.",
+  "deviation": "Independent review after the initial exploratory reassessment found that model thresholds could be changed while retaining the original protocol hash. Version 2.1 binds a deep copy of the complete protocol and all fitted model fields; evaluation rejects changed criteria, coefficients or metadata. The initial version and outcome are preserved in history/unbound-v2-source.tar.gz and history/initial-assessment.json. No numerical equation or original frozen study changes.",
+  "provenance_checks": "Recompute the complete protocol hash and fitted-model hash before evaluation; verify mirrored registration fields. Return protocol, model, calibration-data and holdout-data hashes. Hashes establish record identity, not signed authenticity."
+}

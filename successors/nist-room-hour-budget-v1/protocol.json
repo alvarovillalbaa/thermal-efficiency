@@ -1,0 +1,16 @@
+{
+  "study": "en04/nist-room-hour-budget/1.0.0",
+  "prior_receipt_sha256": "4958672783c808f30158dec6bb718269ee8166b332eb1ccf4d5d876bb6cfe101",
+  "target_days": 132,
+  "issue_roles": 6336,
+  "horizon_h": 12,
+  "excursion_K": "1/2",
+  "false_date_cap_per_UTC_month": 2,
+  "room_hour_multipliers": [1, 2, 4, 8],
+  "allocations": ["shared_month", "per_day"],
+  "primary": "Use the direct peak score and separate Year 1 month-room cutoffs. With no added label delay compare both clock definitions under a four-false-room-hour monthly cap. Compare a shared monthly pool with two reserved room-hours per target day and the prior date-only policy.",
+  "secondary": "Retain all three scores, both cutoff families, both clocks and all three delivery delays. Compare 2, 4, 8 and 16 monthly false room-hours across both allocations. For every role require the old two-date bound and the new room-hour bound. Report declarations, false declarations, dates, admission counts, daily concentration and measured hourly exceedance.",
+  "events": "Preserve exact archived order and timezone. Release observations at or before issue time before each admission. A false result retains its date reservation and spends a room-hour slot. A correct result releases its slot. Retain the prior stop on a confirmed false date. In the shared-month policy, unresolved calls plus confirmed false calls use monthly room-hour slots. In the per-day policy, each target day gets its own slots, and the original monthly date reservation also applies.",
+  "severity": "Sum the positive excess above 0.5 K across the twelve one-hour recorded means in each accepted false path. Report the maximum excess and the sum in K h, counting a measurement once for each issued path that includes it.",
+  "scope": "Reused measured paths and frozen forecasts from one test house. Delays are hypothetical. Neither the counts nor the hourly averages establish independent test-house transfer, continuous discomfort or energy savings."
+}

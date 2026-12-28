@@ -1,0 +1,61 @@
+{
+  "protocol_id": "en04-thermal-transition-graph-v1",
+  "schema": "en04-thermal-transition-graph/1.0.0",
+  "question": "Which original-plant hourly thermal-store transitions preserve exactly the same20C useful service for joint thermal/site-battery dispatch?",
+  "classification": "Exploratory reuse of three invented forcing schedules; no new measured or independent confirmatory units",
+  "authorship": {
+    "inputs": "Retained authored T2 plant/maps/forcing from thermal-response-exchange-v1; not observed equipment data",
+    "new_work": "Finite transition enumeration with unchanged original heating equations",
+    "rights": "No new data acquisition, provenance authentication or license grant"
+  },
+  "reference_exchange": {
+    "path": "successors/thermal-response-exchange-v1/results/producer.json",
+    "file_sha256": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0",
+    "protocol_sha256": "85281c1e36f9b42d22776be94ffae9abee9396781345ed53a3c2e3dfd05d2b7b"
+  },
+  "physical_asset_id": "t2-heating-plant-001",
+  "control_owner": "EN-04-thermal-exchange",
+  "control_variable": "heat-pump-and-thermal-store",
+  "registered_scenarios": ["heating-mild", "heating-cold", "heating-warm"],
+  "plant_configuration_sha256": "9c41f0dd9fe6e829020f589b8d00d80e5f605363fb54e619bcfa9a5ae4a63d59",
+  "forcing_sha256": {
+    "heating-mild": "06293960eb66e8233d5afb93f8ee47d2458a67627dc38b65221376ea667e81d7",
+    "heating-cold": "65f43317f50b5bd9a41d89b9925be906a879b8adf3f4c0c6c97972859622d900",
+    "heating-warm": "c4a8073a4b5d64c95a76696eecbcd538fba5fe736cf522ef86137e22dae8ff02"
+  },
+  "hours": 48,
+  "interval_s": 3600,
+  "thermal_states_kwh": [0, 1, 2, 3, 4, 5, 6],
+  "edge_order": "source_state ascending, then target_state ascending; all49 attempts per hour",
+  "scheduled_cases": 3,
+  "scheduled_hours": 144,
+  "scheduled_transitions": 7056,
+  "fixed_zone_temperature_c": 20.0,
+  "path_requirements": {
+    "hours": 48,
+    "initial_state": 0,
+    "terminal_state": 0,
+    "initial_zone_temperature_c": 20.0,
+    "terminal_zone_temperature_c": 20.0,
+    "complete_electrical_delivery_required": true,
+    "thermal_terminal_tolerance_kwh": 0.000001,
+    "zone_terminal_tolerance_kwh": 0.000001,
+    "scope": "Only complete contiguous valid-edge paths; no reset or temperature lattice. Thermal service remains conditional on full site-bus delivery in every quarter-hour."
+  },
+  "tolerances": {
+    "power_kw": 0.00000001,
+    "store_kwh": 0.00000001,
+    "temperature_c": 0.00000001,
+    "thermal_balance_kwh": 0.00000001
+  },
+  "rejection_order": ["negative_production", "original_action_invalid", "fixed_useful_service", "fixed_temperature", "target_store", "thermal_balance"],
+  "event_hours": [18, 20],
+  "recovery_end_hour": 44,
+  "selection_deadline_s": 60,
+  "information_set": "Both downstream arms know all invented48h weather, gains, tariffs, base/PV/wind schedules at t0; scheduled-input/oracle condition, not empirical forecast accuracy or uncertain-weather deployment",
+  "model_boundary": "Original heating-only zero-delay/no-bias/COP-factor1 plant, unchanged hardware and hourly forcing. No setback, cooling, heat recovery, temperature lattice, minimum-up-time or additional commitment state.",
+  "invalid_edges": "Retain every invalid attempt and its derived diagnostics. Diagnostic actions are not executed; invalid edges cannot be selected or described as delivered thermal service.",
+  "stopping": "Freeze reviewed source and protocol before first3x48x49 graph capture; retain all7056 attempts and every rejection, without outcome-driven tuning.",
+  "new_empirical_observations": 0,
+  "new_independent_confirmatory_units": 0
+}

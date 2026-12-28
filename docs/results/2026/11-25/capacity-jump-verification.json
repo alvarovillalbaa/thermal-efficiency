@@ -1,0 +1,72 @@
+{
+  "common_mismatch_interval_K": [
+    "11678891925246417717471/72057594037927936000000000",
+    "3919661774409559979593/14411518807585587200000000"
+  ],
+  "counts": {
+    "box_roles": 5832,
+    "budget_and_role_counts": {
+      "1/1000|CERTIFIED": 170,
+      "1/1000|REFUTED": 1,
+      "1/100|CERTIFIED": 170,
+      "1/100|REFUTED": 1,
+      "1/10|CERTIFIED": 162,
+      "1/10|REFUTED": 6,
+      "1/10|UNRESOLVED": 3,
+      "1/2|CERTIFIED": 145,
+      "1/2|REFUTED": 18,
+      "1/2|UNRESOLVED": 8,
+      "1|CERTIFIED": 137,
+      "1|REFUTED": 34,
+      "INHERITED_REFUTATION": 5531,
+      "NO_CAPACITY_EXCHANGE": 130,
+      "strictly_tighter_upper": 158
+    },
+    "directed_points": 342,
+    "prior_unresolved_decisions_changed": {
+      "1/1000|REFUTED": 1,
+      "1/100|REFUTED": 1,
+      "1/10|REFUTED": 6,
+      "1/2|REFUTED": 12,
+      "1|REFUTED": 15
+    },
+    "refined_cover_leaves": 1101,
+    "supports_by_kind": {
+      "FIRST_PERIOD": 219,
+      "INITIAL_LIMIT": 56,
+      "PERIODIC_LIMIT": 67
+    },
+    "variable_capacity_roles": 171
+  },
+  "files_sha256": {
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-development-final.json": "81b6d128b4b8e648cad351245b3ebc85e20bce6850a27880a9715ff0dea4e366",
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-development.json": "2362ef48f7442a661383ddababdd4c7d51e02f4978301ab06a17b3521fe57633",
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-findings.md": "400d9c75bf36c8e63a866fb3a2a0dc60f01d33d4d10b356992969c796026cc5c",
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-first.json": "56884bd66d087020c661f7f01f38d96f6546d4b0072d1d2de8f37b43a7e8ff3f",
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-native.json": "7f9b525771e6971c5d0aef12b42cf4e4b1c1acd3fd40c0c9d122aeff712eba98",
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-python311.json": "ce7b64a4214f0234c225eaa8e9764a5ce2a99b629b4645de1747d6dc64eff8bb",
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-python312.json": "7c33d60c16a0bb1406f808cb1db10708ca8558efe5a09e987dbd17e0a2a1c64f",
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-verification-order-failure.json": "c9807886077dbfceb277f220c3d592010b9784041126ac2002383185375b211e",
+    "thermal-efficiency/docs/results/2026/11-25/capacity-jump-workspace.json": "4c869860b7720e3b37a0ea7405bab349d06318d7553b8c9c3ee8982c84025030",
+    "thermal-efficiency/successors/capacity-jump-v1/README.md": "c05bf8c4c948407ba13759947bf61b2bba6742146151786deb0fe7383d35aa7a",
+    "thermal-efficiency/successors/capacity-jump-v1/freeze.json": "f0d2435bad500a7cd56127d99aa357657ccb092505cbf3ae3a405b41a2de33b8",
+    "thermal-efficiency/successors/capacity-jump-v1/protocol.json": "a3dcb7852fa7cf01093d5d34f3c5c767c5a5c64108b4a6102bfdb766a0b7ed24",
+    "thermal-efficiency/successors/capacity-jump-v1/results/audit.json": "fd36ff31668057e6cea16fa4b3086bbfc1fcafdeb55d1699d3fb90e8ce68e6b2",
+    "thermal-efficiency/successors/capacity-jump-v1/results/first-attempt.json": "0f8c9800934c0ee80b3b2be25ec0b0e4a0b66af2304e84088fd80386c7e4a6b7",
+    "thermal-efficiency/successors/capacity-jump-v1/results/study.json": "c583e06c13e59bc049a694b1355dad075f2e4041fc92d3261d832e1ec34c0a4b",
+    "thermal-efficiency/successors/capacity-jump-v1/run.py": "b7beb53f3533f86cdecedca7641b2844087de7c33cafd45ea6e01ddec9602373",
+    "thermal-efficiency/successors/capacity-jump-v1/source.py": "06add42855c00494ab991c3f249cfab35aea011b9a8aa5c197072a0740c5a6b4",
+    "thermal-efficiency/successors/capacity-jump-v1/tests/test_jump.py": "4471ecf8dc6364ec6110883e62e4ae857168aa45fa0fcd5fc287748269af2a09"
+  },
+  "freeze_sha256": "f0d2435bad500a7cd56127d99aa357657ccb092505cbf3ae3a405b41a2de33b8",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 906,
+  "scientific_sha256": {
+    "audit": "fd36ff31668057e6cea16fa4b3086bbfc1fcafdeb55d1699d3fb90e8ce68e6b2",
+    "study": "c583e06c13e59bc049a694b1355dad075f2e4041fc92d3261d832e1ec34c0a4b"
+  },
+  "status": "PASS"
+}

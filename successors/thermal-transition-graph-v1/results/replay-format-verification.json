@@ -1,0 +1,33 @@
+{
+  "FND_artifact_errors": [],
+  "attempts": 7056,
+  "checked_at_utc": "2026-11-16T23:47:50.473774Z",
+  "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:../research-contracts/src:successors/thermal-transition-graph-v1 EXISTING_PYTHON -B <read-only exact replay and FND validate script>",
+  "exact_science_json_bytes_replay": true,
+  "first_capture_sha256": {
+    "first-capture.json": "292e1d4ac481227219b95aa668aa0f84c8050bc18a10fed71947811e9ebdc067",
+    "graph.json": "94513b28df5b9dff68ee2d7b9350a93165fe3636e9c65777dab0d6061fb32d9f",
+    "graph.json.artifact.json": "0df0e55299f7811375c04c177f6e4d4fc2ac796646c51740b86286a80829cc11"
+  },
+  "first_capture_unchanged": true,
+  "frozen_files_exact": true,
+  "jsonschema": "4.24.0",
+  "local_date": "2026-11-17",
+  "phase": "Post-capture read-only replay and FND format/integrity check; not final owner receipt",
+  "python": "3.12.14",
+  "referencing": "0.30.2",
+  "refused": 1660,
+  "rejection_codes": {
+    "fixed_temperature": 1516,
+    "fixed_useful_service": 1516,
+    "negative_production": 1516,
+    "original_action_invalid": 144
+  },
+  "result": "PASS",
+  "schema_sha256": {
+    "artifact.schema.json": "529222f78c2e1d3d7ad97aac744f76381a9936810ad8e61789c09ee7b9e12986",
+    "common.schema.json": "b075858254a8a19207b18a48d5c6879a8b779a39eaf5aa52d0c550dd7005985b"
+  },
+  "valid": 5396,
+  "validator_sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be"
+}

@@ -1,0 +1,18 @@
+{
+  "study": "en04/nist-room-thermal-memory/1.0.0",
+  "question": "Does a passive slow thermal state improve out-of-period room-temperature forecasts, and does reciprocal room exchange help after including that state?",
+  "parent_receipt_sha256": "ca2b9ddd705da4caf47b0cbb56e9787ef8fd64d7e2db3c181d9e17bb27b8c1d6",
+  "dataset": "https://pages.nist.gov/netzero/data.html",
+  "registration": "The source and previous forecasts were already inspected. Freeze the arms, rounding, state initialization, retention selection, forecast scores and audit before any new fit or scoring.",
+  "history_hours": 24,
+  "retention_candidates": ["1/2", "3/4", "7/8"],
+  "development_fraction": "3/4",
+  "evaluation_horizons_hours": [1, 6],
+  "utc_months": [2, 3, 4, 5, 6],
+  "roster": "Use the parent's paired chronological admission. Reset the filtered room history at every source gap and every train/test boundary. Admit after 24 complete previous hourly origins on the same segment. For six-hour scoring, require six successive admitted parent targets; initialize only from observations at or before the forecast issue.",
+  "state": "For each room the state starts at its first observed temperature in a contiguous segment. Each elapsed hour update it by retention times its old value plus one minus retention times the last room temperature. Quantize temperature and the two HVAC predictors on an integer 1e6 scale in K and kW, ties to even. Round each filtered state and each modeled room increment to the same temperature grid before continuing the recursion.",
+  "fit": "Fit one-hour increments using separate room intercept, outdoor gradient, electrical power and duct gradient terms. Optionally add a nonnegative per-room coefficient on the filtered-room minus current-room gradient or a nonnegative shared reciprocal coefficient on the other-room minus current-room gradient. Apply nonnegative outdoor coefficients and require all thermal weights in each room to sum to at most one. Use exact least squares with active-face certificates.",
+  "selection": "Fit the memory-only arm at each candidate retention on the earliest three quarters of admitted training pairs with one pair purged at the boundary. Minimize pooled two-room one-hour MAE on the remainder of the training partition; break ties by candidate order. Refit all four arms on all admitted Year 1 training pairs. Use the retained retention for both memory arms. Hold all choices fixed in both outer test periods.",
+  "scoring": "Compare persistence, base, reciprocal exchange, memory, and both terms on identical rosters. One-hour primary requires the memory-only arm to beat base in both rooms and both years in February through June. Score MAE, bias and p95 absolute error at one and six hours. Six-hour recursive forecasts hold issue weather and HVAC inputs and never reset to later room readings. Comparing both terms to memory alone is secondary.",
+  "limits": "A retrospective surrogate from hourly observations in one house. The slow state filters room measurements and neither it nor its weights identify wall temperature, capacity or a measured heat flow. Six-hour results are conditional on held drivers. No field control or energy-saving inference."
+}
