@@ -2,13 +2,13 @@
 
 ## Study inputs
 
-The [original specification](docs/sources/EN-04-thermal-efficiency.md) records the proposed scope. Use the [current research unit](docs/research/thermal-efficiency/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/provenance/EN-04-thermal-efficiency.md) records the proposed scope. Use the [current research unit](docs/research/thermal-efficiency/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/sources/01-research-method.md)
-- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
-- [03-execution-plan.md](docs/sources/03-execution-plan.md)
-- [archive-provenance.json](docs/sources/archive-provenance.json)
-- [references.md](docs/sources/references.md)
+- [01-research-method.md](docs/provenance/01-research-method.md)
+- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
+- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
+- [archive-provenance.json](docs/provenance/archive-provenance.json)
+- [Original source notes](docs/provenance/source-notes.md)
 
 ## Publication evidence
 
@@ -23,3 +23,7 @@ These entries locate review copies in the published JSON. Match the source field
 - Source `docs/results/2026/11-24/corner-comfort-verification.json`
 - [Portable record](docs/results/2026/12-14/portable/11-24.json)
 - Original SHA-256 `74a115118ff9cf14188432c43ec0c0a317cfcebb8c0193f06cf1c589084f5329`
+
+## Frozen evidence
+
+The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/thermal-efficiency/tree/e00fded9f27e2764e91aa756cc5a4f435975668c).

@@ -9,7 +9,7 @@ separate evidence requirement, not a result inferred from the software checks.
 | Spec requirement | Authoritative evidence |
 |---|---|
 | T01 service, low-temperature and control-volume boundary | `model.md`, main protocol; 20/24°C building targets, 60/45°C process and separate cooling service; no product-quality inference |
-| T02 maps, rights, sources and domains | `data/manifests/catalog.json`, bounded EquipmentMap, `docs/sources/references.md`; all numbers invented and instrumentation absent |
+| T02 maps, rights, sources and domains | `data/manifests/catalog.json`, bounded EquipmentMap, `docs/provenance/source-notes.md`; all numbers invented and instrumentation absent |
 | T03 baseline, tuned rule and state accounting | model.py, 22 T2 unit tests, 24-row pilot, 54-candidate tuning ledger; auxiliary/backup electricity, identical initial state and terminal obligations |
 | Heating/cooling/process and three regimes | Frozen main-v2 1296 attempts; 27 nominal whole-day blocks across all use cases; world IDs/date disjoint from pilot |
 | Physical conservation ≤0.1% and domain rejection | Independent Decimal recomputation of 31,104 intervals; normalized maximum 9.85e-16; map/flow/action/time/state rejection and bounded fallback |

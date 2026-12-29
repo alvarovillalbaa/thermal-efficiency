@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
+For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+
 Last updated: 2026-12-04
 
 EN-04: offline thermal-system comparison SDK for heating, cooling and a 60°C
@@ -602,7 +604,7 @@ It rejects undeclared groups, duplicate/reordered intervals, inconsistent
 durations and discontinuous states before computing errors. Its exploratory
 reassessment preserves the original failed tolerance and every frozen v1 artifact.
 
-Start with the [source spec](docs/sources/EN-04-thermal-efficiency.md) and
+Start with the [source spec](docs/provenance/EN-04-thermal-efficiency.md) and
 [physical boundary](docs/references/model.md). All bundled maps, buildings and
 process loads are hypothetical. Synthetic calibration, forecast and robustness
 results cannot establish real equipment efficiency, climate transfer, process
