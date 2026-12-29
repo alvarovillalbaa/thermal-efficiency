@@ -428,7 +428,7 @@ filter/comparison theorem reduces the continuum to two minimum-C extreme-H
 plants under the checked cold-outdoor condition. All 22 admitted cases certify
 capacity-only +/-10%; 20 certify joint +/-1% C/H. Both runtime replays and
 independent continuous certificate checks pass. The
-[owner receipt](docs/results/2026/11-24/corner-comfort-verification.json)
+[owner receipt](SOURCES.md#corner-comfort-verification)
 records preservation. Physical parameter calibration, actual maximal radii,
 time-varying capacity and equipment qualification remain open.
 
@@ -607,3 +607,5 @@ Start with the [source spec](docs/sources/EN-04-thermal-efficiency.md) and
 process loads are hypothetical. Synthetic calibration, forecast and robustness
 results cannot establish real equipment efficiency, climate transfer, process
 product quality or operating safety. No code redistribution license is assigned.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
