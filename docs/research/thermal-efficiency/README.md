@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/provenance/EN-04-thermal-efficiency.md). Lower consumption may reflect unmet demand rather than improved efficiency.
+Working interpretation of the [study scope](../../../docs/sources/EN-04-thermal-efficiency.md). Lower consumption may reflect unmet demand rather than improved efficiency.
 
 ## Reasoning
 

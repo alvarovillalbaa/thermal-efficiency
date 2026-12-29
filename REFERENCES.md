@@ -1,6 +1,6 @@
 # Thermal service and energy use references
 
-- [Study definition](docs/provenance/EN-04-thermal-efficiency.md)
+- [Study definition](docs/sources/EN-04-thermal-efficiency.md)
 - [Research questions](docs/research/thermal-efficiency/README.md)
 - [docs/references/acceptance.md](docs/references/acceptance.md)
 - [docs/references/model.md](docs/references/model.md)
