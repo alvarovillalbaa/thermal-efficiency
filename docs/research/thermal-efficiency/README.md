@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/EN-04-thermal-efficiency.md). Lower consumption may reflect unmet demand rather than improved efficiency.
+Working interpretation of the [study scope](../../../docs/provenance/EN-04-thermal-efficiency.md). Lower consumption may reflect unmet demand rather than improved efficiency.
 
 ## Reasoning
 
@@ -20,3 +20,7 @@ Compare matched loads across configurations. Report service deficits and held-ou
 ## Evidence and status
 
 See the [study record](../../../README.md) and [supporting references](../../../REFERENCES.md) for existing results. Synthetic comparisons cannot establish measured equipment efficiency. The next review should check the first question against the recorded assumptions before extending the comparison.
+
+## Reproducibility
+
+[Source layout v2](../../../successors/source-layout-v2/README.md) tests whether the publication can be recovered from this checkout. See the [replay procedure](../../runbooks/frozen-replay.md) before running historical commands.

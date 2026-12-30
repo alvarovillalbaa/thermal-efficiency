@@ -2,13 +2,13 @@
 
 ## Study inputs
 
-The [original specification](docs/sources/EN-04-thermal-efficiency.md) records the proposed scope. Use the [current research unit](docs/research/thermal-efficiency/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/provenance/EN-04-thermal-efficiency.md) records the proposed scope. Use the [current research unit](docs/research/thermal-efficiency/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/sources/01-research-method.md)
-- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
-- [03-execution-plan.md](docs/sources/03-execution-plan.md)
-- [archive-provenance.json](docs/sources/archive-provenance.json)
-- [Original source notes](docs/sources/references.md)
+- [01-research-method.md](docs/provenance/01-research-method.md)
+- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
+- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
+- [archive-provenance.json](docs/provenance/archive-provenance.json)
+- [Original source notes](docs/provenance/source-notes.md)
 
 ## Publication evidence
 
@@ -27,3 +27,5 @@ These entries locate review copies in the published JSON. Match the source field
 ## Frozen evidence
 
 The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/thermal-efficiency/tree/e00fded9f27e2764e91aa756cc5a4f435975668c).
+
+The [v2 input map](successors/source-layout-v2/bindings.json) binds the current files to the published names. The [frozen inventory](successors/source-layout-v2/inputs.sha256) lists the expected bytes for each entry.

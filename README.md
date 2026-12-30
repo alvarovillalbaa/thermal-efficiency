@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
-Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
 
 Last updated: 2026-12-04
 
@@ -604,7 +604,7 @@ It rejects undeclared groups, duplicate/reordered intervals, inconsistent
 durations and discontinuous states before computing errors. Its exploratory
 reassessment preserves the original failed tolerance and every frozen v1 artifact.
 
-Start with the [source spec](docs/sources/EN-04-thermal-efficiency.md) and
+Start with the [source spec](docs/provenance/EN-04-thermal-efficiency.md) and
 [physical boundary](docs/references/model.md). All bundled maps, buildings and
 process loads are hypothetical. Synthetic calibration, forecast and robustness
 results cannot establish real equipment efficiency, climate transfer, process
