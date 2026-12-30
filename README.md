@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
+
 Last updated: 2026-12-04
 
 EN-04: offline thermal-system comparison SDK for heating, cooling and a 60°C
@@ -428,7 +430,7 @@ filter/comparison theorem reduces the continuum to two minimum-C extreme-H
 plants under the checked cold-outdoor condition. All 22 admitted cases certify
 capacity-only +/-10%; 20 certify joint +/-1% C/H. Both runtime replays and
 independent continuous certificate checks pass. The
-[owner receipt](docs/results/2026/11-24/corner-comfort-verification.json)
+[owner receipt](SOURCES.md#corner-comfort-verification)
 records preservation. Physical parameter calibration, actual maximal radii,
 time-varying capacity and equipment qualification remain open.
 
@@ -602,8 +604,10 @@ It rejects undeclared groups, duplicate/reordered intervals, inconsistent
 durations and discontinuous states before computing errors. Its exploratory
 reassessment preserves the original failed tolerance and every frozen v1 artifact.
 
-Start with the [source spec](docs/sources/EN-04-thermal-efficiency.md) and
+Start with the [source spec](docs/provenance/EN-04-thermal-efficiency.md) and
 [physical boundary](docs/references/model.md). All bundled maps, buildings and
 process loads are hypothetical. Synthetic calibration, forecast and robustness
 results cannot establish real equipment efficiency, climate transfer, process
 product quality or operating safety. No code redistribution license is assigned.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
